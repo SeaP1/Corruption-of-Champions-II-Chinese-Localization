@@ -5014,7 +5014,7 @@
                     ),
                   ),
                   processTime(5, 5),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -5190,7 +5190,7 @@
                         ])),
                     ),
                   ),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "那么，让我们回到花园中去吧。",

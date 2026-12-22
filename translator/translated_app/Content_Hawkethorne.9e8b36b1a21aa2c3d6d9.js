@@ -14000,7 +14000,7 @@ var __cnSelectLabelMap={"Afro":"爆炸头","Afro Ponytail":"爆炸头马尾","Af
                   ));
               },
               "",
-              "[brint.isBrienne|主动提出帮忙舔[bri.name]首先，就是要锻炼腹肌。|把他的身体擦干净吧——毕竟他满身都是汗。先从他的肚子开始擦。]",
+              "[brint.isBrienne|主动提出帮忙把[bri.name]舔干净——从腹肌开始。|把布林特舔干净吧——毕竟他满身是汗。先从他的肚子开始。]",
               flags._briSweat >= 2,
               "",
               "[bri.name]还没出多少汗呢。",

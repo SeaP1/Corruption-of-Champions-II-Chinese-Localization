@@ -33387,7 +33387,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
               ),
             ),
             processTime(5),
-            addButton(0, "下一个", function () {
+            addButton(0, "下一步", function () {
               return navTo(currentRoom.westExit);
             }));
         }),

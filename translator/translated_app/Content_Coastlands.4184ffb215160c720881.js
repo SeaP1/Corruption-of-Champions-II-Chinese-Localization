@@ -7713,7 +7713,7 @@
               ),
             ),
             processTime(5, 1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesDefeat = function () {
           (taintedHarpiesClear(),
