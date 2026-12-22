@@ -10755,7 +10755,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
               textify(
                 p ||
                   (p = ge([
-                    "\n    我得走了，”你说。\n\n    “啊，冒险者的生活啊，”卡茜娅叹道，“我太懂这种感觉了。一定要好好享受这段旅程哦。 [brint.name]离开[brint.isBrienne|她|他的]马上就走啦。回头见。 [pc.name]快点回来吧。哦，如果你的臀部碰伤了，实在不好意思。”她对你笑了笑，“我有点控制不住自己的情绪了。”\n    \n    “你真的<b>是</b>毕竟，她是个冒险家啊，”你说道。当你转身向她挥手告别时，她笑了：“回头见。”\n    \n    你继续前行。 [brint.name]立刻从床上跳起来，离开房间，让卡茜娅能够继续休息。 [brint.isBrienne|女儿|儿子]能帮助消除困意。\n\n    ",
+                    "\n    “我得走了，”你说。\n\n    “啊，冒险者的生活啊，”卡茜娅叹道，“我太清楚不过了。出去的时候记得把[brint.name]从[brint.isBrienne|她|他的]床上拖起来。回头见，[pc.name]，早点回来哦。哦，要是你的胯部被撞出淤青，别怪我。”她冲你笑了笑，“我有点太投入了。”\n    \n    “你果然<b>是</b>个冒险家啊，”你说道。你转身向她挥手告别，她笑着重声道：“回头见。”\n    \n    你把[brint.name]从床上叫醒，一道出门，留下卡茜娅继续休息，她的[brint.isBrienne|女儿|儿子]正眨着眼睛驱散睡意。\n\n    ",
                     "\n    ",
                   ])),
                 brienne.incest()
