@@ -119,7 +119,7 @@
               textify(
                 n ||
                   (n = f([
-                    "\n    [party.randComp brint cait\n        |“你认真的，[pc.name]？这不可能安全。”布琳特说道，朝那些欲火中烧的弥诺陶洛斯点了点头，“如果你需要泄泄火，我们可以回营地解决。”\n        \n        “别担心。”你回答着，挥手让同伴离开，“我很快就来找你。”\n        |“拜托，别这么做。”凯特抱怨道，“如果你需要陪伴，随时可以找我。”\n        \n        忧心忡忡的猫女指向指挥官跳动的阴茎。“或者，如果你想要的是那个，我们也可以[brint.recruited\n            |问问布琳特想不想找点乐子\n            |回科米诺斯找找\n        ]。”\n        \n        “我只是在把玛拉奇的道路带给堕落者。”你回答。\n        \n        “才不是这么回事。”凯特抱怨道。你没有给她布道的时间，挥手把她赶开。\n        \n        “别担心我，我能应付。”你对忧心的同伴说道。\n        |你舔舔嘴唇，同时[pc.hasRealCock\n            |调整逐渐硬起的裆部鼓包\n            |揉着胯间\n        ]。和几个被性欲逼疯的弥诺陶洛斯上床或许不是最聪明的选择，但该死的，你绝不会错过玩弄这些壮汉的机会。\n    ]\n    \n    望着这些被腐化的玩物，你开始考虑自己的选择。\n    ",
+                    "\n    [party.randComp brint cait\n        |“你认真的，[pc.name]？这不可能安全。”布林特说道，朝那些欲火中烧的弥诺陶洛斯点了点头，“如果你需要泄泄火，我们可以回营地解决。”\n        \n        “别担心。”你回答着，挥手让同伴离开，“我很快就来找你。”\n        |“拜托，别这么做。”凯特抱怨道，“如果你需要陪伴，随时可以找我。”\n        \n        忧心忡忡的猫女指向指挥官跳动的阴茎。“或者，如果你想要的是那个，我们也可以[brint.recruited\n            |问问布林特想不想找点乐子\n            |回科米诺斯找找\n        ]。”\n        \n        “我只是在把玛拉奇的道路带给堕落者。”你回答。\n        \n        “才不是这么回事。”凯特抱怨道。你没有给她布道的时间，挥手把她赶开。\n        \n        “别担心我，我能应付。”你对忧心的同伴说道。\n        |你舔舔嘴唇，同时[pc.hasRealCock\n            |调整逐渐硬起的裆部鼓包\n            |揉着胯间\n        ]。和几个被性欲逼疯的弥诺陶洛斯上床或许不是最聪明的选择，但该死的，你绝不会错过玩弄这些壮汉的机会。\n    ]\n    \n    望着这些被腐化的玩物，你开始考虑自己的选择。\n    ",
                   ])),
               ),
             ),
@@ -582,7 +582,7 @@
               ),
             ),
             pc.adjustUp("corruption", 100, 7),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcSexRide = function () {
           (A(),
@@ -596,7 +596,7 @@
               ),
             ),
             pc.adjustUp("corruption", 100, 7),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcSexImpMake = function () {
           (A(),
@@ -613,7 +613,7 @@
             pc.didDicking(),
             pc.orgasm(),
             pc.adjustUp("corruption", 100, 10),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcSexDomHunk = function () {
           (A(),
@@ -628,7 +628,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (A(),
                   processTime(10, 3),
@@ -641,7 +641,7 @@
                     ),
                   ),
                   pc.adjustUp("corruption", 100, 7),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -659,7 +659,7 @@
               ),
             ),
             (flags.DORC_EXECUTED = 1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcDefeat = function () {
           (A(),
@@ -675,7 +675,7 @@
           var e = DorcDefeatGetFucked;
           (pc.hasCock() && rand(2) && (e = DorcDefeatGetRidden),
             100 === pc.corruption() && (e = DorcBadEnd),
-            addButton(0, "继续", e, "", ""));
+            addButton(0, "下一步", e, "", ""));
         }),
         (window.DorcDefeatGetFucked = function () {
           (A(),
@@ -690,7 +690,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (A(),
                   processTime(10, 3),
@@ -707,8 +707,8 @@
                   dorc.didDicking(),
                   pc.orgasm(),
                   100 === pc.corruption()
-                    ? addButton(0, "继续", DorcBadEnd, "", "")
-                    : addButton(0, "继续", mainGameMenu, "", ""));
+                    ? addButton(0, "下一步", DorcBadEnd, "", "")
+                    : addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -729,8 +729,8 @@
             0 === flags.DORC_ARGOTH_ARONA &&
               (dorc.getDicked(pc), pc.didDicking(), pc.orgasm()),
             100 === pc.corruption()
-              ? addButton(0, "继续", DorcBadEnd, "", "")
-              : addButton(0, "继续", mainGameMenu, "", ""));
+              ? addButton(0, "下一步", DorcBadEnd, "", "")
+              : addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcBadEnd = function () {
           (A(),
@@ -794,7 +794,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               dorc.argothArona() ? DorcArgothHowDemon : DorcAronaHowDemon,
               "",
               "",
@@ -813,7 +813,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               (window.function = function () {
                 (A(),
                   processTime(10, 3),
@@ -827,7 +827,7 @@
                   ),
                   addButton(
                     0,
-                    "继续",
+                    "下一步",
                     function () {
                       (A(),
                         processTime(10, 3),
@@ -841,7 +841,7 @@
                         ),
                         addButton(
                           0,
-                          "继续",
+                          "下一步",
                           function () {
                             (A(),
                               processTime(10, 3),
@@ -881,7 +881,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (A(),
                   processTime(10, 3),
@@ -895,7 +895,7 @@
                   ),
                   addButton(
                     0,
-                    "继续",
+                    "下一步",
                     function () {
                       (A(),
                         processTime(10, 3),
@@ -2611,7 +2611,7 @@
               ),
             ),
             processTime(3),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.PexiHuntersEncounter = function () {
           return flags.PEXI_HUNTERS_MET
@@ -2667,7 +2667,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersRest = function () {
           (pexiHuntersClear(),
@@ -2896,7 +2896,7 @@
             ),
             processTime(120));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersPresent = function () {
           (pexiHuntersClear(!0),
@@ -2910,7 +2910,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent2, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent2, "", "");
         }),
         (window.PexiHuntersPresent2 = function () {
           (pexiHuntersClear(!0),
@@ -2924,7 +2924,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent3, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent3, "", "");
         }),
         (window.PexiHuntersPresent3 = function () {
           (pexiHuntersClear(!0),
@@ -2938,7 +2938,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent4, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent4, "", "");
         }),
         (window.PexiHuntersPresent4 = function () {
           (pexiHuntersClear(!0),
@@ -2952,7 +2952,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent5, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent5, "", "");
         }),
         (window.PexiHuntersPresent5 = function () {
           (pexiHuntersClear(!0),
@@ -2969,7 +2969,7 @@
             pc.addVagAssFill(2e3),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "继续", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersFuckSlit = function () {
           (pexiHuntersClear(!0),
@@ -2983,7 +2983,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersFuckSlit2, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlit2, "", "");
         }),
         (window.PexiHuntersFuckSlit2 = function () {
           (pexiHuntersClear(!0),
@@ -3553,7 +3553,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     52860: () => {
@@ -3753,7 +3753,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (reniaClear(),
                 output(
@@ -3768,7 +3768,7 @@
                 (flags.RENIA_KILLED = 2),
                 addButton(
                   0,
-                  "继续",
+                  "下一步",
                   function () {
                     (moveTo("COAST_L17"), mainGameMenu());
                   },
@@ -3792,7 +3792,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.ReniaCaveMenu = function () {
           clearMenu();
@@ -3881,7 +3881,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4642,7 +4642,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4665,7 +4665,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4688,7 +4688,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4711,7 +4711,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4734,7 +4734,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4757,7 +4757,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -5074,7 +5074,7 @@
                   pc.didDicking(),
                   (pc.credits -= Math.round(pc.credits / 4)),
                   CombatManager.cleanupCombat(),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -5099,7 +5099,7 @@
                   pc.addOralFill(1e3),
                   (pc.credits -= Math.round(pc.credits / 4)),
                   CombatManager.cleanupCombat(),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -5122,7 +5122,7 @@
             pc.addVagAssFill(2e3),
             (pc.credits -= Math.round(pc.credits / 4)),
             CombatManager.cleanupCombat(),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.RoadRobbersVictorySexGroup = function () {
           (clearAll(),
@@ -5154,7 +5154,7 @@
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
                   pc.didDicking(),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "她的声音、她的触碰，一切都那么柔软，你只能猜想着进入她体内会是什么感觉。",
@@ -7062,7 +7062,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     12017: () => {
@@ -7258,7 +7258,7 @@
                   "",
                   "你知道没有谁比她更适合和你一起做这件事。",
                 ))
-              : addButton(0, "继续", TaintedHarpiesSuckSolo, "", ""));
+              : addButton(0, "下一步", TaintedHarpiesSuckSolo, "", ""));
         }),
         (window.TaintedHarpiesSuckSolo = function () {
           (taintedHarpiesClear(),
@@ -7303,7 +7303,7 @@
             processTime(7, 2),
             pc.corruption(1),
             pc.orgasm(),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckSoloMore1 = function () {
           (taintedHarpiesClear(),
@@ -7348,7 +7348,7 @@
             ),
             processTime(7, 2),
             pc.corruption(2),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckSoloMore2 = function () {
           (taintedHarpiesClear(),
@@ -7363,7 +7363,7 @@
             processTime(17, 2),
             pc.addOralFill(N().cumQ()),
             pc.corruption(3),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckCait = function () {
           (taintedHarpiesClear(),
@@ -7413,7 +7413,7 @@
             ),
             processTime(7, 2),
             pc.corruption(1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckCaitMore1 = function () {
           (taintedHarpiesClear(),
@@ -7458,7 +7458,7 @@
             processTime(12, 2),
             pc.addOralFill(N().cumQ() / 4),
             pc.corruption(2),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckCaitMore2 = function () {
           (taintedHarpiesClear(),
@@ -7473,7 +7473,7 @@
             processTime(12, 2),
             pc.addOralFill(N().cumQ() / 4),
             pc.corruption(3),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesFuckSiren = function () {
           (taintedHarpiesClear(),
@@ -7488,7 +7488,7 @@
             processTime(25, 2),
             pc.orgasm(),
             pc.hasRealCock() && pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesFuckSiren2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesFuckSiren2, "", ""));
         }),
         (window.TaintedHarpiesFuckSiren2 = function () {
           (taintedHarpiesClear(),
@@ -7502,7 +7502,7 @@
             ),
             processTime(5, 1),
             pc.corruption(1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesRideSiren = function () {
           (taintedHarpiesClear(),
@@ -7515,7 +7515,7 @@
               ),
             ),
             processTime(10, 2),
-            addButton(0, "继续", TaintedHarpiesRideSiren2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesRideSiren2, "", ""));
         }),
         (window.TaintedHarpiesRideSiren2 = function () {
           (taintedHarpiesClear(),
@@ -7534,7 +7534,7 @@
             pc.createStatusEffect(SEFFECTS.Overburdened, 120),
             pc.corruption(2),
             pc.orgasm(),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesHarpies = function () {
           (taintedHarpiesClear(),
@@ -7581,7 +7581,7 @@
               ),
             ),
             processTime(15, 2),
-            addButton(0, "继续", TaintedHarpiesHarpiesCock2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesCock2, "", ""));
         }),
         (window.TaintedHarpiesHarpiesCock2 = function () {
           (taintedHarpiesClear(),
@@ -7596,7 +7596,7 @@
             processTime(20, 2),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesHarpiesCock3, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesCock3, "", ""));
         }),
         (window.TaintedHarpiesHarpiesCock3 = function () {
           (taintedHarpiesClear(),
@@ -7610,7 +7610,7 @@
             ),
             processTime(25, 2),
             pc.orgasm(),
-            addButton(0, "继续", TaintedHarpiesHarpiesCock4, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesCock4, "", ""));
         }),
         (window.TaintedHarpiesHarpiesCock4 = function () {
           (taintedHarpiesClear(),
@@ -7625,7 +7625,7 @@
             processTime(20, 2),
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesHarpiesPussy = function () {
           (taintedHarpiesClear(),
@@ -7639,7 +7639,7 @@
             ),
             processTime(20, 2),
             pc.orgasm(),
-            addButton(0, "继续", TaintedHarpiesHarpiesPussy2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesPussy2, "", ""));
         }),
         (window.TaintedHarpiesHarpiesPussy2 = function () {
           (taintedHarpiesClear(),
@@ -7655,7 +7655,7 @@
             pc.orgasm(),
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesBreedThemAll = function () {
           (taintedHarpiesClear(),
@@ -7670,7 +7670,7 @@
             processTime(20, 2),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesBreedThemAll2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesBreedThemAll2, "", ""));
         }),
         (window.TaintedHarpiesBreedThemAll2 = function () {
           (taintedHarpiesClear(),
@@ -7684,7 +7684,7 @@
             ),
             processTime(50, 2),
             pc.orgasm(),
-            addButton(0, "继续", TaintedHarpiesBreedThemAll3, "", ""));
+            addButton(0, "下一步", TaintedHarpiesBreedThemAll3, "", ""));
         }),
         (window.TaintedHarpiesBreedThemAll3 = function () {
           (taintedHarpiesClear(),
@@ -7700,7 +7700,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(5),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesLeave = function () {
           (taintedHarpiesClear(),
@@ -7729,7 +7729,7 @@
             CombatManager.cleanupCombat(),
             addButton(
               0,
-              "继续",
+              "下一步",
               pc.hasRealCock()
                 ? TaintedHarpiesDefeatCock
                 : TaintedHarpiesDefeatPurefem,
@@ -7750,7 +7750,7 @@
             processTime(30, 2),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesDefeatCock2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesDefeatCock2, "", ""));
         }),
         (window.TaintedHarpiesDefeatCock2 = function () {
           (taintedHarpiesClear(),
@@ -7767,7 +7767,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(5),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesDefeatPurefem = function () {
           (taintedHarpiesClear(),
@@ -7782,7 +7782,7 @@
             processTime(30, 2),
             pc.orgasm(),
             pc.getDicked(N()),
-            addButton(0, "继续", TaintedHarpiesDefeatPurefem2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesDefeatPurefem2, "", ""));
         }),
         (window.TaintedHarpiesDefeatPurefem2 = function () {
           (taintedHarpiesClear(),
@@ -7802,7 +7802,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(10),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }));
     },
     61770: (e, t, o) => {

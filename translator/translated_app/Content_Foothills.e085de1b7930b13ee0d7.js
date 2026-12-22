@@ -189,7 +189,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
             (flags.ARONA_MET = 1),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (clearOutput(),
                   author("Savin"),
@@ -590,7 +590,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
             processTime(10, 3),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (clearOutput(),
                   author("Savin"),
@@ -608,7 +608,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                   processTime(5, 2),
                   addButton(
                     0,
-                    "继续",
+                    "下一步",
                     function () {
                       (clearOutput(),
                         author("Savin"),
@@ -630,7 +630,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                         processTime(10, 3),
                         addButton(
                           0,
-                          "继续",
+                          "下一步",
                           function () {
                             (clearOutput(),
                               author("Savin"),
@@ -657,7 +657,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                               etheryn.buttPoints(1),
                               (flags.ARONA_WON_LAST = 0),
                               incFlag("ARONA_PCWINS"),
-                              addButton(0, "继续", mainGameMenu, "", ""));
+                              addButton(0, "下一步", mainGameMenu, "", ""));
                           },
                           "",
                           "",
@@ -8794,7 +8794,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                                 ),
                               ),
                               processTime(3, 2),
-                              addButton(0, "继续", mainGameMenu, "", ""));
+                              addButton(0, "下一步", mainGameMenu, "", ""));
                           },
                           "",
                           "",
@@ -8934,7 +8934,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                   cait.holeChange(GLOBALS.VOL_AVERAGE),
                   cait.holeChange(GLOBALS.VOL_AVERAGE, !0),
                   cait.addVaginalFill(1e3),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",

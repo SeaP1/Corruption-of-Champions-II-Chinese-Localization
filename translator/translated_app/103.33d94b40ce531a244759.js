@@ -3763,7 +3763,7 @@ globalThis.cnCharacterLabel=globalThis.cnCharacterLabel||function(e){var f=globa
                       disable: l,
                     },
                     {
-                      title: "读取",
+                      title: "读档",
                       func: this.getAction(1),
                       show: !0,
                       disable: c,

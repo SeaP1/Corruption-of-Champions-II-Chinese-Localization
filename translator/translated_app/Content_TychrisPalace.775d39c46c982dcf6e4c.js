@@ -387,7 +387,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaIntroAreYou = function () {
           (eirinaClear(),
@@ -1023,7 +1023,7 @@
             processTime(5),
             (flags.EIRINA_FLIRT = 2));
           var e = 0;
-          addButton(e++, "继续", EirinaMonsterHunt2, "", "");
+          addButton(e++, "下一步", EirinaMonsterHunt2, "", "");
         }),
         (window.EirinaMonsterHunt2 = function () {
           (eirinaClear(),
@@ -1051,7 +1051,7 @@
             processTime(3),
             (flags.EIRINA_DISABLED_UNTIL = getGameTimestamp() + 1440));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaMonsterHuntMenu = function () {
           clearMenu();
@@ -1233,7 +1233,7 @@
             processTime(5),
             moveTo("DHUNT_B6"));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaSexMenu = function () {
           clearMenu();
@@ -1288,7 +1288,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "继续", EirinaMissionaryAnal2, "", "");
+          addButton(e++, "下一步", EirinaMissionaryAnal2, "", "");
         }),
         (window.EirinaMissionaryAnal2 = function () {
           (eirinaClear(!0),
@@ -1302,7 +1302,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "继续", EirinaMissionaryAnal3, "", "");
+          addButton(e++, "下一步", EirinaMissionaryAnal3, "", "");
         }),
         (window.EirinaMissionaryAnal3 = function () {
           (eirinaClear(!0),
@@ -1316,7 +1316,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "继续", EirinaMissionaryAnal4, "", "");
+          addButton(e++, "下一步", EirinaMissionaryAnal4, "", "");
         }),
         (window.EirinaMissionaryAnal4 = function () {
           (eirinaClear(!0),
@@ -1332,7 +1332,7 @@
             pc.hasRealCock() && pc.didDicking(),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "继续", EirinaPostSex, "", "");
+          addButton(e++, "下一步", EirinaPostSex, "", "");
         }),
         (window.EirinaRideHer = function () {
           (eirinaClear(!0),
@@ -1346,7 +1346,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "继续", EirinaRideHer2, "", "");
+          addButton(e++, "下一步", EirinaRideHer2, "", "");
         }),
         (window.EirinaRideHer2 = function () {
           (eirinaClear(!0),
@@ -1361,7 +1361,7 @@
             processTime(15),
             pc.getDicked(eirina, pc.assPref()));
           var e = 0;
-          addButton(e++, "继续", EirinaRideHer3, "", "");
+          addButton(e++, "下一步", EirinaRideHer3, "", "");
         }),
         (window.EirinaRideHer3 = function () {
           (eirinaClear(!0),
@@ -1376,7 +1376,7 @@
             processTime(25),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "继续", EirinaPostSex, "", "");
+          addButton(e++, "下一步", EirinaPostSex, "", "");
         }),
         (window.EirinaDoggystyle = function () {
           (eirinaClear(!0),
@@ -1390,7 +1390,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "继续", EirinaDoggystyle2, "", "");
+          addButton(e++, "下一步", EirinaDoggystyle2, "", "");
         }),
         (window.EirinaDoggystyle2 = function () {
           (eirinaClear(!0),
@@ -1404,7 +1404,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "继续", EirinaDoggystyle3, "", "");
+          addButton(e++, "下一步", EirinaDoggystyle3, "", "");
         }),
         (window.EirinaDoggystyle3 = function () {
           (eirinaClear(!0),
@@ -1453,7 +1453,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "继续", EirinaPostSex, "", "");
+          addButton(e++, "下一步", EirinaPostSex, "", "");
         }),
         (window.EirinaDoggyMess = function () {
           (eirinaClear(!0),
@@ -1467,7 +1467,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "继续", EirinaPostSex, "", "");
+          addButton(e++, "下一步", EirinaPostSex, "", "");
         }),
         (window.EirinaDoggyEdged = function () {
           (eirinaClear(!0),
@@ -1482,7 +1482,7 @@
             processTime(15),
             (flags.EIRINA_EDGED = 1));
           var e = 0;
-          addButton(e++, "继续", EirinaPostSex, "", "");
+          addButton(e++, "下一步", EirinaPostSex, "", "");
         }),
         (window.EirinaTitfuck = function () {
           (eirinaClear(!0),
@@ -1496,7 +1496,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", EirinaTitfuck2, "", "");
+          addButton(e++, "下一步", EirinaTitfuck2, "", "");
         }),
         (window.EirinaTitfuck2 = function () {
           (eirinaClear(!0),
@@ -1537,7 +1537,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", EirinaPostSex, "", "");
+          addButton(e++, "下一步", EirinaPostSex, "", "");
         }),
         (window.EirinaTitfuckAss = function () {
           (eirinaClear(!0),
@@ -1551,7 +1551,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", EirinaPostSex, "", "");
+          addButton(e++, "下一步", EirinaPostSex, "", "");
         }),
         (window.EirinaPostSex = function () {
           eirinaClear(!0);
@@ -1624,7 +1624,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaPostSexStay = function () {
           (eirinaClear(!0),
@@ -1643,7 +1643,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", EirinaPostSexStay2, "", "");
+          addButton(e++, "下一步", EirinaPostSexStay2, "", "");
         }),
         (window.EirinaPostSexStay2 = function () {
           (eirinaClear(!0),
@@ -1666,7 +1666,7 @@
               ],
             ));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaPostSexSearch = function () {
           eirinaClear(!0);
@@ -1701,7 +1701,7 @@
                 "",
                 "你大概不该从阿斯特丽达指挥官的房间里拿走禁忌魔法。 ",
               ))
-            : addButton(t++, "继续", mainGameMenu, "", "");
+            : addButton(t++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaTakeBook = function () {
           (eirinaClear(),
@@ -1717,7 +1717,7 @@
             (flags.EIRINA_GRIMOIRE = 1),
             pc.safeAddItem(ITEMS.GrimoireOfCourlund));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaLeaveBook = function () {
           (eirinaClear(),
@@ -1731,7 +1731,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaPostSexFeed = function () {
           (eirinaClear(),
@@ -1746,7 +1746,7 @@
             processTime(5),
             pc.createStatusEffect(SEFFECTS.Dreamlorn, 1440));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaEdgedReward = function () {
           (eirinaClear(!0),
@@ -1764,7 +1764,7 @@
           (pc.biggestTitSize() >= cupToBreastSize("DD")
             ? (e = EirinaTitfuck)
             : pc.hasCock() && (e = EirinaDoggystyle),
-            addButton(0, "继续", e, "", ""));
+            addButton(0, "下一步", e, "", ""));
         }),
         (window.EirinaEdgedDenied = function () {
           (eirinaClear(),
@@ -1808,7 +1808,7 @@
             (flags.YNES_DISABLED_UNTIL = flags.EIRINA_DISABLED_UNTIL =
               getGameTimestamp() + 60));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaTalkPhiladrosRing = function () {
           (eirinaClear(),
@@ -11629,7 +11629,7 @@
               textify(
                 Tt ||
                   (Tt = jo([
-                    "\n    [vasko.HeShe]提到了什么关于鞭打的事情……\n    \n    [vasko.name]微笑着引导你前进[vasko.hisHer]将你弯到床边，直到你的脸贴在床单上[pc.butt]一览无余[vasko.hisHer]直率的目光；某种东西[vasko.heShe]肯定非常感激，因为[vasko.heShe]轻轻拍了一下你的脸颊，然后引导你的双手放在你的后腰处。 \n    \n    [vasko.HeShe]迅速地处理好了那些绳子，将它们缠绕并系紧，直到你的前臂被巧妙地绑在了一起；绳子的位置和紧度使得你除了肩膀之外，根本无法移动其他部位。 [vasko.heShe]还没完成呢。再去拿一段绳子来。 [vasko.heShe]这种绳索会缠绕在你的大腿上，然后用复杂的结将它们固定住，这些结会一直延伸到你的脚踝。 [var0\n        |[vasko.HeShe]一定要把你的[pc.wings]系好。 另外，还要仔细地将绳子及其结绳处整理好，确保它们不会妨碍到其他操作。\n        |[vasko.HeShe]一定要把你的[pc.tails]系好。 此外，还需要仔细地将绳子编织成绳结，以便使用。 [pc.hasTails|他们是|它是]没障碍了。\n        |[vasko.HeShe]一定要把你的[pc.wings]系好。 以及[pc.tails]同时，还要仔细地将绳子与绳结整理好，确保没有任何东西会妨碍操作或造成干扰。\n    ]\n    \n    什么时候[vasko.name]让你忙得不可开交[vasko.heShe]请[vasko.isBimbo\n        |花瓶女\n        |大师\n    ]他会花时间逐一测试它们，用手指拨动那些绳结，确保它们不会刮伤你的皮肤。 [pc.skinFurScalesNounSimple]同时[vasko.heShe]进行测试，以确保这些装置不会过于松动，从而导致使用者能够轻易挣脱。 [vasko.heShe]很满意， [vasko.heShe]退后几步，欣赏自己那静止不动的身体。 [vasko.hisHer]那个形状几乎只能从你的肩膀后面隐约看到。\n    \n    [vasko.isBimbo\n        |瓦斯卡咬了咬嘴唇，脸上浮现出最可爱的红晕。“你这样看起来真是太性感了，亲爱的。你确定不能永远留在我身边吗？好吧，这个我们以后再谈。现在，你就放松下来，让我来帮你按摩吧。否则，真的会很疼的。 \n        |你看起来真是太漂亮了，亲爱的。我想知道，如果有人看到[var1\n            |冬城\n            |霍克索恩\n        ]的冠军这样弯腰，他们会怎么想呢？现在，我建议你尽量放松。如果你紧张的话，这些击打会带来更大的疼痛。\n    ]\n    \n    你看不见那根鞭子吗？[vasko.isBimbo\n        |你真傻，亲爱的！我身上就有这样的东西啊！\n        |我不需要那个；我手头有更好的东西。\n    ]\" [vasko.HisHer]尾巴优雅地出现在你的视线中，它不断地卷曲又舒展，仿佛在调皮地逗弄着你，然后缓缓地沿着你的身体滑下来，轻柔地抚触着你[pc.butt]随着情况的发展，紧张气氛逐渐加剧。 [vasko.heShe]那绚丽的极光，点缀在[vasko.hisHer]尽头。 那种感觉会让你全身不寒而栗。然后——\n\n突然，一声清脆的响声在这个小房间里回荡，尾巴狠狠地抽打在你右臀部的敏感部位，让你忍不住发出一声尖叫。紧接着，一只冰冷的手迅速抚摸着你被抽打后的疼痛部位，用熟练的动作轻轻揉搓，缓解你的不适。\n    \n    [vasko.isBimbo\n        |就这样，亲爱的！帮我数一下，好吗？\n        |很好，很好，亲爱的。就这样；现在把它们都数出来给我听吧。\n    ]\n    \n    又一次击打，这次是打在另一侧的脸颊上，那种甜痛交织的感觉瞬间传遍了你的全身。这种感觉几乎让你无法站立，但你还勉强保持着平衡。\n\n就这样，已经两次了。\n    \n    [vasko.isBimbo\n        |对对！就是这么做的！\n        |不错。 [pc.boyGirl]， [pc.name]继续保持吧。\n    ]\n    ",
+                    "\n    [vasko.HeShe]提到了什么关于鞭打的事情……\n    \n    [vasko.name]微笑着引导你前进[vasko.hisHer]将你弯到床边，直到你的脸贴在床单上[pc.butt]一览无余[vasko.hisHer]直率的目光；某种东西[vasko.heShe]肯定非常感激，因为[vasko.heShe]轻轻拍了一下你的脸颊，然后引导你的双手放在你的后腰处。 \n    \n    [vasko.HeShe]迅速地处理好了那些绳子，将它们缠绕并系紧，直到你的前臂被巧妙地绑在了一起；绳子的位置和紧度使得你除了肩膀之外，根本无法移动其他部位。 [vasko.heShe]还没完成呢。再去拿一段绳子来。 [vasko.heShe]这种绳索会缠绕在你的大腿上，然后用复杂的结将它们固定住，这些结会一直延伸到你的脚踝。 [var0\n        |[vasko.HeShe]一定要把你的[pc.wings]系好。 另外，还要仔细地将绳子及其结绳处整理好，确保它们不会妨碍到其他操作。\n        |[vasko.HeShe]一定要把你的[pc.tails]系好。 此外，还需要仔细地将绳子编织成绳结，以便使用。 [pc.hasTails|他们是|它是]没障碍了。\n        |[vasko.HeShe]一定要把你的[pc.wings]系好。 以及[pc.tails]同时，还要仔细地将绳子与绳结整理好，确保没有任何东西会妨碍操作或造成干扰。\n    ]\n    \n    什么时候[vasko.name]让你忙得不可开交[vasko.heShe]请[vasko.isBimbo\n        |花瓶女\n        |大师\n    ]他会花时间逐一测试它们，用手指拨动那些绳结，确保它们不会刮伤你的皮肤。 [pc.skinFurScalesNounSimple]同时[vasko.heShe]进行测试，以确保这些装置不会过于松动，从而导致使用者能够轻易挣脱。 [vasko.heShe]很满意， [vasko.heShe]退后几步，欣赏自己那静止不动的身体。 [vasko.hisHer]那个形状几乎只能从你的肩膀后面隐约看到。\n    \n    [vasko.isBimbo\n        |瓦斯卡咬了咬嘴唇，脸上浮现出最可爱的红晕。“你这样看起来真是太性感了，亲爱的。你确定不能永远留在我身边吗？好吧，这个我们以后再谈。现在，你就放松下来，让我来帮你按摩吧。否则，真的会很疼的。 \n        |你看起来真是太漂亮了，亲爱的。我想知道，如果有人看到[var1\n            |冬城\n            |鹰棘镇\n        ]的冠军这样弯腰，他们会怎么想呢？现在，我建议你尽量放松。如果你紧张的话，这些击打会带来更大的疼痛。\n    ]\n    \n    你看不见那根鞭子吗？[vasko.isBimbo\n        |你真傻，亲爱的！我身上就有这样的东西啊！\n        |我不需要那个；我手头有更好的东西。\n    ]\" [vasko.HisHer]尾巴优雅地出现在你的视线中，它不断地卷曲又舒展，仿佛在调皮地逗弄着你，然后缓缓地沿着你的身体滑下来，轻柔地抚触着你[pc.butt]随着情况的发展，紧张气氛逐渐加剧。 [vasko.heShe]那绚丽的极光，点缀在[vasko.hisHer]尽头。 那种感觉会让你全身不寒而栗。然后——\n\n突然，一声清脆的响声在这个小房间里回荡，尾巴狠狠地抽打在你右臀部的敏感部位，让你忍不住发出一声尖叫。紧接着，一只冰冷的手迅速抚摸着你被抽打后的疼痛部位，用熟练的动作轻轻揉搓，缓解你的不适。\n    \n    [vasko.isBimbo\n        |就这样，亲爱的！帮我数一下，好吗？\n        |很好，很好，亲爱的。就这样；现在把它们都数出来给我听吧。\n    ]\n    \n    又一次击打，这次是打在另一侧的脸颊上，那种甜痛交织的感觉瞬间传遍了你的全身。这种感觉几乎让你无法站立，但你还勉强保持着平衡。\n\n就这样，已经两次了。\n    \n    [vasko.isBimbo\n        |对对！就是这么做的！\n        |不错。 [pc.boyGirl]， [pc.name]继续保持吧。\n    ]\n    ",
                   ])),
               ),
               [
