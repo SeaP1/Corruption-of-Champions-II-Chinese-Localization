@@ -431,7 +431,7 @@
           (addButton(e++, "外观", HrethaAppearance, "", ""),
             addButton(
               e++,
-              "聊天",
+              "对话",
               HrethaTalkIntro,
               "",
               "和赫蕾莎攀谈几句吧。",
@@ -1538,7 +1538,7 @@
           ),
             addButton(
               e++,
-              "聊天",
+              "对话",
               InfrithTalk,
               "",
               "问问她是否有时间聊天。",
@@ -6902,7 +6902,7 @@
           var e = 0;
           (addButton(
             e++,
-            "聊天",
+            "对话",
             YlvidTalk,
             "",
             "和这位兽人吟游诗人聊几句吧。",

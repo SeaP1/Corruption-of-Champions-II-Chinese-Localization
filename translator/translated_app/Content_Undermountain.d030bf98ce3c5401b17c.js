@@ -1118,7 +1118,7 @@
           ),
             addButton(
               e++,
-              "聊天",
+              "对话",
               KoboldQueenTalk,
               "",
               "去和那个体型巨大的狗头人搭讪吧。",
@@ -2928,7 +2928,7 @@
             ),
             addButton(
               e++,
-              "没关系",
+              "算了",
               function () {
                 (niharaClear(),
                   output(
@@ -2980,7 +2980,7 @@
           (addButton(e++, "外观", NiharaAppearance, "", ""),
             addButton(
               e++,
-              "聊天",
+              "对话",
               NiharaTalk,
               "",
               "和那只猫聊聊天吧。",
@@ -3315,7 +3315,7 @@
           var e = 0;
           (addButton(
             e++,
-            "休息吧",
+            "休息",
             function () {
               (niharaClear(!0),
                 output(
@@ -3398,7 +3398,7 @@
           var e = 0;
           (addButton(
             e++,
-            "休息吧",
+            "休息",
             function () {
               (niharaClear(!0),
                 output(
@@ -3456,7 +3456,7 @@
           var e = 0;
           (addButton(
             e++,
-            "休息吧",
+            "休息",
             function () {
               (niharaClear(!0),
                 output(
@@ -3972,7 +3972,7 @@
           var e = 0;
           (addButton(
             e++,
-            "聊天",
+            "对话",
             NiharaStargazingIntroTalk,
             "",
             "接受妮哈拉的邀请，一起去湖边享受一段愉快的聊天吧；她现在提出这个建议，肯定是有很多事情想要倾诉的。",
@@ -5815,9 +5815,9 @@
           ),
             addButton(
               e++,
-              "聊天",
+              "对话",
               RaizelTalk,
-              "聊天",
+              "对话",
               "自从你们俩开始更频繁地交流以来，你就觉得雷泽尔一定非常渴望有人能真正陪伴在她身边。",
             ),
             addButton(
@@ -7922,7 +7922,7 @@
       var ee = function () {
         var e = 0;
         (addButton(e++, "外观", SanCaeFarmAppearance, "", ""),
-          addButton(e++, "聊天", SanCaeFarmTalk, "", ""),
+          addButton(e++, "对话", SanCaeFarmTalk, "", ""),
           flags.SANCAE_FREE_TIME &&
             addButton(e++, "赌博", SanCaeFarmGamble, "", ""),
           addButton(e++, "性行为", SanCaeFarmSex, "", ""),

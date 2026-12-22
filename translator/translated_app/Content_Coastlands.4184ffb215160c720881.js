@@ -1477,7 +1477,7 @@
               "",
               "现在，那张木桌上只堆着各种各样的杂物了，而不再有那些杂物和一对剑。",
             ),
-            addButton(14, "没关系", MaidensbaneVictoryMenu, "", ""));
+            addButton(14, "算了", MaidensbaneVictoryMenu, "", ""));
         }),
         (window.MaidensbaneTreasureBikini = function () {
           (maidensbaneClear(),
@@ -2132,7 +2132,7 @@
             ),
             addButton(
               e++,
-              "没关系",
+              "算了",
               OrcRaidersRansom,
               "",
               "其实，你更希望自己的战利品是以黄金的形式获得的。",
@@ -2488,7 +2488,7 @@
             (flags.PEXI_HUNTERS_MET = 1));
           var t = 0;
           return (
-            addButton(t++, "下一个", PexiHuntersFirstEncounter2, "", ""),
+            addButton(t++, "下一步", PexiHuntersFirstEncounter2, "", ""),
             !0
           );
         }),
@@ -2689,7 +2689,7 @@
             processTime(120),
             PlayerParty.HPAll(70));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersWrestle = function () {
           if (!flags.PEXI_HUNTERS_WRESTLE) return PexiHuntersWrestleFirst();
@@ -2762,7 +2762,7 @@
             processTime(120),
             PlayerParty.HPAll(70));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersTrade = function () {
           (pexiHuntersClear(),
@@ -2778,7 +2778,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             function () {
               ui.showShop(
                 [
@@ -2999,7 +2999,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             pc.hasCock() ? PexiHuntersFuckSlitDick : PexiHuntersFuckSlitVag,
             "",
             "",
@@ -3017,7 +3017,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitDick2, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitDick2, "", "");
         }),
         (window.PexiHuntersFuckSlitDick2 = function () {
           (pexiHuntersClear(!0),
@@ -3031,7 +3031,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitDick3, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitDick3, "", "");
         }),
         (window.PexiHuntersFuckSlitDick3 = function () {
           (pexiHuntersClear(!0),
@@ -3047,7 +3047,7 @@
             pc.didDicking(),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersFuckSlitVag = function () {
           (pexiHuntersClear(!0),
@@ -3061,7 +3061,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag2, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag2, "", "");
         }),
         (window.PexiHuntersFuckSlitVag2 = function () {
           (pexiHuntersClear(!0),
@@ -3075,7 +3075,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag3, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag3, "", "");
         }),
         (window.PexiHuntersFuckSlitVag3 = function () {
           (pexiHuntersClear(!0),
@@ -3089,7 +3089,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag4, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag4, "", "");
         }),
         (window.PexiHuntersFuckSlitVag4 = function () {
           (pexiHuntersClear(!0),
@@ -3105,7 +3105,7 @@
             pc.holeChange(GLOBALS.VOL_AVERAGE, !1),
             pc.addVaginalFill(2e3));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag5, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag5, "", "");
         }),
         (window.PexiHuntersFuckSlitVag5 = function () {
           (pexiHuntersClear(!0),
@@ -3120,7 +3120,7 @@
             processTime(20),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersTitjob = function () {
           (pexiHuntersClear(!0),
@@ -3134,7 +3134,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob2, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob2, "", "");
         }),
         (window.PexiHuntersTitjob2 = function () {
           (pexiHuntersClear(!0),
@@ -3148,7 +3148,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob3, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob3, "", "");
         }),
         (window.PexiHuntersTitjob3 = function () {
           (pexiHuntersClear(!0),
@@ -3162,7 +3162,7 @@
             ),
             processTime(20));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob4, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob4, "", "");
         }),
         (window.PexiHuntersTitjob4 = function () {
           (pexiHuntersClear(!0),
@@ -3176,7 +3176,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob5, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob5, "", "");
         }),
         (window.PexiHuntersTitjob5 = function () {
           (pexiHuntersClear(!0),
@@ -3190,7 +3190,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob6, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob6, "", "");
         }),
         (window.PexiHuntersTitjob6 = function () {
           (pexiHuntersClear(!0),
@@ -3206,7 +3206,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersVictoryMerge = function () {
           (pexiHuntersClear(),
@@ -3220,7 +3220,7 @@
             ),
             processTime(120));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersDefeat = function () {
           (pexiHuntersClear(!0),
@@ -3239,7 +3239,7 @@
           pc.biggestTitSize() >= cupToBreastSize("D") &&
             e.push(PexiHuntersConfidence);
           var t = 0;
-          addButton(t++, "下一个", randCollection(e), "", "");
+          addButton(t++, "下一步", randCollection(e), "", "");
         }),
         (window.PexiHuntersRide = function () {
           (pexiHuntersClear(!0),
@@ -3253,7 +3253,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide2, "", "");
+          addButton(e++, "下一步", PexiHuntersRide2, "", "");
         }),
         (window.PexiHuntersRide2 = function () {
           (pexiHuntersClear(!0),
@@ -3267,7 +3267,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide3, "", "");
+          addButton(e++, "下一步", PexiHuntersRide3, "", "");
         }),
         (window.PexiHuntersRide3 = function () {
           (pexiHuntersClear(!0),
@@ -3281,7 +3281,7 @@
             ),
             processTime(20));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide4, "", "");
+          addButton(e++, "下一步", PexiHuntersRide4, "", "");
         }),
         (window.PexiHuntersRide4 = function () {
           (pexiHuntersClear(!0),
@@ -3295,7 +3295,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide5, "", "");
+          addButton(e++, "下一步", PexiHuntersRide5, "", "");
         }),
         (window.PexiHuntersRide5 = function () {
           (pexiHuntersClear(!0),
@@ -3312,7 +3312,7 @@
             pc.addVagAssFill(2e3),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersLossMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersLossMerge, "", "");
         }),
         (window.PexiHuntersOral = function () {
           (pexiHuntersClear(!0),
@@ -3326,7 +3326,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersOral2, "", "");
+          addButton(e++, "下一步", PexiHuntersOral2, "", "");
         }),
         (window.PexiHuntersOral2 = function () {
           (pexiHuntersClear(!0),
@@ -3340,7 +3340,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersOral3, "", "");
+          addButton(e++, "下一步", PexiHuntersOral3, "", "");
         }),
         (window.PexiHuntersOral3 = function () {
           (pexiHuntersClear(!0),
@@ -3354,7 +3354,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersOral4, "", "");
+          addButton(e++, "下一步", PexiHuntersOral4, "", "");
         }),
         (window.PexiHuntersOral4 = function () {
           (pexiHuntersClear(!0),
@@ -3370,7 +3370,7 @@
             pc.addOralFill(2e3),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersLossMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersLossMerge, "", "");
         }),
         (window.PexiHuntersConfidence = function () {
           (pexiHuntersClear(!0),
@@ -3384,7 +3384,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersConfidence2, "", "");
+          addButton(e++, "下一步", PexiHuntersConfidence2, "", "");
         }),
         (window.PexiHuntersConfidence2 = function () {
           (pexiHuntersClear(!0),
@@ -3398,7 +3398,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersConfidence3, "", "");
+          addButton(e++, "下一步", PexiHuntersConfidence3, "", "");
         }),
         (window.PexiHuntersConfidence3 = function () {
           (pexiHuntersClear(!0),
@@ -3412,7 +3412,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersConfidence4, "", "");
+          addButton(e++, "下一步", PexiHuntersConfidence4, "", "");
         }),
         (window.PexiHuntersConfidence4 = function () {
           (pexiHuntersClear(!0),
@@ -3426,7 +3426,7 @@
             ),
             processTime(20));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersLossMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersLossMerge, "", "");
         }),
         (window.PexiHuntersLossMerge = function () {
           (pexiHuntersClear(),
@@ -3440,7 +3440,7 @@
             ),
             processTime(120));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     39310: () => {
@@ -4538,7 +4538,7 @@
           ),
             addButton(
               e++,
-              "还是算了",
+              "算了",
               function () {
                 (reniaClear(),
                   output(
@@ -5177,7 +5177,7 @@
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
                   pc.didDicking(),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "那个目光凶狠的狐人族正被冷落在一边。也许你能帮上点忙。",
@@ -5200,7 +5200,7 @@
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
                   pc.didDicking(),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "她有一双修长、肌肉结实的长腿。你等不及想看它们颤抖起来的样子。",
@@ -5235,7 +5235,7 @@
                   ),
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "这么可爱的姑娘只能自己撸，太可惜了。你可以帮帮她们。",

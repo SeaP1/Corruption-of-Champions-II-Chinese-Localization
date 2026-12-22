@@ -656,7 +656,7 @@ var __cnSelectLabelMap={"Afro":"爆炸头","Afro Ponytail":"爆炸头马尾","Af
                         return (
                           addButton(
                             0,
-                            "休息吧",
+                            "休息",
                             function () {
                               (ataniClear(!0),
                                 output(
@@ -2477,7 +2477,7 @@ var __cnSelectLabelMap={"Afro":"爆炸头","Afro Ponytail":"爆炸头马尾","Af
           ),
             addButton(
               e++,
-              "聊天",
+              "对话",
               ZuzaanTalk,
               "",
               "可以向祖赞询问各种问题。",
@@ -2937,7 +2937,7 @@ var __cnSelectLabelMap={"Afro":"爆炸头","Afro Ponytail":"爆炸头马尾","Af
           ),
             addButton(
               e++,
-              "聊天",
+              "对话",
               KaviTalk,
               "",
               "可以向卡维询问许多话题。",
@@ -3496,7 +3496,7 @@ var __cnSelectLabelMap={"Afro":"爆炸头","Afro Ponytail":"爆炸头马尾","Af
             addButton(e++, "服务", MarefolkStylistsServices, "", ""),
             addButton(
               e++,
-              "聊天",
+              "对话",
               MarefolkStylistsTalk,
               "",
               "先稍微了解一下他们吧。",
@@ -5053,7 +5053,7 @@ var __cnSelectLabelMap={"Afro":"爆炸头","Afro Ponytail":"爆炸头马尾","Af
                   ),
                   addButton(
                     1,
-                    "聊天",
+                    "对话",
                     TarahPupperidgeConvoBattle,
                     "",
                     "试图说服塔拉。[pc.isBimbo|毫无漏洞的逻辑|对话]。",
@@ -5634,7 +5634,7 @@ var __cnSelectLabelMap={"Afro":"爆炸头","Afro Ponytail":"爆炸头马尾","Af
             tarah.romantic() &&
               (addButton(
                 e++,
-                "聊天",
+                "对话",
                 TarahTalk,
                 "",
                 "和那个花斑小傻妞聊聊吧。",

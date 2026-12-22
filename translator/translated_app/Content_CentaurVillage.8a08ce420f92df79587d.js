@@ -6886,7 +6886,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                   ),
                   addButton(
                     1,
-                    "休息吧",
+                    "休息",
                     function () {
                       (ahmriClear(!0),
                         output(

@@ -1587,7 +1587,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
             ),
             addButton(
               o++,
-              "休息吧",
+              "休息",
               function () {
                 (clearAll(),
                   author("Savin"),
@@ -6541,7 +6541,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
             ),
             addButton(
               e++,
-              "聊天",
+              "对话",
               KiyokoTalk,
               "",
               "和这样一位性感迷人的女士聊天，真是别有一番滋味，不是吗？",
@@ -12436,7 +12436,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                     ),
                   ),
                   processTime(1),
-                  addButton(0, "下一个", ShipFuckyWucky));
+                  addButton(0, "下一步", ShipFuckyWucky));
               },
               "",
               "这太危险了，而且你也不清楚能否从中获得什么实质性的东西。现在正是该退缩的时候了，否则你可能会做出让自己后悔的事情。",
@@ -12648,7 +12648,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                     incFlag("GWEYR_FUCKY_WUCKY")),
             (flags.GWEYR_SHIP_LIQUOR = 1),
             processTime(2),
-            addButton(0, "下一个", ShipFuckyWucky));
+            addButton(0, "下一步", ShipFuckyWucky));
         }),
         (window.ShipInteriorEasel = function () {
           (J(),
@@ -12662,7 +12662,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
             ),
             (flags.GWEYR_SHIP_EASEL = 1),
             processTime(1),
-            addButton(0, "下一个", ShipFuckyWucky));
+            addButton(0, "下一步", ShipFuckyWucky));
         }),
         (window.ShipInteriorCupboard = function () {
           (J(),
@@ -13005,7 +13005,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                     ),
                   addButton(
                     14,
-                    "没关系",
+                    "算了",
                     function () {
                       (R(),
                         output(
@@ -14338,7 +14338,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
                                 processTime(25, 3),
                                 addButton(
                                   0,
-                                  "下一个",
+                                  "下一步",
                                   function () {
                                     (clearAll(),
                                       author("B"),
@@ -18658,9 +18658,9 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
           return (
             addButton(
               e++,
-              "聊天",
+              "对话",
               VarenaBathsWarriorRamienTalk,
-              "聊天",
+              "对话",
               "试着去和那个大块头谈谈。",
             ),
             flags.V_BATHS_RAMIEN_PP ||
@@ -18757,9 +18757,9 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
               ),
               addButton(
                 t++,
-                "聊天",
+                "对话",
                 VarenaBathsWarriorRamienTalk,
-                "聊天",
+                "对话",
                 "试着去和那个大块头谈谈。",
               ))
             : ((flags.V_BATHS_RAMIEN = 1),
@@ -27491,7 +27491,7 @@ globalThis.cnButtonLabel=globalThis.cnButtonLabel||function(e){var t=String(e==n
             addButton(0, "外观", KinuAppearance, "", ""),
             addButton(
               1,
-              "聊天",
+              "对话",
               KinuTalk,
               "",
               "和你的女儿聊聊天吧",

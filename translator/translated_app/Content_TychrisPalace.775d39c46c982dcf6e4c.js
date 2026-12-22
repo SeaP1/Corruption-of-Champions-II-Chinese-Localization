@@ -438,7 +438,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", EirinaIntroHelpThem2, "", "");
+          addButton(e++, "下一步", EirinaIntroHelpThem2, "", "");
         }),
         (window.EirinaIntroHelpThem2 = function () {
           (eirinaClear(),
@@ -494,7 +494,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", EirinaIntroHelpCombine, "", "");
+          addButton(e++, "下一步", EirinaIntroHelpCombine, "", "");
         }),
         (window.EirinaIntroLetWork = function () {
           (eirinaClear(),
@@ -508,7 +508,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", EirinaIntroHelpCombine, "", "");
+          addButton(e++, "下一步", EirinaIntroHelpCombine, "", "");
         }),
         (window.EirinaIntroGropeYnes = function () {
           (ynesClear(!0),
@@ -537,7 +537,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", EirinaIntroHelpCombine2, "", "");
+          addButton(e++, "下一步", EirinaIntroHelpCombine2, "", "");
         }),
         (window.EirinaIntroHelpCombine2 = function () {
           (ynesClear(!0),
@@ -583,7 +583,7 @@
             processTime(5),
             pc.addPower(POWERS.IllusoryOvulation));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaIntroGoAlong = function () {
           (ynesClear(!0),
@@ -597,7 +597,7 @@
             ),
             processTime(12));
           var e = 0;
-          addButton(e++, "下一个", EirinaIntroGoAlong2, "", "");
+          addButton(e++, "下一步", EirinaIntroGoAlong2, "", "");
         }),
         (window.EirinaIntroGoAlong2 = function () {
           (ynesClear(!0),
@@ -617,7 +617,7 @@
             processTime(15),
             pc.hasCock() && pc.didDicking());
           var e = 0;
-          addButton(e++, "下一个", EirinaIntroGoAlong3, "", "");
+          addButton(e++, "下一步", EirinaIntroGoAlong3, "", "");
         }),
         (window.EirinaIntroGoAlong3 = function () {
           (ynesClear(!0),
@@ -677,7 +677,7 @@
             (flags.YNES_RITUAL_LIKE = 1),
             pc.addPower(POWERS.IllusoryOvulation));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaIntroNeverAgain = function () {
           (eirinaClear(),
@@ -696,7 +696,7 @@
             pc.addPower(POWERS.IllusoryOvulation),
             (flags.YNES_RITUAL_LIKE = 0));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.EirinaApproach = function () {
           if (flags.EIRINA_EDGED) return EirinaEdgedApproach();
@@ -742,7 +742,7 @@
         (window.EirinaMenu = function () {
           clearMenu();
           var e = 0;
-          (addButton(e++, "交谈", EirinaTalk, "", "与艾瑞娜聊聊。"),
+          (addButton(e++, "对话", EirinaTalk, "", "与艾瑞娜聊聊。"),
             (flags.EIRINA_FLIRT && 2 !== flags.EIRINA_FLIRT) ||
               addButton(e++, "调情", EirinaFlirt, "", ""),
             !flags.KYTHIE_TLK_PHILANDER ||
@@ -2065,7 +2065,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(),
                   processTime(10, 3),
@@ -2094,7 +2094,7 @@
                   ])),
               ),
             ),
-            addButton(0, "下一个", ElectraShopMenu, "", ""));
+            addButton(0, "下一步", ElectraShopMenu, "", ""));
         }),
         (window.ElectraShopMenu = function () {
           var e =
@@ -2126,7 +2126,7 @@
                 },
               ],
             ),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.ElectraStallClose = function (e) {
           (te(),
@@ -2145,7 +2145,7 @@
                 },
               ],
             ),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.ElectraTalkKohakku = function () {
           (te(),
@@ -2488,7 +2488,7 @@
                         ),
                         addButton(
                           0,
-                          "下一个",
+                          "下一步",
                           function () {
                             (te(!0),
                               ne(),
@@ -2501,7 +2501,7 @@
                                 ),
                               ),
                               pc.orgasm(),
-                              addButton(0, "下一个", mainGameMenu, "", ""));
+                              addButton(0, "下一步", mainGameMenu, "", ""));
                           },
                           "",
                           "",
@@ -2529,7 +2529,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(!0),
                   processTime(10, 3),
@@ -2543,7 +2543,7 @@
                   ),
                   addButton(
                     0,
-                    "下一个",
+                    "下一步",
                     function () {
                       (te(!0),
                         processTime(10, 3),
@@ -2557,7 +2557,7 @@
                         ),
                         addButton(
                           0,
-                          "下一个",
+                          "下一步",
                           ElectraSexDoggyMilkConverge,
                           "",
                           "",
@@ -2584,7 +2584,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(!0),
                   processTime(10, 3),
@@ -2598,7 +2598,7 @@
                   ),
                   addButton(
                     0,
-                    "下一个",
+                    "下一步",
                     function () {
                       (te(!0),
                         processTime(10, 3),
@@ -2612,7 +2612,7 @@
                         ),
                         addButton(
                           0,
-                          "下一个",
+                          "下一步",
                           ElectraSexDoggyMilkConverge,
                           "",
                           "",
@@ -2637,7 +2637,7 @@
                   ])),
               ),
             ),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.ElectraSex69 = function () {
           (te(!0),
@@ -2652,7 +2652,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(!0),
                   processTime(10, 3),
@@ -2668,8 +2668,8 @@
                     ? (addButton(0, "专注肉棒", ElectraSex69Cock, "", ""),
                       addButton(1, "专注小穴", ElectraSex69Vag, "", ""))
                     : pc.hasCock()
-                      ? addButton(0, "下一个", ElectraSex69Cock, "", "")
-                      : addButton(0, "下一个", ElectraSex69Vag, "", ""));
+                      ? addButton(0, "下一步", ElectraSex69Cock, "", "")
+                      : addButton(0, "下一步", ElectraSex69Vag, "", ""));
               },
               "",
               "",
@@ -2688,7 +2688,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(!0),
                   processTime(10, 3),
@@ -2700,7 +2700,7 @@
                         ])),
                     ),
                   ),
-                  addButton(0, "下一个", ElectraSex69Converge, "", ""));
+                  addButton(0, "下一步", ElectraSex69Converge, "", ""));
               },
               "",
               "",
@@ -2719,7 +2719,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(!0),
                   processTime(10, 3),
@@ -2733,7 +2733,7 @@
                   ),
                   addButton(
                     0,
-                    "下一个",
+                    "下一步",
                     function () {
                       (te(!0),
                         processTime(10, 3),
@@ -2745,7 +2745,7 @@
                               ])),
                           ),
                         ),
-                        addButton(0, "下一个", ElectraSex69Converge, "", ""));
+                        addButton(0, "下一步", ElectraSex69Converge, "", ""));
                     },
                     "",
                     "",
@@ -2767,7 +2767,7 @@
               ),
             ),
             pc.orgasm(),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.ElectraSexFullNelson = function () {
           (te(!0),
@@ -2782,7 +2782,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(!0),
                   processTime(10, 3),
@@ -2796,7 +2796,7 @@
                   ),
                   addButton(
                     0,
-                    "下一个",
+                    "下一步",
                     function () {
                       (te(!0),
                         processTime(10, 3),
@@ -2810,7 +2810,7 @@
                         ),
                         addButton(
                           0,
-                          "下一个",
+                          "下一步",
                           function () {
                             (te(!0),
                               processTime(10, 3),
@@ -2824,7 +2824,7 @@
                               ),
                               addButton(
                                 0,
-                                "下一个",
+                                "下一步",
                                 function () {
                                   (te(!0),
                                     processTime(10, 3),
@@ -2838,7 +2838,7 @@
                                     ),
                                     addButton(
                                       0,
-                                      "下一个",
+                                      "下一步",
                                       function () {
                                         (te(!0),
                                           processTime(10, 3),
@@ -2852,7 +2852,7 @@
                                           ),
                                           addButton(
                                             0,
-                                            "下一个",
+                                            "下一步",
                                             function () {
                                               (te(!0),
                                                 ne(),
@@ -2868,7 +2868,7 @@
                                                 pc.didDicking(),
                                                 addButton(
                                                   0,
-                                                  "下一个",
+                                                  "下一步",
                                                   mainGameMenu,
                                                   "",
                                                   "",
@@ -2911,7 +2911,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (te(!0),
                   processTime(10, 3),
@@ -2925,7 +2925,7 @@
                   ),
                   addButton(
                     0,
-                    "下一个",
+                    "下一步",
                     function () {
                       (te(!0),
                         output(
@@ -2938,7 +2938,7 @@
                         ),
                         pc.orgasm(),
                         pc.milked(),
-                        addButton(0, "下一个", mainGameMenu, "", ""));
+                        addButton(0, "下一步", mainGameMenu, "", ""));
                     },
                     "",
                     "",
@@ -3026,7 +3026,7 @@
         (window.KythieMenu = function () {
           clearMenu();
           var e = 0;
-          (addButton(e++, "交谈", KythieTalk, "", "坐下来聊一会儿。"),
+          (addButton(e++, "对话", KythieTalk, "", "坐下来聊一会儿。"),
             addButton(
               e++,
               "调情",
@@ -3710,7 +3710,7 @@
             "",
             "看看莱斯特拉吧。",
           ),
-            addButton(e++, "聊天", LystraTalk, "", "与莱斯特拉聊天。"),
+            addButton(e++, "对话", LystraTalk, "", "与莱斯特拉聊天。"),
             flags.LYSTRA_TLK_TYCHRIS &&
               flags.LYSTRA_TLK_HERSELF &&
               flags.LYSTRA_TLK_LIBRARY &&
@@ -3897,8 +3897,8 @@
             lystra.flirt(1));
           var e = 0;
           lystra.flirt() >= 3
-            ? addButton(e++, "下一个", LystraSexVirginityLoss, "", "")
-            : addButton(e++, "下一个", mainGameMenu, "", "");
+            ? addButton(e++, "下一步", LystraSexVirginityLoss, "", "")
+            : addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.LystraPrivateTime = function () {
           (lystraClear(),
@@ -3966,7 +3966,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", LystraReading2, "", "");
+          addButton(e++, "下一步", LystraReading2, "", "");
         }),
         (window.LystraReading2 = function () {
           (lystraClear(),
@@ -3980,7 +3980,7 @@
             ),
             processTime(23));
           var e = 0;
-          addButton(e++, "下一个", LystraRelaxMerge, "", "");
+          addButton(e++, "下一步", LystraRelaxMerge, "", "");
         }),
         (window.LystraCuddle = function () {
           (lystraClear(),
@@ -3994,7 +3994,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", LystraRelaxMerge, "", "");
+          addButton(e++, "下一步", LystraRelaxMerge, "", "");
         }),
         (window.LystraRelaxMerge = function () {
           (lystraClear(),
@@ -4008,7 +4008,7 @@
             ),
             finishSleep());
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.LystraSex = function () {
           (lystraClear(),
@@ -4022,7 +4022,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", LystraSex2, "", "");
+          addButton(e++, "下一步", LystraSex2, "", "");
         }),
         (window.LystraSex2 = function () {
           (lystraClear(!0),
@@ -4134,7 +4134,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", LystraMissionary2, "", "");
+          addButton(e++, "下一步", LystraMissionary2, "", "");
         }),
         (window.LystraMissionary2 = function () {
           (lystraClear(!0),
@@ -4150,7 +4150,7 @@
             pc.hasRealCock() && (pc.didDicking(), lystra.getDicked(pc, !1)),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraEatHer = function () {
           (lystraClear(!0),
@@ -4172,7 +4172,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", LystraEatHer2, "", "");
+          addButton(e++, "下一步", LystraEatHer2, "", "");
         }),
         (window.LystraEatHer2 = function () {
           (lystraClear(!0),
@@ -4186,7 +4186,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraFingering = function () {
           (lystraClear(!0),
@@ -4200,7 +4200,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", LystraFingering2, "", "");
+          addButton(e++, "下一步", LystraFingering2, "", "");
         }),
         (window.LystraFingering2 = function () {
           (lystraClear(!0),
@@ -4214,7 +4214,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraTitfuck = function () {
           (lystraClear(!0),
@@ -4229,7 +4229,7 @@
             processTime(25),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraBoobWorship = function () {
           (lystraClear(!0),
@@ -4243,7 +4243,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", LystraBoobWorship2, "", "");
+          addButton(e++, "下一步", LystraBoobWorship2, "", "");
         }),
         (window.LystraBoobWorship2 = function () {
           (lystraClear(!0),
@@ -4281,7 +4281,7 @@
             ),
             processTime(30));
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraDoggystyle = function () {
           (lystraClear(!0),
@@ -4295,7 +4295,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", LystraDoggystyle2, "", "");
+          addButton(e++, "下一步", LystraDoggystyle2, "", "");
         }),
         (window.LystraDoggystyle2 = function () {
           (lystraClear(!0),
@@ -4311,7 +4311,7 @@
             pc.hasRealCock() && (pc.didDicking(), lystra.getDicked(pc)),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraMilking = function () {
           (lystraClear(!0),
@@ -4325,7 +4325,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", LystraMilking2, "", "");
+          addButton(e++, "下一步", LystraMilking2, "", "");
         }),
         (window.LystraMilking2 = function () {
           (lystraClear(!0),
@@ -4341,7 +4341,7 @@
             pc.hasRealCock() &&
               (pc.didDicking(), lystra.getDicked(pc, !1), pc.orgasm()));
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraBotezuri = function () {
           (lystraClear(!0),
@@ -4355,7 +4355,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", LystraBotezuri2, "", "");
+          addButton(e++, "下一步", LystraBotezuri2, "", "");
         }),
         (window.LystraBotezuri2 = function () {
           (lystraClear(!0),
@@ -4370,7 +4370,7 @@
             processTime(25),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraMatingPress = function () {
           (lystraClear(!0),
@@ -4384,7 +4384,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", LystraMatingPress2, "", "");
+          addButton(e++, "下一步", LystraMatingPress2, "", "");
         }),
         (window.LystraMatingPress2 = function () {
           (lystraClear(!0),
@@ -4400,7 +4400,7 @@
             pc.hasRealCock() && (pc.didDicking(), lystra.getDicked(pc)),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", LystraPostSex, "", "");
+          addButton(e++, "下一步", LystraPostSex, "", "");
         }),
         (window.LystraSexVirginityLoss = function () {
           (lystraClear(!0),
@@ -4414,7 +4414,7 @@
             ),
             processTime(14));
           var e = 0;
-          addButton(e++, "下一个", LystraSexVirginityLoss2, "", "");
+          addButton(e++, "下一步", LystraSexVirginityLoss2, "", "");
         }),
         (window.LystraSexVirginityLoss2 = function () {
           (lystraClear(!0),
@@ -4430,7 +4430,7 @@
             pc.hasRealCock() && (pc.didDicking(), lystra.getDicked(pc, !1)),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", LystraSexVirginityLoss3, "", "");
+          addButton(e++, "下一步", LystraSexVirginityLoss3, "", "");
         }),
         (window.LystraSexVirginityLoss3 = function () {
           (lystraClear(!0),
@@ -4445,7 +4445,7 @@
             finishSleep(),
             incFlag("LYSTRA_FUCKED"));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.LystraPostSex = function () {
           (lystraClear(!0),
@@ -4460,7 +4460,7 @@
             finishSleep(),
             incFlag("LYSTRA_FUCKED"));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.LystraEggLaid = function () {
           if (void 0 === flags.ALBA_EGG_TS) return LystraAlbaLaid();
@@ -4615,7 +4615,7 @@
             ),
             processTime(240));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.AlbaChat = function () {
           (lystraClear(),
@@ -4629,7 +4629,7 @@
             ),
             processTime(120));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     10799: () => {
@@ -4939,7 +4939,7 @@
                 ),
                 (flags.WAY_TYCHRISP = 1),
                 inDungeon && exitDungeon(),
-                addButton(0, "下一个", mainGameMenu, "", ""));
+                addButton(0, "下一步", mainGameMenu, "", ""));
             },
           ),
             addGatedButton(
@@ -5051,7 +5051,7 @@
             (flags.KYTHIE_JEWELS = 1),
             pc.safeAddItem(ITEMS.SalamanderJewelry));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.TychrisPJewelryThief = function () {
           (clearAll(),
@@ -5067,7 +5067,7 @@
             processTime(5),
             (flags.TYCHRIS_JEWELRY_EVENT = 1));
           var e = 0;
-          return (addButton(e++, "下一个", mainGameMenu, "", ""), !0);
+          return (addButton(e++, "下一步", mainGameMenu, "", ""), !0);
         }),
         (window.TychrisPEmissaryEvent = function () {
           return (
@@ -5084,7 +5084,7 @@
             (flags.TYCHRIS_EMISSARY_EVENT = 1),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (tethysClear(),
                   output(
@@ -5096,7 +5096,7 @@
                     ),
                   ),
                   processTime(5, 5),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -5378,7 +5378,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             function () {
               return navTo("TYCHRISP_L18");
             },
@@ -5526,7 +5526,7 @@
               textify(
                 S ||
                   (S = _([
-                    "\n    你偷偷地瞥了一眼门的方向，然后迅速抓起最近那堆文件，开始拆开它们。最好动作快点。你开始快速浏览每一页的内容，寻找任何看起来不寻常的地方。正如你所预料的，这些文件大多是销售合同，或者是与该城邦各贸易伙伴之间的往来信件，内容多是关于魔法炼金材料或材料的采购事宜。还有几封来自霍尔米诺尼亚贵族的信件，他们在信中抱怨瓦斯科拒绝了他们的女儿作为学徒的请求。一位名叫瓦斯科的商人写了一封情书，在城里的酒馆里与某人一起喝了些酒……这一切看起来都再普通不过了！\n    \n    至少，在你发现那封情书的背面还有另一行字之前，一切似乎都那么平常。当你终于停下来仔细查看那封信时，你发现上面的字确实是瓦斯科写的——他似乎只是把那张空白的羊皮纸当作草稿纸用了，之后就完全忘记了这件事。 \n    \n    这里面是什么？”你低声说道。\n    \n    这是一份草草拟就的合同，页面上到处都是墨水渍和蜡滴的痕迹。看样子，可能还有一两处油渍。\n    \n    <i>关于位于鹰棘镇男爵领地南部山谷中的一座古老寺庙的位置：7,000 E.Hawks。如果冒险前往取回该寺庙，还可获得3,000 E.Hawks的奖励。\n    \n    关于找回一个被施了魔法的圣杯：需要支付20,000 E.Hawks，同时还会获得一枚被施了魔法的戒指。\n    \n    付款凭证及交换的物品：\n    \n    瓦斯科\n    查里斯 en Rocha</i>\n    \n    下装那些签名…… [flags.CHARYS_NAME\n        |你听说过查里斯这个名字，还有收获谷南部的那座神庙……难道是瓦斯科大师指使她去那里进行探索的吗？但既然她已经找到了这个……被施了魔法的圣杯，那她当初去那里到底是为了什么呢？也许她是想贪图更多的遗物，结果却因为自己的贪婪而遭到了诅咒。\n        |你可能认不出它来，但肯定能认出这里描述的位置：鹰棘镇南边的收获谷。<b>这或许值得研究一下。</b>不过，无论瓦斯科对什么感兴趣，他似乎都已经得到了它。\n    ]\n    \n    你迅速把那些文件重新整理好，放回原来的地方。\n\n\t",
+                    "\n    你偷偷地瞥了一眼门的方向，然后迅速抓起最近那堆文件，开始拆开它们。最好动作快点。你开始快速浏览每一页的内容，寻找任何看起来不寻常的地方。正如你所预料的，这些文件大多是销售合同，或者是与该城邦各贸易伙伴之间的往来信件，内容多是关于魔法炼金材料或材料的采购事宜。还有几封来自霍尔米诺尼亚贵族的信件，他们在信中抱怨瓦斯科拒绝了他们的女儿作为学徒的请求。一位名叫瓦斯科的商人写了一封情书，在城里的酒馆里与某人一起喝了些酒……这一切看起来都再普通不过了！\n    \n    至少，在你发现那封情书的背面还有另一行字之前，一切似乎都那么平常。当你终于停下来仔细查看那封信时，你发现上面的字确实是瓦斯科写的——他似乎只是把那张空白的羊皮纸当作草稿纸用了，之后就完全忘记了这件事。 \n    \n    这里面是什么？”你低声说道。\n    \n    这是一份草草拟就的合同，页面上到处都是墨水渍和蜡滴的痕迹。看样子，可能还有一两处油渍。\n    \n    <i>关于位于鹰棘镇男爵领地南部山谷中的一座古老寺庙的位置：7,000 E.Hawks。如果冒险前往取回该寺庙，还可获得3,000 E.Hawks的奖励。\n    \n    关于找回一个被施了魔法的圣杯：需要支付20,000 E.Hawks，同时还会获得一枚被施了魔法的戒指。\n    \n    付款凭证及交换的物品：\n    \n    瓦斯科\n    查里斯 en Rocha</i>\n    \n    下装那些签名…… [flags.CHARYS_NAME\n        |你听说过查里斯这个名字，还有丰收谷南部的那座神庙……难道是瓦斯科大师指使她去那里进行探索的吗？但既然她已经找到了这个……被施了魔法的圣杯，那她当初去那里到底是为了什么呢？也许她是想贪图更多的遗物，结果却因为自己的贪婪而遭到了诅咒。\n        |你可能认不出它来，但肯定能认出这里描述的位置：鹰棘镇南边的丰收谷。<b>这或许值得研究一下。</b>不过，无论瓦斯科对什么感兴趣，他似乎都已经得到了它。\n    ]\n    \n    你迅速把那些文件重新整理好，放回原来的地方。\n\n\t",
                     "\n    ",
                   ])),
                 QuestManager.getQuest(GLOBALS.QUEST_PRINCESS_DILEMMA).setState(
@@ -5553,7 +5553,7 @@
             processTime(5),
             (flags.VASKO_DISTRACT_TS = getGameTimestamp()));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.TychrisPGardensSuspectEvent = function () {
           (ynesClear(),
@@ -5623,7 +5623,7 @@
               ))
             : addButton(
                 e++,
-                "下一个",
+                "下一步",
                 TychrisPGardenSuspectEventApproach,
                 "",
                 "",
@@ -5644,7 +5644,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             function () {
               (ynesClear(),
                 output(
@@ -5743,7 +5743,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", YnesSuspectGoodnight2, "", "");
+          addButton(e++, "下一步", YnesSuspectGoodnight2, "", "");
         }),
         (window.YnesSuspectKythieFight = function () {
           (ynesClear(),
@@ -5777,7 +5777,7 @@
             processTime(5),
             (flags.EIRINA_MET = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesSuspectHerArt = function () {
           (ynesClear(),
@@ -5806,7 +5806,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
       var J = function () {
         (clearAll(), author("Savin"), showName("加斯帕雷"));
@@ -6018,7 +6018,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     6874: () => {
@@ -6105,7 +6105,7 @@
                 pc.adjustDown("thickness", 40, 2),
                 pc.createStatusEffect(SEFFECTS.Enervation),
                 pc.createBoon(BOONS.Athletic),
-                addButton(0, "下一个", mainGameMenu, "", ""));
+                addButton(0, "下一步", mainGameMenu, "", ""));
             },
             "",
             "真正逼自己一把，感受那份灼烧。",
@@ -6130,7 +6130,7 @@
                 ),
                 pc.adjustDown("thickness", 20, 3),
                 pc.adjustUp("tone", 80, 1),
-                addButton(0, "下一个", mainGameMenu, "", ""));
+                addButton(0, "下一步", mainGameMenu, "", ""));
             },
             "",
             "举点轻的砝码，慢跑一阵，再练几趟兵器。出出汗就够了。",
@@ -6198,7 +6198,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (W(1),
                   processTime(10, 3),
@@ -6240,7 +6240,7 @@
                               ),
                               addButton(
                                 0,
-                                "下一个",
+                                "下一步",
                                 function () {
                                   (W(),
                                     processTime(10, 3),
@@ -6254,7 +6254,7 @@
                                     ),
                                     addButton(
                                       0,
-                                      "下一个",
+                                      "下一步",
                                       TynaWrestleVictory,
                                       "",
                                       "",
@@ -6281,7 +6281,7 @@
                                     ])),
                                 ),
                               ),
-                              addButton(0, "下一个", TynaWrestleVictory, "", ""));
+                              addButton(0, "下一步", TynaWrestleVictory, "", ""));
                           },
                           "",
                           "把她彻底按下去。",
@@ -6318,7 +6318,7 @@
                                     ])),
                                 ),
                               ),
-                              addButton(0, "下一个", TynaWrestleVictory, "", ""));
+                              addButton(0, "下一步", TynaWrestleVictory, "", ""));
                           },
                           "",
                           "凑近到能用手去插这只‘螈’。",
@@ -6337,7 +6337,7 @@
                                     ])),
                                 ),
                               ),
-                              addButton(0, "下一个", TynaWrestleVictory, "", ""));
+                              addButton(0, "下一步", TynaWrestleVictory, "", ""));
                           },
                           "",
                           "挠这头大螈人的脚趾<b>豆</b>，你还不知道怎么下手，但你一定会挠到。",
@@ -6372,7 +6372,7 @@
             ),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 (clearAll(),
                   author("SKoW"),
@@ -6452,14 +6452,14 @@
                                       },
                                     ],
                                   ),
-                                  addButton(0, "下一个", mainGameMenu, "", ""));
+                                  addButton(0, "下一步", mainGameMenu, "", ""));
                               },
                               "",
                               "说实话，不用了。",
                             ))
                           : addButton(
                               0,
-                              "下一个",
+                              "下一步",
                               function (e) {
                                 return TychrisPGuardWrestleLoss(e);
                               },
@@ -6532,14 +6532,14 @@
                                       },
                                     ],
                                   ),
-                                  addButton(0, "下一个", mainGameMenu, "", ""));
+                                  addButton(0, "下一步", mainGameMenu, "", ""));
                               },
                               "",
                               "说实话，不用了。",
                             ))
                           : addButton(
                               0,
-                              "下一个",
+                              "下一步",
                               function (e) {
                                 return TychrisPGuardWrestleLoss(e);
                               },
@@ -6572,7 +6572,7 @@
                 },
               ],
             ),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TychrisPGuardWrestleWinFuckMouth = function (e) {
           (clearAll(),
@@ -6592,7 +6592,7 @@
               ],
             ),
             pc.orgasm(),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TychrisPGuardWrestleLoss = function (e) {
           (clearAll(),
@@ -6612,7 +6612,7 @@
               ],
             ),
             pc.orgasm(),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }));
       var O = function e() {
         var t = 0;
@@ -6654,7 +6654,7 @@
                 (flags.TYNA_FLIRT = 1),
                 addButton(
                   0,
-                  "下一个",
+                  "下一步",
                   function () {
                     (W(!0),
                       processTime(10, 3),
@@ -6874,7 +6874,7 @@
             ),
           ),
           (flags.TYNA_WRESTLE_WON = 1),
-          addButton(0, "下一个", mainGameMenu, "", ""));
+          addButton(0, "下一步", mainGameMenu, "", ""));
       }),
         (window.TynaApproach = function () {
           (W(),
@@ -6904,7 +6904,7 @@
             incFlag("TYNA_FUCKED"),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TynaSexTitfuck = function () {
           (W(!0),
@@ -6919,7 +6919,7 @@
             ),
             pc.orgasm(),
             incFlag("TYNA_FUCKED"),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TynaSexMunch = function () {
           (W(!0),
@@ -6933,7 +6933,7 @@
               ),
             ),
             incFlag("TYNA_FUCKED"),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TynaSexDoggystyle = function () {
           (W(!0),
@@ -6949,7 +6949,7 @@
             incFlag("TYNA_FUCKED"),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "下一个", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }));
     },
     77428: () => {
@@ -7078,7 +7078,7 @@
         (window.YnesMenu = function () {
           clearMenu();
           var e = 0;
-          (addButton(e++, "聊天", YnesTalk, "", "先随便聊聊天吧。"),
+          (addButton(e++, "对话", YnesTalk, "", "先随便聊聊天吧。"),
             (ynes.preg().revealed() ||
               ynes.hasKids() ||
               flags.YNES_RITUAL_LIKE) &&
@@ -7443,7 +7443,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             function () {
               (ynesClear(),
                 output(
@@ -7455,7 +7455,7 @@
                   ),
                 ),
                 setTime(6),
-                addButton(0, "下一个", mainGameMenu, "", ""));
+                addButton(0, "下一步", mainGameMenu, "", ""));
             },
             "",
             "",
@@ -7536,7 +7536,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", YnesStandingMissionary2, "", "");
+          addButton(e++, "下一步", YnesStandingMissionary2, "", "");
         }),
         (window.YnesStandingMissionary2 = function () {
           (ynesClear(!0),
@@ -7559,7 +7559,7 @@
             pc.orgasm(),
             pc.didDicking());
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesStandingMissionaryPreg = function () {
           (ynesClear(!0),
@@ -7573,7 +7573,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", YnesStandingMissionaryPreg2, "", "");
+          addButton(e++, "下一步", YnesStandingMissionaryPreg2, "", "");
         }),
         (window.YnesStandingMissionaryPreg2 = function () {
           (ynesClear(!0),
@@ -7587,7 +7587,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", YnesStandingMissionaryPreg3, "", "");
+          addButton(e++, "下一步", YnesStandingMissionaryPreg3, "", "");
         }),
         (window.YnesStandingMissionaryPreg3 = function () {
           (ynesClear(!0),
@@ -7608,7 +7608,7 @@
             incFlag("YNES_FUCKED"),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesFaceSitting = function () {
           (ynesClear(!0),
@@ -7622,7 +7622,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", YnesFaceSitting2, "", "");
+          addButton(e++, "下一步", YnesFaceSitting2, "", "");
         }),
         (window.YnesFaceSitting2 = function () {
           (ynesClear(!0),
@@ -7638,7 +7638,7 @@
             incFlag("YNES_FUCKED"),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesCowgirl = function () {
           (ynesClear(!0),
@@ -7652,7 +7652,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", YnesCowgirl2, "", "");
+          addButton(e++, "下一步", YnesCowgirl2, "", "");
         }),
         (window.YnesCowgirl2 = function () {
           (ynesClear(!0),
@@ -7670,7 +7670,7 @@
             ynes.getDicked(pc, !1),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesFuckAss = function () {
           (ynesClear(!0),
@@ -7684,7 +7684,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", YnesFuckAss2, "", "");
+          addButton(e++, "下一步", YnesFuckAss2, "", "");
         }),
         (window.YnesFuckAss2 = function () {
           (ynesClear(!0),
@@ -7706,7 +7706,7 @@
             pc.hasRealCock() && (pc.didDicking(), ynes.getDicked(pc, !0)),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesPregReveal = function () {
           if (0 === ynes.preg().totalBirths()) return YnesPregRevealFirst();
@@ -7722,7 +7722,7 @@
             processTime(5),
             ynes.preg().setRevealed());
           var e = 0;
-          return (addButton(e++, "下一个", mainGameMenu, "", ""), !0);
+          return (addButton(e++, "下一步", mainGameMenu, "", ""), !0);
         }),
         (window.YnesPregRevealFirst = function () {
           (ynesClear(),
@@ -7737,7 +7737,7 @@
             processTime(5),
             ynes.preg().setRevealed());
           var e = 0;
-          return (addButton(e++, "下一个", mainGameMenu, "", ""), !0);
+          return (addButton(e++, "下一步", mainGameMenu, "", ""), !0);
         }),
         (window.YnesBirthReveal = function () {
           if (1 === ynes.preg().totalBirths()) return YnesBirthRevealFirst();
@@ -7754,7 +7754,7 @@
             ynes.preg().clearPending(),
             ynes.preg().setRevealed());
           var e = 0;
-          return (addButton(e++, "下一个", mainGameMenu, "", ""), !0);
+          return (addButton(e++, "下一步", mainGameMenu, "", ""), !0);
         }),
         (window.YnesBirthRevealFirst = function () {
           (ynesClear(),
@@ -7771,7 +7771,7 @@
             ynes.preg().clearPending(),
             ynes.preg().setRevealed());
           var e = 0;
-          return (addButton(e++, "下一个", mainGameMenu, "", ""), !0);
+          return (addButton(e++, "下一步", mainGameMenu, "", ""), !0);
         }),
         (window.YnesBirthCongratulations = function () {
           if (1 === ynes.preg().totalBirths())
@@ -7789,7 +7789,7 @@
             ynes.preg().clearPending(),
             ynes.preg().setRevealed());
           var e = 0;
-          return (addButton(e++, "下一个", mainGameMenu, "", ""), !0);
+          return (addButton(e++, "下一步", mainGameMenu, "", ""), !0);
         }),
         (window.YnesBirthCongratulationsFirst = function () {
           (ynesClear(),
@@ -7806,7 +7806,7 @@
             ynes.preg().setRevealed());
           var e = 0;
           return (
-            addButton(e++, "下一个", YnesBirthCongratulationsFirst2, "", ""),
+            addButton(e++, "下一步", YnesBirthCongratulationsFirst2, "", ""),
             !0
           );
         }),
@@ -7841,7 +7841,7 @@
             ),
             processTime(5));
           var t = 0;
-          addButton(t++, "下一个", mainGameMenu, "", "");
+          addButton(t++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesForbiddenMagic = function () {
           (ynesClear(),
@@ -7856,7 +7856,7 @@
             processTime(15),
             (flags.YNES_FORBIDDEN = 1));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagic2, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagic2, "", "");
         }),
         (window.YnesForbiddenMagic2 = function () {
           (ynesClear(!0),
@@ -7993,7 +7993,7 @@
             processTime(30),
             pc.addPower(POWERS.DeflagratingTouch));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesSkullCombust = function () {
           (ynesClear(!0),
@@ -8008,7 +8008,7 @@
             processTime(30),
             pc.addPower(POWERS.HypercranialCombustion));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesMarionettePerformance = function () {
           (ynesClear(!0),
@@ -8023,7 +8023,7 @@
             processTime(5),
             pc.addPower(POWERS.MarionettePerformance));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesTheHorror = function () {
           (ynesClear(!0),
@@ -8038,7 +8038,7 @@
             processTime(30),
             pc.addPower(POWERS.TheHorror));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesArcanistMantle = function () {
           (ynesClear(!0),
@@ -8053,7 +8053,7 @@
             processTime(30),
             pc.addPower(POWERS.ArcanistMantle));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesSummonElderGuardian = function () {
           (ynesClear(!0),
@@ -8068,7 +8068,7 @@
             processTime(30),
             pc.addPower(POWERS.SummonElderGuardian));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesChainsPerdition = function () {
           (ynesClear(!0),
@@ -8083,7 +8083,7 @@
             processTime(30),
             pc.addPower(POWERS.ChainsOfPerdition));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesMassiveMammaries = function () {
           (ynesClear(!0),
@@ -8098,7 +8098,7 @@
             processTime(30),
             pc.addPower(POWERS.MassiveMilkyMammaries));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesBlazeTriumph = function () {
           (ynesClear(!0),
@@ -8113,7 +8113,7 @@
             processTime(30),
             pc.addPower(POWERS.BlazeOfTriumph));
           var e = 0;
-          addButton(e++, "下一个", YnesForbiddenMagicOutro, "", "");
+          addButton(e++, "下一步", YnesForbiddenMagicOutro, "", "");
         }),
         (window.YnesForbiddenMagicOutro = function () {
           (ynesClear(!0),
@@ -8136,7 +8136,7 @@
                 "用剩下的时间，以最实际的方式来感谢伊内斯给你的这次教训吧。",
               ),
               addButton(e++, "现在还不行", YnesForbiddenMagicNotNow, "", ""))
-            : addButton(e++, "下一个", mainGameMenu, "", "");
+            : addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.YnesForbiddenMagicFuck = function () {
           (ynesClear(!0),
@@ -8164,7 +8164,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     89118: (e, t, o) => {
@@ -8343,7 +8343,7 @@
           return (
             addButton(
               e++,
-              "下一个",
+              "下一步",
               function () {
                 return mainGameMenu();
               },
@@ -8416,7 +8416,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaCarriageSure = function () {
           (ot(),
@@ -8429,7 +8429,7 @@
               ),
             ));
           var e = 0;
-          addButton(e++, "下一个", PrincessDilemmaCarriageSure2, "", "");
+          addButton(e++, "下一步", PrincessDilemmaCarriageSure2, "", "");
         }),
         (window.PrincessDilemmaCarriageSure2 = function () {
           (ot(),
@@ -8444,7 +8444,7 @@
             processTime(4320),
             setTime(12));
           var e = 0;
-          addButton(e++, "下一个", PrincessDilemmaCarriageSure3, "", "");
+          addButton(e++, "下一步", PrincessDilemmaCarriageSure3, "", "");
         }),
         (window.PrincessDilemmaCarriageSure3 = function () {
           (clearAll(),
@@ -8488,7 +8488,7 @@
             ),
             setTime(20));
           var e = 0;
-          addButton(e++, "下一个", PrincessDilemmaCarriageSure4, "", "");
+          addButton(e++, "下一步", PrincessDilemmaCarriageSure4, "", "");
         }),
         (window.PrincessDilemmaCarriageSure4 = function () {
           (clearAll(),
@@ -8759,7 +8759,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             function () {
               return navTo("TYCHRISP_G22");
             },
@@ -8779,7 +8779,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", PrincessDilemmaTalkHelpHer2, "", "");
+          addButton(e++, "下一步", PrincessDilemmaTalkHelpHer2, "", "");
         }),
         (window.PrincessDilemmaTalkHelpHer2 = function () {
           (kythieClear(!0, !0),
@@ -8839,7 +8839,7 @@
           var t = 0;
           e
             ? CursedKythieSexMenu()
-            : addButton(t++, "下一个", PrincessDilemmaHelpFail, "", "");
+            : addButton(t++, "下一步", PrincessDilemmaHelpFail, "", "");
         }),
         (window.PrincessDilemmaWearOut = function () {
           kythieClear(!0, !0);
@@ -8861,7 +8861,7 @@
           var t = 0;
           e
             ? CursedKythieSexMenu()
-            : addButton(t++, "下一个", PrincessDilemmaHelpFail, "", "");
+            : addButton(t++, "下一步", PrincessDilemmaHelpFail, "", "");
         }),
         (window.PrincessDilemmaSoothHer = function () {
           kythieClear(!0, !0);
@@ -8883,7 +8883,7 @@
           var t = 0;
           e
             ? CursedKythieSexMenu()
-            : addButton(t++, "下一个", PrincessDilemmaHelpFail, "", "");
+            : addButton(t++, "下一步", PrincessDilemmaHelpFail, "", "");
         }),
         (window.PrincessDilemmaTalkHelpChaste = function () {
           (tethysClear(),
@@ -8897,7 +8897,7 @@
             ),
             processTime(12));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaHelpCait = function () {
           (clearAll(),
@@ -8916,7 +8916,7 @@
             PlayerParty.removePartyMember(cait),
             moveTo("TYCHRISP_R16"));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaHelpCaitResolution = function () {
           (caitClear(),
@@ -8935,7 +8935,7 @@
               PlayerParty.addPartyMember(cait),
             (kythie.libidoMod = 0));
           var e = 0;
-          return (addButton(e++, "下一个", mainGameMenu, "", ""), !0);
+          return (addButton(e++, "下一步", mainGameMenu, "", ""), !0);
         }),
         (window.PrincessDilemmaHelpFail = function () {
           (kythieClear(!0, !0),
@@ -8950,7 +8950,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", PrincessDilemmaHelpFail2, "", "");
+          addButton(e++, "下一步", PrincessDilemmaHelpFail2, "", "");
         }),
         (window.PrincessDilemmaHelpFail2 = function () {
           (kythieClear(!0, !0),
@@ -8970,7 +8970,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", PrincessDilemmaHelpFail3, "", "");
+          addButton(e++, "下一步", PrincessDilemmaHelpFail3, "", "");
         }),
         (window.PrincessDilemmaHelpFail3 = function () {
           (kythieClear(!0, !0), author("Savin"));
@@ -9010,7 +9010,7 @@
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
             e && pc.didDicking());
           var t = 0;
-          addButton(t++, "下一个", mainGameMenu, "", "");
+          addButton(t++, "下一步", mainGameMenu, "", "");
         }));
       var nt = function () {
         return (
@@ -9171,7 +9171,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", CursedKythieGetTailpegged2, "", "");
+          addButton(e++, "下一步", CursedKythieGetTailpegged2, "", "");
         }),
         (window.CursedKythieGetTailpegged2 = function () {
           (kythieClear(!0, !0),
@@ -9185,7 +9185,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", CursedKythieGetTailpegged3, "", "");
+          addButton(e++, "下一步", CursedKythieGetTailpegged3, "", "");
         }),
         (window.CursedKythieGetTailpegged3 = function () {
           (kythieClear(!0, !0),
@@ -9224,7 +9224,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", CursedKythieThighLock2, "", "");
+          addButton(e++, "下一步", CursedKythieThighLock2, "", "");
         }),
         (window.CursedKythieThighLock2 = function () {
           (kythieClear(!0, !0),
@@ -9266,7 +9266,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", CursedKythieFuckTits2, "", "");
+          addButton(e++, "下一步", CursedKythieFuckTits2, "", "");
         }),
         (window.CursedKythieFuckTits2 = function () {
           (kythieClear(!0, !0),
@@ -9302,7 +9302,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             kythie.isCursed() ? PrincessDilemmaMomDebrief : mainGameMenu,
             "",
             "",
@@ -9347,7 +9347,7 @@
             moveTo("TYCHRISP_R16"),
             (flags.KYTHIE_MET = 1));
           var t = 0;
-          addButton(t++, "下一个", mainGameMenu, "", "");
+          addButton(t++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaTethysBonus = function () {
           var e =
@@ -9442,7 +9442,7 @@
             ),
           addButton(
             e++,
-            "聊天",
+            "对话",
             PrincessDilemmaTethysTalk,
             "",
             "与那位王妃本人交换一下话语吧。或许她对这种情况有一些有用的见解。",
@@ -9488,7 +9488,7 @@
             processTime(5),
             moveTo("TYCHRISP_T16"));
           var e = 0;
-          addButton(e++, "下一个", PrincessDilemmaTethysVisit2, "", "");
+          addButton(e++, "下一步", PrincessDilemmaTethysVisit2, "", "");
         }),
         (window.PrincessDilemmaTethysVisit2 = function () {
           kythieClear(kythie.highLibido(), !0);
@@ -9530,7 +9530,7 @@
           ),
             addButton(
               e++,
-              "聊天",
+              "对话",
               PrincessDilemmaKythieTalk,
               "",
               "看看凯西能否回答一些问题。",
@@ -9763,7 +9763,7 @@
             processTime(5),
             (flags.P_DILEMMA_TETHYS_REASSURE = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaVisitWCait = function () {
           (kythieClear(!1, !0),
@@ -10140,7 +10140,7 @@
             pc.isBimbo() || (kythie.libidoMod += 30),
             addButton(
               0,
-              "下一个",
+              "下一步",
               function () {
                 return PrincessDilemmaKythieLeave(e);
               },
@@ -10204,7 +10204,7 @@
           var t = 0;
           addButton(
             t++,
-            "下一个",
+            "下一步",
             function () {
               return navTo("TYCHRISP_R16");
             },
@@ -10230,7 +10230,7 @@
             PlayerParty.removePartyMember(cait),
             moveTo("TYCHRISP_R16"));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.TethysTalkVaskoResearch = function () {
           (tethysClear(),
@@ -10265,7 +10265,7 @@
             processTime(5),
             (flags.TETHYS_TLK_CAUGHT = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaTethysNoCure = function () {
           (tethysClear(),
@@ -10314,7 +10314,7 @@
             processTime(5),
             (flags.TETHYS_NO_CURE = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDielmmaITakeHer = function () {
           (tethysClear(),
@@ -10351,7 +10351,7 @@
                   ),
                 ));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaAccuseCulprit = function () {
           (tethysClear(),
@@ -10418,7 +10418,7 @@
             ),
             processTime(2));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaAccuseYnes = function () {
           (tethysClear(),
@@ -10433,7 +10433,7 @@
             processTime(5),
             (flags.P_DILEMMA_ACCUSE_YNES = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaAccuseVasko = function () {
           (tethysClear(),
@@ -10462,7 +10462,7 @@
               ? (flags.P_DILEMMA_ACCUSE_VASKO = 2)
               : (flags.P_DILEMMA_ACCUSE_VASKO = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaAccuseThore = function () {
           (tethysClear(),
@@ -10480,7 +10480,7 @@
                 (flags.VASKO_CONFRONT_TS = days))
               : (flags.P_DILEMMA_ACCUSE_THORE = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDielmmaAccuseLazaran = function () {
           (tethysClear(),
@@ -10495,7 +10495,7 @@
             processTime(5),
             (flags.P_DILEMMA_ACCUSE_LAZARAN = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PrincessDilemmaDispensingJustice = function () {
           (tethysClear(),
@@ -11266,9 +11266,9 @@
           var e = 0;
           (addButton(
             e++,
-            "聊天",
+            "对话",
             VaskoTalk,
-            "聊天",
+            "对话",
             "来看看瓦斯科有什么要说的。",
           ),
             addGatedButton(
@@ -11587,7 +11587,7 @@
             processTime(5),
             (flags.VASKO_FLIRT = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoSexMenu = function () {
           clearMenu();
@@ -11649,7 +11649,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", VaskoImpactPlay2, "", "");
+          addButton(e++, "下一步", VaskoImpactPlay2, "", "");
         }),
         (window.VaskoImpactPlay2 = function () {
           (vaskoClear(!0),
@@ -11664,7 +11664,7 @@
             ),
             processTime(23));
           var e = 0;
-          addButton(e++, "下一个", VaskoImpactPlay3, "", "");
+          addButton(e++, "下一步", VaskoImpactPlay3, "", "");
         }),
         (window.VaskoImpactPlay3 = function () {
           (vaskoClear(!0),
@@ -11679,7 +11679,7 @@
             ),
             processTime(23));
           var e = 0;
-          addButton(e++, "下一个", VaskoImpactPlay4, "", "");
+          addButton(e++, "下一步", VaskoImpactPlay4, "", "");
         }),
         (window.VaskoImpactPlay4 = function () {
           (vaskoClear(!0),
@@ -11698,7 +11698,7 @@
             pc.orgasm(),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten));
           var e = 0;
-          addButton(e++, "下一个", VaskoSexMerge, "", "");
+          addButton(e++, "下一步", VaskoSexMerge, "", "");
         }),
         (window.VaskoFacefuck = function () {
           (vaskoClear(!0),
@@ -11724,7 +11724,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", VaskoFacefuck2, "", "");
+          addButton(e++, "下一步", VaskoFacefuck2, "", "");
         }),
         (window.VaskoFacefuck2 = function () {
           (vaskoClear(!0),
@@ -11740,7 +11740,7 @@
             processTime(35),
             pc.addOralFill(2e3));
           var e = 0;
-          addButton(e++, "下一个", VaskoSexMerge, "", "");
+          addButton(e++, "下一步", VaskoSexMerge, "", "");
         }),
         (window.VaskoTieUp = function () {
           (vaskoClear(!0),
@@ -11793,7 +11793,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", VaskoTieUpRide2, "", "");
+          addButton(e++, "下一步", VaskoTieUpRide2, "", "");
         }),
         (window.VaskoTieUpRide2 = function () {
           (vaskoClear(!0),
@@ -11808,7 +11808,7 @@
             ),
             processTime(24));
           var e = 0;
-          addButton(e++, "下一个", VaskoTieUpRide3, "", "");
+          addButton(e++, "下一步", VaskoTieUpRide3, "", "");
         }),
         (window.VaskoTieUpRide3 = function () {
           (vaskoClear(!0),
@@ -11825,7 +11825,7 @@
             pc.getDicked(vasko, pc.assPref()),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", VaskoSexMerge, "", "");
+          addButton(e++, "下一步", VaskoSexMerge, "", "");
         }),
         (window.VaskoTieUpFuckButt = function () {
           (vaskoClear(!0),
@@ -11840,7 +11840,7 @@
             ),
             processTime(23));
           var e = 0;
-          addButton(e++, "下一个", VaskoTieUpFuckButt2, "", "");
+          addButton(e++, "下一步", VaskoTieUpFuckButt2, "", "");
         }),
         (window.VaskoTieUpFuckButt2 = function () {
           (vaskoClear(!0),
@@ -11858,7 +11858,7 @@
             vasko.getDicked(pc, !0),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", VaskoSexMerge, "", "");
+          addButton(e++, "下一步", VaskoSexMerge, "", "");
         }),
         (window.VaskoTieUpEdge = function () {
           (vaskoClear(!0),
@@ -11873,7 +11873,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", VaskoTieUpEdge2, "", "");
+          addButton(e++, "下一步", VaskoTieUpEdge2, "", "");
         }),
         (window.VaskoTieUpEdge2 = function () {
           (vaskoClear(!0),
@@ -11889,7 +11889,7 @@
             processTime(24),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", VaskoSexMerge, "", "");
+          addButton(e++, "下一步", VaskoSexMerge, "", "");
         }),
         (window.VaskoLapSex = function () {
           (vaskoClear(!0),
@@ -11904,7 +11904,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", VaskoLapSex2, "", "");
+          addButton(e++, "下一步", VaskoLapSex2, "", "");
         }),
         (window.VaskoLapSex2 = function () {
           (vaskoClear(!0),
@@ -11922,7 +11922,7 @@
             pc.orgasm(),
             pc.hasRealCock() && vasko.getDicked(pc, !0));
           var e = 0;
-          addButton(e++, "下一个", VaskoSexMerge, "", "");
+          addButton(e++, "下一步", VaskoSexMerge, "", "");
         }),
         (window.VaskoSexMerge = function () {
           (vaskoClear(!0),
@@ -11972,7 +11972,7 @@
             void 0 === flags.VASKO_SNEAK_TS &&
               (flags.VASKO_SNEAK_TS = getGameTimestamp() - 60));
           var e = 0;
-          addButton(e++, "下一个", VaskoSexStay2, "", "");
+          addButton(e++, "下一步", VaskoSexStay2, "", "");
         }),
         (window.VaskoSexStay2 = function () {
           (vaskoClear(),
@@ -11987,7 +11987,7 @@
             ),
             finishSleep());
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoSexSneakAway = function () {
           (vaskoClear(!0),
@@ -12004,7 +12004,7 @@
             void 0 === flags.VASKO_SNEAK_TS &&
               (flags.VASKO_SNEAK_TS = getGameTimestamp()));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoConfront = function () {
           (vaskoClear(),
@@ -12242,7 +12242,7 @@
             : ((flags.VASKO_CONFRONT_UNSOLVED = 1),
               addButton(
                 o++,
-                "下一个",
+                "下一步",
                 function () {
                   return navTo("TYCHRISP_L18");
                 },
@@ -12424,7 +12424,7 @@
             (flags.VASKO_CONFRONT_SOLVED = 1),
             (flags.VASKO_CONFRONT_TS = days));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoConfrontNoWay = function () {
           vaskoClear();
@@ -12446,7 +12446,7 @@
           var t = 0;
           addButton(
             t++,
-            "下一个",
+            "下一步",
             function () {
               return VaskoDoCombat(!e);
             },
@@ -12510,7 +12510,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", VaskoVictoryTethys2, "", "");
+          addButton(e++, "下一步", VaskoVictoryTethys2, "", "");
         }),
         (window.VaskoVictoryTethys2 = function () {
           (vaskoClear(),
@@ -12529,7 +12529,7 @@
             (flags.VASKO_CONFRONT_TS = days),
             kythie.isCursed() || (pc.credits += 15e3));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoVictoryEirina = function () {
           (vaskoClear(),
@@ -12543,7 +12543,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", VaskoVictoryEirina2, "", "");
+          addButton(e++, "下一步", VaskoVictoryEirina2, "", "");
         }),
         (window.VaskoVictoryEirina2 = function () {
           (vaskoClear(),
@@ -12560,7 +12560,7 @@
             processTime(25),
             moveTo("TYCHRISP_E22"));
           var e = 0;
-          addButton(e++, "下一个", VaskoVictoryEirina3, "", "");
+          addButton(e++, "下一步", VaskoVictoryEirina3, "", "");
         }),
         (window.VaskoVictoryEirina3 = function () {
           (vaskoClear(),
@@ -12580,7 +12580,7 @@
             (flags.VASKO_DREAMLESS = 1),
             (flags.VASKO_CAUGHT = 1));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoVictoryBimbo = function () {
           (vaskoClear(),
@@ -12598,7 +12598,7 @@
             pc.deductItem(ITEMS.BimboBrew, 2),
             vasko.bimbofy());
           var e = 0;
-          addButton(e++, "下一个", VaskoVictoryBimbo2, "", "");
+          addButton(e++, "下一步", VaskoVictoryBimbo2, "", "");
         }),
         (window.VaskoVictoryBimbo2 = function () {
           (vaskoClear(),
@@ -12671,7 +12671,7 @@
             pc.didDicking(),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", VaskoBimboBreakMerge, "", "");
+          addButton(e++, "下一步", VaskoBimboBreakMerge, "", "");
         }),
         (window.VaskoBimboBreakRideCock = function () {
           (vaskoClear(!0),
@@ -12685,7 +12685,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", VaskoBimboBreakRideCock2, "", "");
+          addButton(e++, "下一步", VaskoBimboBreakRideCock2, "", "");
         }),
         (window.VaskoBimboBreakRideCock2 = function () {
           (vaskoClear(!0),
@@ -12702,7 +12702,7 @@
             pc.addVagAssFill(2e3),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", VaskoBimboBreakMerge, "", "");
+          addButton(e++, "下一步", VaskoBimboBreakMerge, "", "");
         }),
         (window.VaskoBimboBreakMerge = function () {
           (vaskoClear(),
@@ -12718,7 +12718,7 @@
             (flags.VASKO_CAUGHT = 1),
             incFlag("VASKO_FUCKED"));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoVictoryBimboLeave = function () {
           (vaskoClear(),
@@ -12734,7 +12734,7 @@
             (flags.VASKO_CAUGHT = 1),
             (flags.VASKO_BIMBO_TS = getGameTimestamp()));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskoConfrontDefeat = function () {
           (vaskoClear(),
@@ -12749,7 +12749,7 @@
             processTime(5),
             CombatManager.cleanupCombat());
           var e = 0;
-          addButton(e++, "下一个", VaskoConfrontDefeat2, "", "");
+          addButton(e++, "下一步", VaskoConfrontDefeat2, "", "");
         }),
         (window.VaskoConfrontDefeat2 = function () {
           (eirinaClear(),
@@ -12771,7 +12771,7 @@
             (flags.VASKO_CONFRONT_SOLVED = 5),
             (flags.VASKO_CONFRONT_TS = days));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.VaskaBonus = function () {
           var e =
@@ -12806,7 +12806,7 @@
           var e = 0;
           (addButton(
             e++,
-            "交谈",
+            "对话",
             VaskaTalk,
             "",
             "瓦斯卡也许说不出什么有脑子的话，但你还是想去看看她。",
