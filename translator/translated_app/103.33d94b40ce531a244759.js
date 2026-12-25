@@ -13101,7 +13101,7 @@ globalThis.cnCharacterLabel=globalThis.cnCharacterLabel||function(e){var f=globa
                           WorldMapEnter("MAP_R3"));
                       },
                       "",
-                      "前往那些介于两者之间的道路吧。",
+                      "前往界间之路吧。",
                       !inDungeon,
                       "",
                       "现在不是时候。",
