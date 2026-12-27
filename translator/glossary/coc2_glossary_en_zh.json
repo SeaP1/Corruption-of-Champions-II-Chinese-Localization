@@ -144,6 +144,7 @@
       "Klemaia's Harem": "克莱迈娅的后宫",
       "Kobold Queen": "狗头人女王",
       "Kohaku": "琥珀",
+      "Komaku": "科玛库 （琥珀 原文Komaku疑似Kohaku笔误，译者在此处将其翻译成科马库）",
       "Komari": "麻里",
       "Lady Evergreen": "常青女士",
       "Leorah": "莱奥拉",
@@ -201,7 +202,11 @@
       "Ragnild": "拉格妮尔德",
       "Ranna": "兰娜",
       "Rina": "莉娜",
-      "Rindo": "林多",
+      "Rindo": "凛朵",
+      "Igarashi": "五十岚",
+      "Igarashi Rindo": "五十岚凛朵",
+      "Rindo Igarashi": "五十岚凛朵",
+      "Lady Igarashi": "五十岚小姐",
       "River": "瑞弗",
       "Rixx": "里克斯",
       "Rooh": "鲁赫",
@@ -326,7 +331,8 @@
       "Electra": "伊莱克特拉",
       "Violette": "维奥莱特",
       "Rahia": "拉希娅",
-      "Eclipse": "伊克利普丝"
+      "Eclipse": "伊克利普丝",
+      "Persenne": "佩尔森娜"
     },
     "Roaming Encounters": {
       "Avanai Rider": "阿瓦奈骑手",
@@ -457,7 +463,14 @@
       "Cone Snail": "芋螺",
       "Harpy Siren": "鹰身女妖塞壬",
       "Harpy Charmblade": "鹰身女妖魅刃",
-      "Harpy Witch": "鹰身女妖女巫"
+      "Harpy Witch": "鹰身女妖女巫",
+      "Plorbo": "普洛博",
+      "Red-Footed Plorbo": "红足普洛博",
+      "Spingo": "斯宾戈",
+      "Begrink": "贝格林克",
+      "Thundersnatch": "雷鸣穴兽",
+      "Charline Banetalon": "夏琳·巴内塔隆",
+      "Banetalon": "巴内塔隆"
     },
     "Event Encounters": {
       "Abyssal Thing": "深渊之物",
@@ -844,10 +857,34 @@
       "Catherine": "卡瑟琳",
       "Sirena": "西蕾娜",
       "Magnus": "马格努斯",
-      "Katherine": "凯瑟琳"
+      "Katherine": "凯瑟琳",
+      "Theophilus": "西奥菲勒斯",
+      "Rothar": "罗塔尔",
+      "Veric": "维里克",
+      "Gaivran": "盖弗兰",
+      "Yhrea": "耶蕾亚",
+      "Ishida Hiroyuki": "石田宏之",
+      "Ferry": "费莉",
+      "Bonaphatus": "博纳法图斯",
+      "Aulus": "奥卢斯",
+      "Nero": "尼禄",
+      "Livia": "莉薇娅",
+      "Remi": "雷米",
+      "Romi": "罗米",
+      "Antonius": "安东尼乌斯",
+      "Marcus": "马库斯",
+      "Matheus": "马特乌斯",
+      "Reggius": "雷吉乌斯",
+      "Tatsumi": "龙美",
+      "Arisu": "爱琉",
+      "Young Lady Otomo": "乙女小姐",
+      "Russet Rogue": "红褐侠盗",
+      "Kuzonoha": "葛叶",
+      "Kazumi Oja": "和美·奥贾"
     },
     "Named Mounts": {
-      "Leo": "利奥"
+      "Leo": "利奥",
+      "Narcie": "纳西"
     }
   },
   "Quests": {
@@ -949,7 +986,8 @@
       "Sterility Fix": "不育症疗法",
       "Big Bull": "大公牛",
       "The Grand Heist": "惊天大劫案",
-      "Spoiling Food at the Fort": "驿堡食物变质"
+      "Spoiling Food at the Fort": "驿堡食物变质",
+      "Till the Cows Come Home": "待到牛儿归家时"
     }
   },
   "Events": {
@@ -1148,7 +1186,11 @@
       "City of Sorcery": "魔法之城",
       "Courlund": "科伦德",
       "Drapsa": "德拉普萨",
-      "Novitauri Estate": "诺维陶里庄园"
+      "Novitauri Estate": "诺维陶里庄园",
+      "Storied Forest": "传说之森",
+      "Fukakusaya temple": "福卡库萨亚神殿",
+      "Khor'elthos": "科尔埃尔索斯",
+      "Willowpast": "柳木镇"
     }
   },
   "Items": {
@@ -1197,7 +1239,8 @@
         "Warhides": "战皮",
         "Witch's Corset": "女巫束腰",
         "Tiran Chestplate": "蒂拉圣骑士胸甲",
-        "Sun-Harlot Silks": "太阳神妓丝衣"
+        "Sun-Harlot Silks": "太阳神妓丝衣",
+        "Icy Runes": "寒冰符文"
       },
       "Feet": {
         "Bronze Greaves": "青铜胫甲",
@@ -1333,7 +1376,8 @@
         "Silk Shirt": "丝绸衬衫",
         "Wool Sweater": "羊毛衫",
         "Sarashi": "裹胸布",
-        "Noble Rogue's Suit": "贵族盗贼礼服"
+        "Noble Rogue's Suit": "贵族盗贼礼服",
+        "Ditzy Bra": "傻妞胸罩"
       },
       "Bottom": {
         "Cowprint Panties": "奶牛纹内裤",
@@ -1349,7 +1393,7 @@
         "Seaweave Boyshorts": "海织物平角内裤",
         "Silk Panties": "丝绸内裤",
         "Silk Thong": "丝绸丁字裤",
-        "Silk Underpants": "丝绸内裤",
+        "Silk Underpants": "丝绸底裤",
         "Slutty Seaweave Panties": "淫荡海织物内裤",
         "Stockings And Garterbelt": "长筒袜与吊袜带",
         "Studded Leathers": "铆钉皮裤",
@@ -1448,7 +1492,12 @@
         "Bearded Axe": "长须斧",
         "Noblesse Oblige": "贵族义务",
         "Silvered Axe": "镀银斧",
-        "Venomous Harpoon": "剧毒鱼叉"
+        "Venomous Harpoon": "剧毒鱼叉",
+        "Big Dorris": "巨锤朵丽丝",
+        "Big Dorris, defender of the forest": "巨锤朵丽丝，森林守护者",
+        "Nevermelt Shards": "不融冰晶",
+        "Linked Sticks": "双节棍",
+        "Druidic Rod": "德鲁伊法杖"
       },
       "Offhand": {
         "Ancient Warhorn": "远古战号",
@@ -1574,7 +1623,7 @@
         "Incubus Cum": "梦魔精液",
         "Jackal-Eared Fig": "胡狼耳无花果",
         "Leothran Herb": "狮兽药草",
-        "Manticore Nip": "蝎狮乳头",
+        "Manticore Nip": "蝎狮猫薄荷",
         "Mare's Barley": "母马大麦",
         "Milk Candy": "牛奶糖",
         "Milk Tea": "奶茶",
@@ -1932,7 +1981,9 @@
       "Zither": "齐特琴",
       "Emblem of True Power": "真力徽记",
       "Nameless Swords": "无名双剑",
-      "Dracian blood-gem": "龙族血宝石"
+      "Dracian blood-gem": "龙族血宝石",
+      "Godslayer's Dreamblade": "弑神者之梦刃",
+      "Keros' Flask": "凯罗斯之壶"
     },
     "Supplemental Runtime Items": {
       "gnarled staff": "扭曲法杖",
@@ -2015,10 +2066,13 @@
       "Dirk": "长匕首",
       "Minoan amphora": "弥诺斯双耳瓶",
       "ovilixir": "催卵灵药",
-      "Storm Chanter": "风暴吟唱者"
+      "Storm Chanter": "风暴吟唱者",
+      "Frost Hawk Set": "霜鹰套装",
+      "FAP Ring": "生育与繁衍之戒"
     },
     "Item-Related Plants": {
-      "Razorcup": "剃刀杯"
+      "Razorcup": "剃刀杯",
+      "lunar buckets": "月光桶菇"
     }
   },
   "Game & Engine Mechanics": {
@@ -2298,7 +2352,19 @@
       "Thunder Thorns": "雷霆荆棘",
       "Vital Resonance": "活力共鸣",
       "Storm Surge": "风暴涌动",
-      "Dark Shroud": "暗影帷幕"
+      "Dark Shroud": "暗影帷幕",
+      "Full Power": "全力以赴",
+      "Frost-Storm Blade": "霜暴之刃",
+      "Frost Bomb": "寒霜炸弹",
+      "Chilling Escape": "寒霜遁形",
+      "Frozen Storm": "冰封风暴",
+      "Leeching Cold": "蚀骨寒气",
+      "Winter Ghost": "冬日幽魂",
+      "Epiphany: Reconciliation": "顿悟：和解",
+      "Epiphany: Fatalism": "顿悟：宿命",
+      "Shielding Capacitor": "护盾电容",
+      "Icecracker": "破冰者",
+      "Whiteout": "白障"
     }
   },
   "Sexual": {
@@ -2326,7 +2392,8 @@
       "Analmancy": "菊术",
       "amoozon": "亚马逊",
       "Gigamilk": "吉加米尔克",
-      "Mating Press": "种付位"
+      "Mating Press": "种付位",
+      "beta-zon": "贝塔女战士"
     }
   },
   "World & Culture": {
@@ -2347,7 +2414,7 @@
       "dracotaur": "龙牛",
       "dust elves": "尘精灵",
       "Flamewing Drake": "焰翼龙",
-      "Foxen": "狐妖",
+      "Foxen": "狐族",
       "frost giant": "霜巨人",
       "frostmander": "霜鳞蝾螈",
       "Half-Gnoll": "半豺狼人",
@@ -2418,7 +2485,7 @@
       "Chargers": "冲锋者",
       "Purr Platoon": "呼噜小队",
       "Red Dragons (second imperial infantry company)": "红龙军团",
-      "Warriors of White": "白袍战士",
+      "Warriors of White": "白袍战士团",
       "Auxiliary": "辅助部队",
       "Legion": "军团",
       "Royal Legion": "皇家军团",
@@ -2451,7 +2518,9 @@
       "the Wyld": "荒野",
       "Wise Serpent": "智慧之蛇",
       "Sorran": "索拉信仰的",
-      "Tiran": "蒂拉教会的"
+      "Tiran": "蒂拉教会的",
+      "Stormsinger": "风暴歌者",
+      "Taoth": "陶斯"
     },
     "Works & Texts": {
       "War Against Demons": "对抗恶魔的战争",
