@@ -119,7 +119,7 @@
               textify(
                 n ||
                   (n = f([
-                    "\n    [party.randComp brint cait\n        |“你认真的，[pc.name]？这不可能安全。”布琳特说道，朝那些欲火中烧的弥诺陶洛斯点了点头，“如果你需要泄泄火，我们可以回营地解决。”\n        \n        “别担心。”你回答着，挥手让同伴离开，“我很快就来找你。”\n        |“拜托，别这么做。”凯特抱怨道，“如果你需要陪伴，随时可以找我。”\n        \n        忧心忡忡的猫女指向指挥官跳动的阴茎。“或者，如果你想要的是那个，我们也可以[brint.recruited\n            |问问布琳特想不想找点乐子\n            |回科米诺斯找找\n        ]。”\n        \n        “我只是在把玛拉奇的道路带给堕落者。”你回答。\n        \n        “才不是这么回事。”凯特抱怨道。你没有给她布道的时间，挥手把她赶开。\n        \n        “别担心我，我能应付。”你对忧心的同伴说道。\n        |你舔舔嘴唇，同时[pc.hasRealCock\n            |调整逐渐硬起的裆部鼓包\n            |揉着胯间\n        ]。和几个被性欲逼疯的弥诺陶洛斯上床或许不是最聪明的选择，但该死的，你绝不会错过玩弄这些壮汉的机会。\n    ]\n    \n    望着这些被腐化的玩物，你开始考虑自己的选择。\n    ",
+                    "\n    [party.randComp brint cait\n        |“你认真的，[pc.name]？这不可能安全。”布林特说道，朝那些欲火中烧的弥诺陶洛斯点了点头，“如果你需要泄泄火，我们可以回营地解决。”\n        \n        “别担心。”你回答着，挥手让同伴离开，“我很快就来找你。”\n        |“拜托，别这么做。”凯特抱怨道，“如果你需要陪伴，随时可以找我。”\n        \n        忧心忡忡的猫女指向指挥官跳动的阴茎。“或者，如果你想要的是那个，我们也可以[brint.recruited\n            |问问布林特想不想找点乐子\n            |回科米诺斯找找\n        ]。”\n        \n        “我只是在把马拉克的道路带给堕落者。”你回答。\n        \n        “才不是这么回事。”凯特抱怨道。你没有给她布道的时间，挥手把她赶开。\n        \n        “别担心我，我能应付。”你对忧心的同伴说道。\n        |你舔舔嘴唇，同时[pc.hasRealCock\n            |调整逐渐硬起的裆部鼓包\n            |揉着胯间\n        ]。和几个被性欲逼疯的弥诺陶洛斯上床或许不是最聪明的选择，但该死的，你绝不会错过玩弄这些壮汉的机会。\n    ]\n    \n    望着这些被腐化的玩物，你开始考虑自己的选择。\n    ",
                   ])),
               ),
             ),
@@ -582,7 +582,7 @@
               ),
             ),
             pc.adjustUp("corruption", 100, 7),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcSexRide = function () {
           (A(),
@@ -596,7 +596,7 @@
               ),
             ),
             pc.adjustUp("corruption", 100, 7),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcSexImpMake = function () {
           (A(),
@@ -613,7 +613,7 @@
             pc.didDicking(),
             pc.orgasm(),
             pc.adjustUp("corruption", 100, 10),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcSexDomHunk = function () {
           (A(),
@@ -628,7 +628,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (A(),
                   processTime(10, 3),
@@ -641,7 +641,7 @@
                     ),
                   ),
                   pc.adjustUp("corruption", 100, 7),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -659,7 +659,7 @@
               ),
             ),
             (flags.DORC_EXECUTED = 1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcDefeat = function () {
           (A(),
@@ -675,7 +675,7 @@
           var e = DorcDefeatGetFucked;
           (pc.hasCock() && rand(2) && (e = DorcDefeatGetRidden),
             100 === pc.corruption() && (e = DorcBadEnd),
-            addButton(0, "继续", e, "", ""));
+            addButton(0, "下一步", e, "", ""));
         }),
         (window.DorcDefeatGetFucked = function () {
           (A(),
@@ -690,7 +690,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (A(),
                   processTime(10, 3),
@@ -707,8 +707,8 @@
                   dorc.didDicking(),
                   pc.orgasm(),
                   100 === pc.corruption()
-                    ? addButton(0, "继续", DorcBadEnd, "", "")
-                    : addButton(0, "继续", mainGameMenu, "", ""));
+                    ? addButton(0, "下一步", DorcBadEnd, "", "")
+                    : addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -729,8 +729,8 @@
             0 === flags.DORC_ARGOTH_ARONA &&
               (dorc.getDicked(pc), pc.didDicking(), pc.orgasm()),
             100 === pc.corruption()
-              ? addButton(0, "继续", DorcBadEnd, "", "")
-              : addButton(0, "继续", mainGameMenu, "", ""));
+              ? addButton(0, "下一步", DorcBadEnd, "", "")
+              : addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.DorcBadEnd = function () {
           (A(),
@@ -794,7 +794,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               dorc.argothArona() ? DorcArgothHowDemon : DorcAronaHowDemon,
               "",
               "",
@@ -813,7 +813,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               (window.function = function () {
                 (A(),
                   processTime(10, 3),
@@ -827,7 +827,7 @@
                   ),
                   addButton(
                     0,
-                    "继续",
+                    "下一步",
                     function () {
                       (A(),
                         processTime(10, 3),
@@ -841,7 +841,7 @@
                         ),
                         addButton(
                           0,
-                          "继续",
+                          "下一步",
                           function () {
                             (A(),
                               processTime(10, 3),
@@ -881,7 +881,7 @@
             ),
             addButton(
               0,
-              "继续",
+              "下一步",
               function () {
                 (A(),
                   processTime(10, 3),
@@ -895,7 +895,7 @@
                   ),
                   addButton(
                     0,
-                    "继续",
+                    "下一步",
                     function () {
                       (A(),
                         processTime(10, 3),
@@ -1477,7 +1477,7 @@
               "",
               "现在，那张木桌上只堆着各种各样的杂物了，而不再有那些杂物和一对剑。",
             ),
-            addButton(14, "没关系", MaidensbaneVictoryMenu, "", ""));
+            addButton(14, "算了", MaidensbaneVictoryMenu, "", ""));
         }),
         (window.MaidensbaneTreasureBikini = function () {
           (maidensbaneClear(),
@@ -1915,7 +1915,7 @@
               textify(
                 D ||
                   (D = P([
-                    "\n    “不，”你说。\n    \n    她叹了口气：“唉，现在的年轻人真是什么有价值的东西都不愿意学习。我真是<b>海盗</b>，[pc.mf\n        |小伙子\n        |姑娘\n    ]其实就是这么简单。我带着我的团队去抢我想要的东西。这样做一段时间后，人们就会开始记住你的名字。尤其是当你从科尔米诺斯那里抢走一大堆黄金的时候，我注意到人们会更加记住你。”\n    \n    “真是奇怪的巧合啊，”你说道。\n    \n    “是啊，”她同意道，“所以我的名字现在有点臭名昭著了，你知道的。可能也因为我的那个习惯——”\n    \n    “就是让许多少女们陷入困境吧？”你问道。\n    \n    ““没错，”她点头说道，“确实有很多少女因此受到了影响呢。”她笑了笑。还有几个王公贵族。”\n    \n    “听起来你有很多潜在的敌人啊，”你说。\n    \n    “确实有不少，”那位长者再次点头说道，“但有时候他们也会成为我的朋友。偶尔，他们甚至会加入我的团队，你懂我的意思吧。有时候，一个人并不希望自己的生活被别人所掌控。”\n    \n    “这是根据你的经验来说的吧？”你问道。\n    \n    少女克星只是对你眨了眨眼。\n    ",
+                    "\n    “不，”你说。\n    \n    她叹了口气：“唉，现在的年轻人真是什么有价值的东西都不愿意学习。我真是<b>海盗</b>，[pc.mf\n        |小伙子\n        |姑娘\n    ]其实就是这么简单。我带着我的团队去抢我想要的东西。这样做一段时间后，人们就会开始记住你的名字。尤其是当你从科尔米诺斯那里抢走一大堆黄金的时候，我注意到人们会更加记住你。”\n    \n    “真是奇怪的巧合啊，”你说道。\n    \n    “是啊，”她同意道，“所以我的名字现在有点臭名昭著了，你知道的。可能也因为我的那个习惯——”\n    \n    “就是让许多少女们陷入困境吧？”你问道。\n    \n    “没错，”她点头说道，“确实有很多少女因此受到了影响呢。”她笑了笑。“还有几个王公贵族。”\n    \n    “听起来你有很多潜在的敌人啊，”你说。\n    \n    “确实有不少，”那位长者再次点头说道，“但有时候他们也会成为我的朋友。偶尔，他们甚至会加入我的团队，你懂我的意思吧。有时候，一个人并不希望自己的生活被别人所掌控。”\n    \n    “这是根据你的经验来说的吧？”你问道。\n    \n    少女克星只是对你眨了眨眼。\n    ",
                   ])),
               ),
             ),
@@ -2132,7 +2132,7 @@
             ),
             addButton(
               e++,
-              "没关系",
+              "算了",
               OrcRaidersRansom,
               "",
               "其实，你更希望自己的战利品是以黄金的形式获得的。",
@@ -2394,7 +2394,7 @@
               textify(
                 f ||
                   (f = w([
-                    "\n    你打量着站在两位女主人身后、沉默不语的半佩克西加斯特。这个弓箭手身材颇为好看：结实的二头肌，紧身衬衫下还看得见一副像样的六块腹肌。不过，站在魁梧的兽人身旁，即使有那些紧实的肌肉，他仍显得有些瘦弱。你觉得自己能对付他。\n    \n    “我来对付那个小个子？”你指着晒得黝黑的男人说。他听见你的提议，挑起眉，停下拨弄弓的手。\n    \n    安贝罗加伸手搂住了蜥蜴男。\n    \n    “你想跟这头野兽较量，嗯？”领主夸口道，把自己的玩具深深夹进乳沟。\n    \n    “野兽？”你问，开始怀疑自己的决定。咧嘴笑着的劫掠者松开脸红的奴隶，在你身旁跪下。\n    \n    “太晚了，”她答道，“不许反悔。”\n    \n    这名粗野的亚马逊女战士扯下你的[pc.gear]，把你翻成俯卧姿势。她用膝盖抵住你的后脑，将你的脸压进粗糙的沙里，同时抬高你的屁股。\n    \n    “伊希，”她朝唤风暴的随从吼道，“[silly\n        |放出‘鬼’兽！\n        |放他出来。\n    ]”\n    \n    女巫[silly\n        |说了声“啊啦啊啦”\n        |掩嘴窃笑\n    ]，随后拉下奴隶的裤子。你瞪大了眼：蜥蜴男苹果般大小的睾丸在两腿间晃荡。一块石头盖住他的生殖裂口，锁住阴茎，直到伊什顿在石头表面画出符文。石头哐当落地，博什特那根十五英寸长的阴茎弹了出来，令你倒吸一口气。\n    \n    你扭动髋部，既兴奋又担忧这事会如何收场。安贝罗加宽大的手掌拍上你的屁股，痛得你叫出声。她命令奴隶靠近，手指则戳进你的肛门。\n    \n    “今天走后门，”劫掠者掰开你的入口说，“我敢打赌[pc.hasVag\n        |你这样的荡妇很有经验\n        |[pc.mf\n            |你这样的屁股男孩知道怎么伺候鸡巴\n            |你那根东西只是摆设\n        ]\n    ]。”\n    \n    她握住博什特的长矛，对准你的入口。他的龟头比安贝罗加的手指还粗，你不由得惊惧地颤抖。\n    \n    “能、能让我先准备一下吗？”你边问边吐出嘴里的沙子。\n    \n    “不行。那是给赢家的。”安贝罗加答道，朝胯下雄伟的蜥蜴男打了个手势。一双布满老茧的手抓住你的髋部，博什特没用润滑就把阴茎插进你的肛门。\n    \n    你呜咽着抓挠沙地，拼命忍受仿佛要被撕成两半的痛楚。容纳这头巨兽是项艰巨的挑战，你咬紧牙关忍住灼痛……不过，尽管他尺寸惊人，你至少欣慰地发现佩克西加斯特动作缓慢而温柔。每深入一两英寸，他都会稍停片刻，让你适应他的形状。温热的预精液滴进体内，带来安贝罗加不肯给你的润滑。\n    \n    等他健壮的六块腹肌摩擦你的[pc.butt]时，你肚子里已像有蝴蝶在欢闹。你贴着他温暖的肌肤磨蹭，痛楚渐渐变成快感，令你边呻吟边哀鸣。安贝罗加笑了起来，[pc.hasHair\n        |揉乱你的头发\n        |抚摸你的脸颊\n    ]。\n    \n    “这勇者可真放荡。”她朝弓箭手点点头，咧嘴笑得合不拢嘴，又咂了咂舌，发出鳄鱼般的嘶声。\n    \n    博什特回以爬行动物般的低吼。蜥蜴男浑身震动，爪子划过你的[pc.skinFurScales]，嘶声渐渐变成咆哮。你用眼角瞥见佩克西加斯特的黑色瞳孔缩成细缝，长舌从尖牙间弹出。博什特粗大的尾巴拍打沙地，心跳愈发急促，胸肌也在你背上收缩。\n    \n    安贝罗加的挑逗唤醒了这名沉默男人的原始兽性。你把屁股贴着他健壮的髋部磨蹭，像个真正的肛交荡妇一样呻吟，心跳越来越快。无可否认：你渴望这头野兽狠狠肏你。\n    \n    博什特挥动尾巴，扬起一片沙尘，猛烈插入你的后门。那个沉默奴仆仅存的斯文荡然无存，取而代之的是一头受繁殖本能驱使的野兽。他粗壮的阴茎把你的肛门撑得变形，逼你适应他的尺寸。你的神经全都集中在那根塞满腹部、挑战你屁股极限的肉棒上。温热的精液沿着内壁流下，成了你面对这头巨兽侵袭时仅有的一丝慰藉。\n    \n    你嚎叫着咳出沙子，身体愈发渴求蜥蜴男的阴茎。博什特将粗大的鳄鱼尾巴扫过沙地，塞进你张开的嘴。尾巴太大了，光是尾尖就让你窒息作呕，只能用鼻子呼吸；野兽每次抽动，你都发出可怜的尖叫。\n    \n    缺氧让你头晕眼花，视线逐渐发黑。除了被填满的屁股传来的电流般快感，其他感官都开始麻木。你快要无法呼吸，幸好在昏厥前一刻，安贝罗加将蜥蜴尾巴从你的喉咙里拽了出来。你喘着气，听见这位兽人救命恩人训斥她的奴隶。\n    \n    “小心点，别把这可怜的家伙弄坏了。”她厉声说。博什特露出獠牙，愤怒地嘶叫。她笑了起来，解开背心下方的绑带，又拉下裤子。\n    \n    “我懂了。猎物就该知道自己的位置。”亚马逊女战士在你面前坐下，张开双腿，将你的脸引向她黑色的阴唇。你的脸颊紧贴她汗湿的大腿，嘴唇触到她湿润的阴道。你急促的呼吸掠过安贝罗加的私处，令她叹息着把你的脸压进那朵黑曜石般的花里。\n    \n    “真乖，[pc.mf\n        |小子\n        |姑娘\n    ]。表现得感激些。”你舔着她敏感的阴蒂，她叹了口气，“我的阴道刚救了你的命。”\n    \n    你做的不只是表达感激，简直是在膜拜她。她下身的热意让你恍惚，舌头沿着湿润的阴唇游走。屁股正被肏弄，让你很难舔得稳当。你尽力而为，谢天谢地，亚马逊女战士终于满意地叹息，把你引向她的阴蒂。你全神贯注地舔弄那敏感的一点，安贝罗加结实的大腿夹住你的头。你热切地舔吻，弄得她一边渴切地呻吟，一边[pc.hasHair\n        |抓住你的头发\n        |抓住你的脖子\n    ]。\n    \n    领主的阴道让你放松下来，逐渐习惯被那根蜥蜴肉棒插着。不久，你便主动迎合博什特猛烈的抽送。强壮女兽人的味道与原始的后门性爱让你对着安贝罗加的私处欢吟。\n    \n    忽然，湿漉漉的兽人发出一声长嚎。“操死我吧，”她把你从阴部拉开，将你的脸搂在起伏的腹肌上，“伊希，你真该试试这个[pc.mf\n        |混蛋\n        |贱人\n    ]。[pc.heShe]的舌头简直像马拉赫的一样！”\n    \n    离开安贝罗加舒服的怀抱，你不满地哀鸣。佩克西加斯特的猛烈抽送仍不够，你还渴望另一处阴道可供膜拜。\n    \n    “真热心呀。”温暖的嗓音轻轻响起，一片布满符文纹身的灰色肌肤出现在你面前。你抬起模糊的目光，看见女巫的红眼睛。她轻抚你的下巴，温柔的手指让你忘了肛门的酸痛。\n    \n    伊什顿卷起裙子，露出被茂密阴毛环绕、闪着湿光的私处。博什特的髋部不停撞击你的屁股，你靠着她柔软的身体，在她腿间喘息。你找到藏在黑色草丛中的阴蒂，舌头绕着那敏感的一点打转。伊什顿叹息着把双腿分得更开，尽情享受你的服侍，髋部也随着情欲的节奏摆动起来。\n    \n    你正全心膜拜这位女巫，忽听蜥蜴男的牙齿咬合，尾巴缠住你的双腿。他狠狠撞进你的屁股，令肛门紧紧夹住他的阴茎，终于把他送上高潮。你对着伊什顿的阴道呻吟，屁股摩擦着野兽的腹肌，感受滚烫的精液灌满肠道。\n    \n    这名精力旺盛的爬行动物大量射精，你的[pc.stomach]都被撑胀了。一些精液从酸痛的肛门喷出，但在他不停的猛击下，大部分都灌进了该去的地方。[pc.hasRealCock\n        |你的[pc.balls]收紧[pc.hasBalls||]，酸痛的[pc.cock]在沙上射出一滩精液\n        |你的阴道痉挛着，高潮的液体沿着大腿流下，与博什特的精液混在一起\n    ]。\n    \n    伊什顿搂住你的脖子，满足地叹息，将你的脸更深地压进她温暖的阴道。你呻吟着舔弄她的阴唇，让这位曲线玲珑的女兽人也迎来高潮。丰满的大腿夹紧你的脸，她的爱液冲刷着你的面颊。\n    \n    善良的女巫把你从湿润的洞穴中拉出，让你的头枕在她肚子上。你靠着伊什顿柔软的腹部呻吟，等待这只发情的爬行动物射尽最后一股精液。博什特的尾巴缠紧你的双腿，咆哮变成满足的轻嘶。他舔吻你的脸颊，滚烫汗湿的胸肌紧贴你的背，终于射完。\n    \n    粗大的阴茎从你张开的肛门抽出，你呻吟起来，精液沿着大腿流下。你倚在这位充满母性的女巫身上，享受高潮余韵，博什特健壮的胸膛温暖着你的后背。\n    \n    “这才是我的好小子！”安贝罗加笑道，“我第一次试他的时候差点昏过去。”\n    \n    她吹了声口哨，朝船点点头。“好了，小子，玩够了，该继续劫掠了。至于你，”安贝罗加指了指你，“那枚硬币就留着吧。像你这样的好娼妇值得这个。”\n    \n    伊什顿拍拍你的头，把你翻到沙地上。你累得无力抗议，听着海鸥的笑声和船只离岸的声响，昏睡过去。\n    ",
+                    "\n    你打量着站在两位女主人身后、沉默不语的半佩克西加斯特。这个弓箭手身材颇为好看：结实的二头肌，紧身衬衫下还看得见一副像样的六块腹肌。不过，站在魁梧的兽人身旁，即使有那些紧实的肌肉，他仍显得有些瘦弱。你觉得自己能对付他。\n    \n    “我来对付那个小个子？”你指着晒得黝黑的男人说。他听见你的提议，挑起眉，停下拨弄弓的手。\n    \n    安贝罗加伸手搂住了蜥蜴男。\n    \n    “你想跟这头野兽较量，嗯？”领主夸口道，把自己的玩具深深夹进乳沟。\n    \n    “野兽？”你问，开始怀疑自己的决定。咧嘴笑着的劫掠者松开脸红的奴隶，在你身旁跪下。\n    \n    “太晚了，”她答道，“不许反悔。”\n    \n    这名粗野的亚马逊女战士扯下你的[pc.gear]，把你翻成俯卧姿势。她用膝盖抵住你的后脑，将你的脸压进粗糙的沙里，同时抬高你的屁股。\n    \n    “伊希，”她朝唤风暴的随从吼道，“[silly\n        |放出‘鬼’兽！\n        |放他出来。\n    ]”\n    \n    女巫[silly\n        |说了声“啊啦啊啦”\n        |掩嘴窃笑\n    ]，随后拉下奴隶的裤子。你瞪大了眼：蜥蜴男苹果般大小的睾丸在两腿间晃荡。一块石头盖住他的生殖裂口，锁住阴茎，直到伊什顿在石头表面画出符文。石头哐当落地，博什特那根十五英寸长的阴茎弹了出来，令你倒吸一口气。\n    \n    你扭动髋部，既兴奋又担忧这事会如何收场。安贝罗加宽大的手掌拍上你的屁股，痛得你叫出声。她命令奴隶靠近，手指则戳进你的肛门。\n    \n    “今天走后门，”劫掠者掰开你的入口说，“我敢打赌[pc.hasVag\n        |你这样的荡妇很有经验\n        |[pc.mf\n            |你这样的屁股男孩知道怎么伺候鸡巴\n            |你那根东西只是摆设\n        ]\n    ]。”\n    \n    她握住博什特的长矛，对准你的入口。他的龟头比安贝罗加的手指还粗，你不由得惊惧地颤抖。\n    \n    “能、能让我先准备一下吗？”你边问边吐出嘴里的沙子。\n    \n    “不行。那是给赢家的。”安贝罗加答道，朝胯下雄伟的蜥蜴男打了个手势。一双布满老茧的手抓住你的髋部，博什特没用润滑就把阴茎插进你的肛门。\n    \n    你呜咽着抓挠沙地，拼命忍受仿佛要被撕成两半的痛楚。容纳这头巨兽是项艰巨的挑战，你咬紧牙关忍住灼痛……不过，尽管他尺寸惊人，你至少欣慰地发现佩克西加斯特动作缓慢而温柔。每深入一两英寸，他都会稍停片刻，让你适应他的形状。温热的预精液滴进体内，带来安贝罗加不肯给你的润滑。\n    \n    等他健壮的六块腹肌摩擦你的[pc.butt]时，你肚子里已像有蝴蝶在欢闹。你贴着他温暖的肌肤磨蹭，痛楚渐渐变成快感，令你边呻吟边哀鸣。安贝罗加笑了起来，[pc.hasHair\n        |揉乱你的头发\n        |抚摸你的脸颊\n    ]。\n    \n    “这勇者可真放荡。”她朝弓箭手点点头，咧嘴笑得合不拢嘴，又咂了咂舌，发出鳄鱼般的嘶声。\n    \n    博什特回以爬行动物般的低吼。蜥蜴男浑身震动，爪子划过你的[pc.skinFurScales]，嘶声渐渐变成咆哮。你用眼角瞥见佩克西加斯特的黑色瞳孔缩成细缝，长舌从尖牙间弹出。博什特粗大的尾巴拍打沙地，心跳愈发急促，胸肌也在你背上收缩。\n    \n    安贝罗加的挑逗唤醒了这名沉默男人的原始兽性。你把屁股贴着他健壮的髋部磨蹭，像个真正的肛交荡妇一样呻吟，心跳越来越快。无可否认：你渴望这头野兽狠狠肏你。\n    \n    博什特挥动尾巴，扬起一片沙尘，猛烈插入你的后门。那个沉默奴仆仅存的斯文荡然无存，取而代之的是一头受繁殖本能驱使的野兽。他粗壮的阴茎把你的肛门撑得变形，逼你适应他的尺寸。你的神经全都集中在那根塞满腹部、挑战你屁股极限的肉棒上。温热的精液沿着内壁流下，成了你面对这头巨兽侵袭时仅有的一丝慰藉。\n    \n    你嚎叫着咳出沙子，身体愈发渴求蜥蜴男的阴茎。博什特将粗大的鳄鱼尾巴扫过沙地，塞进你张开的嘴。尾巴太大了，光是尾尖就让你窒息作呕，只能用鼻子呼吸；野兽每次抽动，你都发出可怜的尖叫。\n    \n    缺氧让你头晕眼花，视线逐渐发黑。除了被填满的屁股传来的电流般快感，其他感官都开始麻木。你快要无法呼吸，幸好在昏厥前一刻，安贝罗加将蜥蜴尾巴从你的喉咙里拽了出来。你喘着气，听见这位兽人救命恩人训斥她的奴隶。\n    \n    “小心点，别把这可怜的家伙弄坏了。”她厉声说。博什特露出獠牙，愤怒地嘶叫。她笑了起来，解开背心下方的绑带，又拉下裤子。\n    \n    “我懂了。猎物就该知道自己的位置。”亚马逊女战士在你面前坐下，张开双腿，将你的脸引向她黑色的阴唇。你的脸颊紧贴她汗湿的大腿，嘴唇触到她湿润的阴道。你急促的呼吸掠过安贝罗加的私处，令她叹息着把你的脸压进那朵黑曜石般的花里。\n    \n    “真乖，[pc.mf\n        |小子\n        |姑娘\n    ]。表现得感激些。”你舔着她敏感的阴蒂，她叹了口气，“我的阴道刚救了你的命。”\n    \n    你做的不只是表达感激，简直是在膜拜她。她下身的热意让你恍惚，舌头沿着湿润的阴唇游走。屁股正被肏弄，让你很难舔得稳当。你尽力而为，谢天谢地，亚马逊女战士终于满意地叹息，把你引向她的阴蒂。你全神贯注地舔弄那敏感的一点，安贝罗加结实的大腿夹住你的头。你热切地舔吻，弄得她一边渴切地呻吟，一边[pc.hasHair\n        |抓住你的头发\n        |抓住你的脖子\n    ]。\n    \n    领主的阴道让你放松下来，逐渐习惯被那根蜥蜴肉棒插着。不久，你便主动迎合博什特猛烈的抽送。强壮女兽人的味道与原始的后门性爱让你对着安贝罗加的私处欢吟。\n    \n    忽然，湿漉漉的兽人发出一声长嚎。“操死我吧，”她把你从阴部拉开，将你的脸搂在起伏的腹肌上，“伊希，你真该试试这个[pc.mf\n        |混蛋\n        |贱人\n    ]。[pc.heShe]的舌头简直像马拉克的一样！”\n    \n    离开安贝罗加舒服的怀抱，你不满地哀鸣。佩克西加斯特的猛烈抽送仍不够，你还渴望另一处阴道可供膜拜。\n    \n    “真热心呀。”温暖的嗓音轻轻响起，一片布满符文纹身的灰色肌肤出现在你面前。你抬起模糊的目光，看见女巫的红眼睛。她轻抚你的下巴，温柔的手指让你忘了肛门的酸痛。\n    \n    伊什顿卷起裙子，露出被茂密阴毛环绕、闪着湿光的私处。博什特的髋部不停撞击你的屁股，你靠着她柔软的身体，在她腿间喘息。你找到藏在黑色草丛中的阴蒂，舌头绕着那敏感的一点打转。伊什顿叹息着把双腿分得更开，尽情享受你的服侍，髋部也随着情欲的节奏摆动起来。\n    \n    你正全心膜拜这位女巫，忽听蜥蜴男的牙齿咬合，尾巴缠住你的双腿。他狠狠撞进你的屁股，令肛门紧紧夹住他的阴茎，终于把他送上高潮。你对着伊什顿的阴道呻吟，屁股摩擦着野兽的腹肌，感受滚烫的精液灌满肠道。\n    \n    这名精力旺盛的爬行动物大量射精，你的[pc.stomach]都被撑胀了。一些精液从酸痛的肛门喷出，但在他不停的猛击下，大部分都灌进了该去的地方。[pc.hasRealCock\n        |你的[pc.balls]收紧[pc.hasBalls||]，酸痛的[pc.cock]在沙上射出一滩精液\n        |你的阴道痉挛着，高潮的液体沿着大腿流下，与博什特的精液混在一起\n    ]。\n    \n    伊什顿搂住你的脖子，满足地叹息，将你的脸更深地压进她温暖的阴道。你呻吟着舔弄她的阴唇，让这位曲线玲珑的女兽人也迎来高潮。丰满的大腿夹紧你的脸，她的爱液冲刷着你的面颊。\n    \n    善良的女巫把你从湿润的洞穴中拉出，让你的头枕在她肚子上。你靠着伊什顿柔软的腹部呻吟，等待这只发情的爬行动物射尽最后一股精液。博什特的尾巴缠紧你的双腿，咆哮变成满足的轻嘶。他舔吻你的脸颊，滚烫汗湿的胸肌紧贴你的背，终于射完。\n    \n    粗大的阴茎从你张开的肛门抽出，你呻吟起来，精液沿着大腿流下。你倚在这位充满母性的女巫身上，享受高潮余韵，博什特健壮的胸膛温暖着你的后背。\n    \n    “这才是我的好小子！”安贝罗加笑道，“我第一次试他的时候差点昏过去。”\n    \n    她吹了声口哨，朝船点点头。“好了，小子，玩够了，该继续劫掠了。至于你，”安贝罗加指了指你，“那枚硬币就留着吧。像你这样的好娼妇值得这个。”\n    \n    伊什顿拍拍你的头，把你翻到沙地上。你累得无力抗议，听着海鸥的笑声和船只离岸的声响，昏睡过去。\n    ",
                   ])),
               ),
             ),
@@ -2488,7 +2488,7 @@
             (flags.PEXI_HUNTERS_MET = 1));
           var t = 0;
           return (
-            addButton(t++, "下一个", PexiHuntersFirstEncounter2, "", ""),
+            addButton(t++, "下一步", PexiHuntersFirstEncounter2, "", ""),
             !0
           );
         }),
@@ -2611,7 +2611,7 @@
               ),
             ),
             processTime(3),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.PexiHuntersEncounter = function () {
           return flags.PEXI_HUNTERS_MET
@@ -2667,7 +2667,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersRest = function () {
           (pexiHuntersClear(),
@@ -2689,7 +2689,7 @@
             processTime(120),
             PlayerParty.HPAll(70));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersWrestle = function () {
           if (!flags.PEXI_HUNTERS_WRESTLE) return PexiHuntersWrestleFirst();
@@ -2762,7 +2762,7 @@
             processTime(120),
             PlayerParty.HPAll(70));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersTrade = function () {
           (pexiHuntersClear(),
@@ -2778,7 +2778,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             function () {
               ui.showShop(
                 [
@@ -2896,7 +2896,7 @@
             ),
             processTime(120));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersPresent = function () {
           (pexiHuntersClear(!0),
@@ -2910,7 +2910,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent2, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent2, "", "");
         }),
         (window.PexiHuntersPresent2 = function () {
           (pexiHuntersClear(!0),
@@ -2924,7 +2924,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent3, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent3, "", "");
         }),
         (window.PexiHuntersPresent3 = function () {
           (pexiHuntersClear(!0),
@@ -2938,7 +2938,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent4, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent4, "", "");
         }),
         (window.PexiHuntersPresent4 = function () {
           (pexiHuntersClear(!0),
@@ -2952,7 +2952,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersPresent5, "", "");
+          addButton(e++, "下一步", PexiHuntersPresent5, "", "");
         }),
         (window.PexiHuntersPresent5 = function () {
           (pexiHuntersClear(!0),
@@ -2969,7 +2969,7 @@
             pc.addVagAssFill(2e3),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "继续", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersFuckSlit = function () {
           (pexiHuntersClear(!0),
@@ -2983,7 +2983,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "继续", PexiHuntersFuckSlit2, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlit2, "", "");
         }),
         (window.PexiHuntersFuckSlit2 = function () {
           (pexiHuntersClear(!0),
@@ -2999,7 +2999,7 @@
           var e = 0;
           addButton(
             e++,
-            "下一个",
+            "下一步",
             pc.hasCock() ? PexiHuntersFuckSlitDick : PexiHuntersFuckSlitVag,
             "",
             "",
@@ -3017,7 +3017,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitDick2, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitDick2, "", "");
         }),
         (window.PexiHuntersFuckSlitDick2 = function () {
           (pexiHuntersClear(!0),
@@ -3031,7 +3031,7 @@
             ),
             processTime(25));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitDick3, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitDick3, "", "");
         }),
         (window.PexiHuntersFuckSlitDick3 = function () {
           (pexiHuntersClear(!0),
@@ -3047,7 +3047,7 @@
             pc.didDicking(),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersFuckSlitVag = function () {
           (pexiHuntersClear(!0),
@@ -3061,7 +3061,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag2, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag2, "", "");
         }),
         (window.PexiHuntersFuckSlitVag2 = function () {
           (pexiHuntersClear(!0),
@@ -3075,7 +3075,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag3, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag3, "", "");
         }),
         (window.PexiHuntersFuckSlitVag3 = function () {
           (pexiHuntersClear(!0),
@@ -3089,7 +3089,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag4, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag4, "", "");
         }),
         (window.PexiHuntersFuckSlitVag4 = function () {
           (pexiHuntersClear(!0),
@@ -3105,7 +3105,7 @@
             pc.holeChange(GLOBALS.VOL_AVERAGE, !1),
             pc.addVaginalFill(2e3));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersFuckSlitVag5, "", "");
+          addButton(e++, "下一步", PexiHuntersFuckSlitVag5, "", "");
         }),
         (window.PexiHuntersFuckSlitVag5 = function () {
           (pexiHuntersClear(!0),
@@ -3120,7 +3120,7 @@
             processTime(20),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersTitjob = function () {
           (pexiHuntersClear(!0),
@@ -3134,7 +3134,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob2, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob2, "", "");
         }),
         (window.PexiHuntersTitjob2 = function () {
           (pexiHuntersClear(!0),
@@ -3148,7 +3148,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob3, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob3, "", "");
         }),
         (window.PexiHuntersTitjob3 = function () {
           (pexiHuntersClear(!0),
@@ -3162,7 +3162,7 @@
             ),
             processTime(20));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob4, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob4, "", "");
         }),
         (window.PexiHuntersTitjob4 = function () {
           (pexiHuntersClear(!0),
@@ -3176,7 +3176,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob5, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob5, "", "");
         }),
         (window.PexiHuntersTitjob5 = function () {
           (pexiHuntersClear(!0),
@@ -3190,7 +3190,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersTitjob6, "", "");
+          addButton(e++, "下一步", PexiHuntersTitjob6, "", "");
         }),
         (window.PexiHuntersTitjob6 = function () {
           (pexiHuntersClear(!0),
@@ -3206,7 +3206,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersVictoryMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersVictoryMerge, "", "");
         }),
         (window.PexiHuntersVictoryMerge = function () {
           (pexiHuntersClear(),
@@ -3220,7 +3220,7 @@
             ),
             processTime(120));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.PexiHuntersDefeat = function () {
           (pexiHuntersClear(!0),
@@ -3239,7 +3239,7 @@
           pc.biggestTitSize() >= cupToBreastSize("D") &&
             e.push(PexiHuntersConfidence);
           var t = 0;
-          addButton(t++, "下一个", randCollection(e), "", "");
+          addButton(t++, "下一步", randCollection(e), "", "");
         }),
         (window.PexiHuntersRide = function () {
           (pexiHuntersClear(!0),
@@ -3253,7 +3253,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide2, "", "");
+          addButton(e++, "下一步", PexiHuntersRide2, "", "");
         }),
         (window.PexiHuntersRide2 = function () {
           (pexiHuntersClear(!0),
@@ -3267,7 +3267,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide3, "", "");
+          addButton(e++, "下一步", PexiHuntersRide3, "", "");
         }),
         (window.PexiHuntersRide3 = function () {
           (pexiHuntersClear(!0),
@@ -3281,7 +3281,7 @@
             ),
             processTime(20));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide4, "", "");
+          addButton(e++, "下一步", PexiHuntersRide4, "", "");
         }),
         (window.PexiHuntersRide4 = function () {
           (pexiHuntersClear(!0),
@@ -3295,7 +3295,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersRide5, "", "");
+          addButton(e++, "下一步", PexiHuntersRide5, "", "");
         }),
         (window.PexiHuntersRide5 = function () {
           (pexiHuntersClear(!0),
@@ -3312,7 +3312,7 @@
             pc.addVagAssFill(2e3),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersLossMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersLossMerge, "", "");
         }),
         (window.PexiHuntersOral = function () {
           (pexiHuntersClear(!0),
@@ -3326,7 +3326,7 @@
             ),
             processTime(8));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersOral2, "", "");
+          addButton(e++, "下一步", PexiHuntersOral2, "", "");
         }),
         (window.PexiHuntersOral2 = function () {
           (pexiHuntersClear(!0),
@@ -3340,7 +3340,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersOral3, "", "");
+          addButton(e++, "下一步", PexiHuntersOral3, "", "");
         }),
         (window.PexiHuntersOral3 = function () {
           (pexiHuntersClear(!0),
@@ -3354,7 +3354,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersOral4, "", "");
+          addButton(e++, "下一步", PexiHuntersOral4, "", "");
         }),
         (window.PexiHuntersOral4 = function () {
           (pexiHuntersClear(!0),
@@ -3370,7 +3370,7 @@
             pc.addOralFill(2e3),
             pc.orgasm());
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersLossMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersLossMerge, "", "");
         }),
         (window.PexiHuntersConfidence = function () {
           (pexiHuntersClear(!0),
@@ -3384,7 +3384,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersConfidence2, "", "");
+          addButton(e++, "下一步", PexiHuntersConfidence2, "", "");
         }),
         (window.PexiHuntersConfidence2 = function () {
           (pexiHuntersClear(!0),
@@ -3398,7 +3398,7 @@
             ),
             processTime(9));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersConfidence3, "", "");
+          addButton(e++, "下一步", PexiHuntersConfidence3, "", "");
         }),
         (window.PexiHuntersConfidence3 = function () {
           (pexiHuntersClear(!0),
@@ -3412,7 +3412,7 @@
             ),
             processTime(15));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersConfidence4, "", "");
+          addButton(e++, "下一步", PexiHuntersConfidence4, "", "");
         }),
         (window.PexiHuntersConfidence4 = function () {
           (pexiHuntersClear(!0),
@@ -3426,7 +3426,7 @@
             ),
             processTime(20));
           var e = 0;
-          addButton(e++, "下一个", PexiHuntersLossMerge, "", "");
+          addButton(e++, "下一步", PexiHuntersLossMerge, "", "");
         }),
         (window.PexiHuntersLossMerge = function () {
           (pexiHuntersClear(),
@@ -3440,7 +3440,7 @@
             ),
             processTime(120));
           var e = 0;
-          addButton(e++, "下一个", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     39310: () => {
@@ -3500,7 +3500,7 @@
               textify(
                 t ||
                   (t = s([
-                    "\n    [party.som\n        |你\n        |你和一名盟友\n        |你和盟友们\n    ]发动的一连串猛攻令石之泰坦失去了平衡。它踉踉跄跄地向后退去，最终站立不稳，仰面栽倒；它的“头颅”重重撞上峡谷侧壁，随即以震耳欲聋之势砸落地面，周围的峭壁也开始隆隆震颤。 \n    \n    你被眼前的景象震住了几秒，直到意识到接下来会发生什么。求生本能瞬间接管了身体，你猛地转身，开始拼命逃跑！ \n    \n    你的反应可谓恰逢其时——一块足有弥诺陶洛斯那么大的巨石，狠狠砸在你片刻前站立的位置，后面还紧跟着更多落石。巨大的撞击声在你四周接连炸响，峡壁将回音放大成震耳欲聋的轰鸣。退到安全距离后，[party.yall]怀着敬畏与恐惧交织的心情，看着那尊庞大的元素生物被名副其实的山崩掩埋；数百吨岩石轰然坠落，扬起的尘土遮蔽了整片区域。这场壮观的崩塌持续了好几分钟，群石撞击地面的力量甚至引发了轻微余震，石块彼此撞击，不断发出低沉绵长的<b>砰</b>响。[ashe.around\n        |艾什得意地哼了一声，显然很享受复仇的滋味。\n        |\n    ] \n    \n    直到尘埃终于开始落定，你才看清那个元素生物拼凑而成的躯体已经支离破碎……而碎石之中，竟闪耀着几十颗——不，是<b>数百颗</b>璀璨的宝石。根本不用多聪明，也看得出那是一笔<b>巨额</b>财富。\n    \n    你看那些闪闪发光的宝石看得太过入神，几乎没注意到有什么东西撞上了你的[pc.feet]。低头望去，你发现一颗拳头大小、浑圆无瑕的橙色宝石滚到了脚边；至少可以说，这很不寻常。 \n    \n    你捡起这颗异常完美的宝石，简单端详了一番。[pc.bgMulti scholar noblescion\n        |如果非要猜测，它大概是一块刚玉，也可能是石榴石\n        |它有些像蓝宝石，但切工与色泽都不同于你见过的任何一种\n        |这是一种橙色的坚硬宝石，但你说不准究竟是什么\n    ]。你正要把这颗圆珠收进口袋，它却突然迸发出耀眼的光芒，空气中也响起充满魔力的嗡鸣！ \n    \n    <b>ÜN.</b>\n    \n    搞什么鬼？！元素生物的核心什么时候会在本体毁灭后继续活动了？！更别说这么小的一颗。你正要把它扔掉，却发现它其实……什么也没做。刺眼的琥珀色闪光已经平息，只剩一道微弱的橙色光芒聚在你身上；核心发出的轻柔嗡鸣，几乎像猫咪的呼噜声。[pc.isMage\n        |它难道……<b>很开心？</b>\n        |这究竟是怎么回事……不过它看起来倒是无害。\n    ]不管怎样，或许是违背了自己更明智的判断，你还是把核心放进了背包，[party.hasCompanions\n        |对同伴[party.manyCompanions\n            |们\n            |\n        ]惊骇的目光[party.manyCompanions\n            |\n            |\n        ]视若无睹。\n        |然后继续赶路。\n    ]\n    ",
+                    "\n    [party.som\n        |你\n        |你和一名盟友\n        |你和盟友们\n    ]发动的一连串猛攻令石之泰坦失去了平衡。它踉踉跄跄地向后退去，最终站立不稳，仰面栽倒；它的“头颅”重重撞上峡谷侧壁，随即以震耳欲聋之势砸落地面，周围的峭壁也开始隆隆震颤。 \n    \n    你被眼前的景象震住了几秒，直到意识到接下来会发生什么。求生本能瞬间接管了身体，你猛地转身，开始拼命逃跑！ \n    \n    你的反应可谓恰逢其时——一块足有弥诺陶洛斯那么大的巨石，狠狠砸在你片刻前站立的位置，后面还紧跟着更多落石。巨大的撞击声在你四周接连炸响，峡壁将回音放大成震耳欲聋的轰鸣。退到安全距离后，[party.yall]怀着敬畏与恐惧交织的心情，看着那尊庞大的元素生物被名副其实的山崩掩埋；数百吨岩石轰然坠落，扬起的尘土遮蔽了整片区域。这场壮观的崩塌持续了好几分钟，群石撞击地面的力量甚至引发了轻微余震，石块彼此撞击，不断发出低沉绵长的<b>砰</b>响。[ashe.around\n        |艾希得意地哼了一声，显然很享受复仇的滋味。\n        |\n    ] \n    \n    直到尘埃终于开始落定，你才看清那个元素生物拼凑而成的躯体已经支离破碎……而碎石之中，竟闪耀着几十颗——不，是<b>数百颗</b>璀璨的宝石。根本不用多聪明，也看得出那是一笔<b>巨额</b>财富。\n    \n    你看那些闪闪发光的宝石看得太过入神，几乎没注意到有什么东西撞上了你的[pc.feet]。低头望去，你发现一颗拳头大小、浑圆无瑕的橙色宝石滚到了脚边；至少可以说，这很不寻常。 \n    \n    你捡起这颗异常完美的宝石，简单端详了一番。[pc.bgMulti scholar noblescion\n        |如果非要猜测，它大概是一块刚玉，也可能是石榴石\n        |它有些像蓝宝石，但切工与色泽都不同于你见过的任何一种\n        |这是一种橙色的坚硬宝石，但你说不准究竟是什么\n    ]。你正要把这颗圆珠收进口袋，它却突然迸发出耀眼的光芒，空气中也响起充满魔力的嗡鸣！ \n    \n    <b>ÜN.</b>\n    \n    搞什么鬼？！元素生物的核心什么时候会在本体毁灭后继续活动了？！更别说这么小的一颗。你正要把它扔掉，却发现它其实……什么也没做。刺眼的琥珀色闪光已经平息，只剩一道微弱的橙色光芒聚在你身上；核心发出的轻柔嗡鸣，几乎像猫咪的呼噜声。[pc.isMage\n        |它难道……<b>很开心？</b>\n        |这究竟是怎么回事……不过它看起来倒是无害。\n    ]不管怎样，或许是违背了自己更明智的判断，你还是把核心放进了背包，[party.hasCompanions\n        |对同伴[party.manyCompanions\n            |们\n            |\n        ]惊骇的目光[party.manyCompanions\n            |\n            |\n        ]视若无睹。\n        |然后继续赶路。\n    ]\n    ",
                   ])),
               ),
             ),
@@ -3553,7 +3553,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     52860: () => {
@@ -3753,7 +3753,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (reniaClear(),
                 output(
@@ -3768,7 +3768,7 @@
                 (flags.RENIA_KILLED = 2),
                 addButton(
                   0,
-                  "继续",
+                  "下一步",
                   function () {
                     (moveTo("COAST_L17"), mainGameMenu());
                   },
@@ -3792,7 +3792,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }),
         (window.ReniaCaveMenu = function () {
           clearMenu();
@@ -3881,7 +3881,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4538,7 +4538,7 @@
           ),
             addButton(
               e++,
-              "还是算了",
+              "算了",
               function () {
                 (reniaClear(),
                   output(
@@ -4642,7 +4642,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4665,7 +4665,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4688,7 +4688,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4711,7 +4711,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4734,7 +4734,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -4757,7 +4757,7 @@
           var e = 0;
           addButton(
             e++,
-            "继续",
+            "下一步",
             function () {
               (moveTo("COAST_L17"), mainGameMenu());
             },
@@ -5074,7 +5074,7 @@
                   pc.didDicking(),
                   (pc.credits -= Math.round(pc.credits / 4)),
                   CombatManager.cleanupCombat(),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -5099,7 +5099,7 @@
                   pc.addOralFill(1e3),
                   (pc.credits -= Math.round(pc.credits / 4)),
                   CombatManager.cleanupCombat(),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "",
@@ -5122,7 +5122,7 @@
             pc.addVagAssFill(2e3),
             (pc.credits -= Math.round(pc.credits / 4)),
             CombatManager.cleanupCombat(),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.RoadRobbersVictorySexGroup = function () {
           (clearAll(),
@@ -5154,7 +5154,7 @@
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
                   pc.didDicking(),
-                  addButton(0, "继续", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "她的声音、她的触碰，一切都那么柔软，你只能猜想着进入她体内会是什么感觉。",
@@ -5177,7 +5177,7 @@
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
                   pc.didDicking(),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "那个目光凶狠的狐人族正被冷落在一边。也许你能帮上点忙。",
@@ -5200,7 +5200,7 @@
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
                   pc.didDicking(),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "她有一双修长、肌肉结实的长腿。你等不及想看它们颤抖起来的样子。",
@@ -5235,7 +5235,7 @@
                   ),
                   CombatManager.cleanupCombat(),
                   pc.orgasm(),
-                  addButton(0, "下一个", mainGameMenu, "", ""));
+                  addButton(0, "下一步", mainGameMenu, "", ""));
               },
               "",
               "这么可爱的姑娘只能自己撸，太可惜了。你可以帮帮她们。",
@@ -5392,7 +5392,7 @@
                   textify(
                     o ||
                       (o = m([
-                        "\n        你将护身符挂在脖子上，然后走向那座高耸的弥诺陶洛斯雕像，将那颗蓝色宝石举向雕像上那象征公正的天平。这里外出的行人寥寥无几，只有仆人们来来去去地忙碌着[var0|瓦兰努斯的庄园|那座似乎仍然有人居住的巨大宅邸]当你带着那尊神像穿过那些别墅时，他们故意无视你，目光低垂着。\n\n        每走一步，空气中都会弥漫着一种重型的气息。你的身上以及周围，都涌动着力量——这些力量源自你的魅力，也被引入了那颗已经沉睡了许久的宝石之中。 \n        \n        然而，这种能量释放仅仅持续了短暂的时间，便迅速消散了。那块路标神像开始发光，一道璀璨的蔚蓝色光芒洒满了别墅前的广场。那些还在现场的仆从们看到这一幕，吓得惊呼着四散奔逃——在围城刚刚解除之后，任何与魔法相关的现象都会让他们感到恐惧。",
+                        "\n        你将护身符挂在脖子上，然后走向那座高耸的弥诺陶洛斯雕像，将那颗蓝色宝石举向雕像上那象征公正的天平。这里外出的行人寥寥无几，只有仆人们来来去去地忙碌着[var0|瓦兰努斯的庄园|那座似乎仍然有人居住的巨大宅邸]当你带着那尊神像穿过那些别墅时，他们故意无视你，目光低垂着。\n\n        每走一步，空气中都会弥漫着一种粗重的气息。你的身上以及周围，都涌动着力量——这些力量源自你的魅力，也被引入了那颗已经沉睡了许久的宝石之中。 \n        \n        然而，这种能量释放仅仅持续了短暂的时间，便迅速消散了。那块路标神像开始发光，一道璀璨的蔚蓝色光芒洒满了别墅前的广场。那些还在现场的仆从们看到这一幕，吓得惊呼着四散奔逃——在围城刚刚解除之后，任何与魔法相关的现象都会让他们感到恐惧。",
                       ])),
                   ),
                   [
@@ -5979,7 +5979,7 @@
                   textify(
                     h ||
                       (h = B([
-                        "\n        那么，她有着怎样的故事？\n        \n        “大概是你能想到最离奇的故事。毕竟，一只鹰身女妖由贾西兰猫人养大，可不是什么经常听说的事。”\n        \n        [party.has agni\n            |“这比你想象中更常见。”阿耆尼插话道，似乎有着亲身经验。“我知道几百首讲述猫人情圣引诱鹰身女妖融入社会的歌谣。要不要我给你讲讲收蛋人安德留斯和他后宫的故事？”\n            \n            “你居然知道那个？天啊，我还以为那只是某个叔叔喝醉后编出来的笑话。”福尔图娜发自内心地笑了起来。“不过还是算了。我的故事可没那么宏大。”\n        ]\n        \n        哦？\n        \n        “我的养父，也就是我<b>真正的</b>父亲，在……不幸的情形下遇见了母亲。”福尔图娜说着，轻轻点了下头。“她出海狩猎、寻找食物和补给时，不慎扎进了一片受污染的水域。附近一艘船发生叛乱，船上的违禁货物被扔进海里……之后发生了什么，你应该猜得到。”\n        \n        她中毒了。你神情凝重地点点头，垂下目光。\n        \n        “她朝岸边飞去，最后坠落在父亲的营地附近。感谢诸神，当时父亲恰好在那里，否则今天也许根本不会有我。”\n        \n        [pc.dcb\n            |看来，那只鸟怀孕了。\n            |她的母亲当时怀着孕，对吧？\n            |鸟妈妈的烤炉里装着一个可爱的小面包！\n        ]\n        \n        “答对了。”她点点头，将双臂交叉在丰满胸脯下。“父亲试图救她时，她已经没剩下多少时间了。尽管父亲熟悉毒药，也认识地下炼金师，却对当时的状况毫无准备。他派出营地里所有能抽身的男女四处求援，但母亲的大限已经到了。弥留之际，她让父亲发誓，一定会照顾我、抚养我，最重要的是——教会我飞翔。”\n        \n        教她飞翔？\n        \n        她听见你的问题，轻笑起来。“这可不是多此一举。我小时候一直以为自己是猫人。一个‘地上行者’又该怎么教鹰身女妖飞行？总之……父亲急忙去取解毒剂，可等他们回来时已经太迟了：他们发现她已经死去，怀里紧紧抱着一颗蛋——也就是我。”\n        \n        至少她的女儿活了下来。\n        \n        “别这么闷闷不乐，我的人生大多时候都精彩极了。也许我从小没有母亲，但那些古怪的叔叔阿姨足以填补这份空缺。”她挥了挥手，试图让你振作起来。\n        \n        “我在成长过程中逐渐了解到，父亲是长爪联盟的高层成员。那是一个走私集团，经营魔法遗物与炼金物质。科尔米诺斯有大量法师、贵族和收藏家雇用我们的服务，所以我们受到严密保护，不太会被潜在阻碍所困扰。”她继续说道，同时把三叉戟从一只手换到另一只手。“尽管这门生意的合法性……颇为可疑，我还是很快便想参与家族事业。父亲起初坚决拒绝我……但理由可能和你想象的不一样。”\n        \n        你猜，这和他对她垂死母亲许下的承诺有关？\n        \n        “没错。”她微笑道。“无论怎么说，这都是一份危险工作，只有狡猾的人才能从中发迹。尽管一开始反对，他还是承诺，只要我学会飞行并精通战斗，就会允许我负责监管沿海船只的通行。”\n        \n        所以她才会成为如此出色的战士。\n        \n        “确实如此。我拼命努力了很长时间，终于让父亲同意接纳我加入组织。这里不但报酬丰厚，我还能袭击那些擅闯我们领地的船只。”她兴奋地笑着说道。“有时候，你能偷到一些非常惊人的小玩意；只要找到合适的销赃人，就能卖出大价钱。封锁期间，我们大概是那些抢手货物的唯一来源，因此赚得盆满钵满；可这也在我们背后画上了一个巨大的靶心——所以安保必须做到最严密的程度。”\n        \n        听起来是一种[pc.dcb\n            |令人满足\n            |危险\n            |坏坏的\n        ]生活方式。\n        \n        “这里奉行适者生存。要是认定对手会遵守规则，那你在这行里活不了多久。大势力创造机会，中等势力则利用机会。能否学会这一点，往往决定了你会大赚一笔，还是只换来一记耳光。”她总结道。",
+                        "\n        那么，她有着怎样的故事？\n        \n        “大概是你能想到最离奇的故事。毕竟，一只鹰身女妖由贾西拉猫人养大，可不是什么经常听说的事。”\n        \n        [party.has agni\n            |“这比你想象中更常见。”阿耆尼插话道，似乎有着亲身经验。“我知道几百首讲述猫人情圣引诱鹰身女妖融入社会的歌谣。要不要我给你讲讲收蛋人安德留斯和他后宫的故事？”\n            \n            “你居然知道那个？天啊，我还以为那只是某个叔叔喝醉后编出来的笑话。”福尔图娜发自内心地笑了起来。“不过还是算了。我的故事可没那么宏大。”\n        ]\n        \n        哦？\n        \n        “我的养父，也就是我<b>真正的</b>父亲，在……不幸的情形下遇见了母亲。”福尔图娜说着，轻轻点了下头。“她出海狩猎、寻找食物和补给时，不慎扎进了一片受污染的水域。附近一艘船发生叛乱，船上的违禁货物被扔进海里……之后发生了什么，你应该猜得到。”\n        \n        她中毒了。你神情凝重地点点头，垂下目光。\n        \n        “她朝岸边飞去，最后坠落在父亲的营地附近。感谢诸神，当时父亲恰好在那里，否则今天也许根本不会有我。”\n        \n        [pc.dcb\n            |看来，那只鸟怀孕了。\n            |她的母亲当时怀着孕，对吧？\n            |鸟妈妈的烤炉里装着一个可爱的小面包！\n        ]\n        \n        “答对了。”她点点头，将双臂交叉在丰满胸脯下。“父亲试图救她时，她已经没剩下多少时间了。尽管父亲熟悉毒药，也认识地下炼金师，却对当时的状况毫无准备。他派出营地里所有能抽身的男女四处求援，但母亲的大限已经到了。弥留之际，她让父亲发誓，一定会照顾我、抚养我，最重要的是——教会我飞翔。”\n        \n        教她飞翔？\n        \n        她听见你的问题，轻笑起来。“这可不是多此一举。我小时候一直以为自己是猫人。一个‘地上行者’又该怎么教鹰身女妖飞行？总之……父亲急忙去取解毒剂，可等他们回来时已经太迟了：他们发现她已经死去，怀里紧紧抱着一颗蛋——也就是我。”\n        \n        至少她的女儿活了下来。\n        \n        “别这么闷闷不乐，我的人生大多时候都精彩极了。也许我从小没有母亲，但那些古怪的叔叔阿姨足以填补这份空缺。”她挥了挥手，试图让你振作起来。\n        \n        “我在成长过程中逐渐了解到，父亲是长爪联盟的高层成员。那是一个走私集团，经营魔法遗物与炼金物质。科尔米诺斯有大量法师、贵族和收藏家雇用我们的服务，所以我们受到严密保护，不太会被潜在阻碍所困扰。”她继续说道，同时把三叉戟从一只手换到另一只手。“尽管这门生意的合法性……颇为可疑，我还是很快便想参与家族事业。父亲起初坚决拒绝我……但理由可能和你想象的不一样。”\n        \n        你猜，这和他对她垂死母亲许下的承诺有关？\n        \n        “没错。”她微笑道。“无论怎么说，这都是一份危险工作，只有狡猾的人才能从中发迹。尽管一开始反对，他还是承诺，只要我学会飞行并精通战斗，就会允许我负责监管沿海船只的通行。”\n        \n        所以她才会成为如此出色的战士。\n        \n        “确实如此。我拼命努力了很长时间，终于让父亲同意接纳我加入组织。这里不但报酬丰厚，我还能袭击那些擅闯我们领地的船只。”她兴奋地笑着说道。“有时候，你能偷到一些非常惊人的小玩意；只要找到合适的销赃人，就能卖出大价钱。封锁期间，我们大概是那些抢手货物的唯一来源，因此赚得盆满钵满；可这也在我们背后画上了一个巨大的靶心——所以安保必须做到最严密的程度。”\n        \n        听起来是一种[pc.dcb\n            |令人满足\n            |危险\n            |坏坏的\n        ]生活方式。\n        \n        “这里奉行适者生存。要是认定对手会遵守规则，那你在这行里活不了多久。大势力创造机会，中等势力则利用机会。能否学会这一点，往往决定了你会大赚一笔，还是只换来一记耳光。”她总结道。",
                       ])),
                   ),
                 ),
@@ -6397,7 +6397,7 @@
               textify(
                 A ||
                   (A = B([
-                    "\n    你那渴望的舌头轻轻舔过她那美丽脖颈的后侧，细细品味着她那被盐分覆盖的每一寸肌肤。她的味道持久而浓烈，带有一丝甜美的余韵，这种味道让你忍不住继续用嘴去探索她。对于你的这份渴望，这位“海中女妖”几乎没有丝毫抗性——你可以尽情地享受这份美味。\n    \n    你的双手在她诱人的身体上轻轻滑动，抚过她结实紧致的腹部，而你的牙齿则轻触着她柔软的颈部。那只勇士之鸟仿佛在颤抖，它的双爪紧紧抓住泥土，同时从它口中发出一声深沉的、充满赞许的叹息，这促使你更加用力地继续这个“轻柔的攻击”。\n    \n    你决定让自己承受这份重量 [pc.breasts] 你的手沿着这只海洋女妖的背部滑下，最终触到了她那闪闪发光的生殖器官——只需轻轻一触，你的手指就会沾满美味的雌性体液。\n    \n    “哦……太好了……”这只水生鸟类呻吟着，仿佛坚信最美好的时刻即将开始。你露出一丝坏笑：“没那么简单。”\n    \n    你轻抚她私处上方晒成棕褐色的肌肤，故意不满足她的要求。\n    \n    “你到底想干什么……快点——啊！”她抗议道，但话音还未落，你的嘴唇就轻轻一吻，让她闭上了嘴。你的另一只手缓缓地伸向她那坚挺的乳房之一，那乳房仿佛在迫切地渴望得到更多的关注。\n    \n    当你抓住她那充满张力、微微发痛的乳头并轻轻挤压时，她咬住了舌头，最终四肢无力，瘫软在地，而你则压在了她的身上。就这样，她完全落在了你的掌控之中——正好如你所愿。\n    \n    当海妖终于被你抓在手中时，你轻轻拍了拍她的腹部，此时她的呼吸已经变得急促起来，显然她迫切希望这种戏弄能够停止。你将自己的身体紧贴着她的后背，感受到那里传来的温暖与湿润，却反而更加故意地逗弄她。 [pc.hasCock\n        |你坚硬的阴茎也抵在了她的身上，不断地跳动着，欲望与日俱增。\n    ]\n    \n    你……你真太自私了！”她抱怨道，声音中明显带着愉悦与期待。\n    \n    你轻笑出声，意识到自己已经够捉弄这个可怜的女孩了。在你亲吻她脖子上那些被自己留下的痕迹后，你的双手同时伸向她的私处，将那些顺着她的双腿滑下来的分泌物抓起来，送到了她的嘴边。他们没有说一句话，她就立刻开始舔你的手指，甚至在舔完之后还继续吮吸着你的指尖。你的那只手还被她含在嘴里，而你则专注地感受着她舌头在手指上带来的刺激；与此同时，你的另一只手则悬在她的阴蒂上方…… 你以轻柔的动作开始抚慰这只绝望的鹰身女妖女妖，她将嘴唇紧紧地包住你的手指，发出呜咽声。你同样用这种方式玩弄她的舌头和阴蒂：就像海浪拍打着海岸一样，轻轻摆动你的手指。海妖完全被你吸引了注意力，甚至就算世界爆炸，她也不会在意。当你咬住她那只精灵耳朵的瞬间，你眼角余光瞥见了什么：她的三叉戟就在手边。\n    \n    你将手从她的口中抽出来，握住那把制作精良的杆状武器——它完全可以派上用场。\n    \n    你没有触碰她的脖子，而是用舌头轻轻舔过她的肩膀、手臂，然后是臀部，一路留下亲吻的痕迹。这个毫无防备的女妖闭着眼睛，那双带爪子的手不停地玩弄着她的乳头。你脸上带着一丝微笑，紧紧握住了她的武器。\n    \n    哦……什、什么？”\n    \n    海妖瞪大了眼睛，正看着你那张得意的脸，而你却将她的三叉戟狠狠地插入了她的阴道里。\n    \n    “那、那不是我们约定的方式……啊！”\n    \n    你没有让她继续提问，而是稍微移动了一下那把金属武器，感觉到她那光滑的肌肉紧紧地包裹着它，让你不得不继续用力将其插入。那只被击败的鸟高兴地尖叫着，拼命地用它的腿来增加力量——哦？如果武器本来就不应该这样使用的话，那它为什么还要试图把武器往自己的身体里推得更深呢？ \n    \n    求你了！用力点吧！别停下来！”她恳求道，甚至都没有试图回答你的问题——而这正是你想要的。\n    \n    她的身体越向你敞开，要克服与她身体各部位的摩擦力就越困难。你的手越接近她的阴蒂，就越能感受到从她那充满生育能力的部位散发出来的热量，这种热量促使你继续动作，不让动作停下来。在她绝望的挣扎中，那个不合时宜的“玩物”被她紧紧压在身下，而那只海鸟则咬住了她的舌头，试图让她隐藏自己此刻的狼狈处境。就在最后一次冲刺中，三叉戟的尾部触到了她体内某个敏感的部位，就在那一刻，她彻底崩溃了。\n    \n    海洋中的女妖发出尖锐的呻吟，那种极致的快感将她带入无休止的愉悦之中。你舔了舔嘴唇，吮吸着她裸露的乳头，将属于你的印记烙在她的乳头上，从而让这种折磨持续得更久。 \n    \n    当她的高潮逐渐消退，你看着这个女孩渐渐入睡，在你获得了自己想要的奖励之后，她已经完全失去了意识。",
+                    "\n    你那渴望的舌头轻轻舔过她那美丽脖颈的后侧，细细品味着她那被盐分覆盖的每一寸肌肤。她的味道持久而浓烈，带有一丝甜美的余韵，这种味道让你忍不住继续用嘴去探索她。对于你的这份渴望，这位“海中女妖”几乎没有丝毫抵抗——你可以尽情地享受这份美味。\n    \n    你的双手在她诱人的身体上轻轻滑动，抚过她结实紧致的腹部，而你的牙齿则轻触着她柔软的颈部。那只勇士之鸟仿佛在颤抖，它的双爪紧紧抓住泥土，同时从它口中发出一声深沉的、充满赞许的叹息，这促使你更加用力地继续这个“轻柔的攻击”。\n    \n    你决定让自己承受这份重量 [pc.breasts] 你的手沿着这只海洋女妖的背部滑下，最终触到了她那闪闪发光的生殖器官——只需轻轻一触，你的手指就会沾满美味的雌性体液。\n    \n    “哦……太好了……”这只水生鸟类呻吟着，仿佛坚信最美好的时刻即将开始。你露出一丝坏笑：“没那么简单。”\n    \n    你轻抚她私处上方晒成棕褐色的肌肤，故意不满足她的要求。\n    \n    “你到底想干什么……快点——啊！”她抗议道，但话音还未落，你的嘴唇就轻轻一吻，让她闭上了嘴。你的另一只手缓缓地伸向她那坚挺的乳房之一，那乳房仿佛在迫切地渴望得到更多的关注。\n    \n    当你抓住她那充满张力、微微发痛的乳头并轻轻挤压时，她咬住了舌头，最终四肢无力，瘫软在地，而你则压在了她的身上。就这样，她完全落在了你的掌控之中——正好如你所愿。\n    \n    当海妖终于被你抓在手中时，你轻轻拍了拍她的腹部，此时她的呼吸已经变得急促起来，显然她迫切希望这种戏弄能够停止。你将自己的身体紧贴着她的后背，感受到那里传来的温暖与湿润，却反而更加故意地逗弄她。 [pc.hasCock\n        |你坚硬的阴茎也抵在了她的身上，不断地跳动着，欲望与日俱增。\n    ]\n    \n    你……你真太自私了！”她抱怨道，声音中明显带着愉悦与期待。\n    \n    你轻笑出声，意识到自己已经够捉弄这个可怜的女孩了。在你亲吻她脖子上那些被自己留下的痕迹后，你的双手同时伸向她的私处，将那些顺着她的双腿滑下来的分泌物抓起来，送到了她的嘴边。他们没有说一句话，她就立刻开始舔你的手指，甚至在舔完之后还继续吮吸着你的指尖。你的那只手还被她含在嘴里，而你则专注地感受着她舌头在手指上带来的刺激；与此同时，你的另一只手则悬在她的阴蒂上方…… 你以轻柔的动作开始抚慰这只绝望的鹰身女妖女妖，她将嘴唇紧紧地包住你的手指，发出呜咽声。你同样用这种方式玩弄她的舌头和阴蒂：就像海浪拍打着海岸一样，轻轻摆动你的手指。海妖完全被你吸引了注意力，甚至就算世界爆炸，她也不会在意。当你咬住她那只精灵耳朵的瞬间，你眼角余光瞥见了什么：她的三叉戟就在手边。\n    \n    你将手从她的口中抽出来，握住那把制作精良的杆状武器——它完全可以派上用场。\n    \n    你没有触碰她的脖子，而是用舌头轻轻舔过她的肩膀、手臂，然后是臀部，一路留下亲吻的痕迹。这个毫无防备的女妖闭着眼睛，那双带爪子的手不停地玩弄着她的乳头。你脸上带着一丝微笑，紧紧握住了她的武器。\n    \n    哦……什、什么？”\n    \n    海妖瞪大了眼睛，正看着你那张得意的脸，而你却将她的三叉戟狠狠地插入了她的阴道里。\n    \n    “那、那不是我们约定的方式……啊！”\n    \n    你没有让她继续提问，而是稍微移动了一下那把金属武器，感觉到她那光滑的肌肉紧紧地包裹着它，让你不得不继续用力将其插入。那只被击败的鸟高兴地尖叫着，拼命地用它的腿来增加力量——哦？如果武器本来就不应该这样使用的话，那它为什么还要试图把武器往自己的身体里推得更深呢？ \n    \n    求你了！用力点吧！别停下来！”她恳求道，甚至都没有试图回答你的问题——而这正是你想要的。\n    \n    她的身体越向你敞开，要克服与她身体各部位的摩擦力就越困难。你的手越接近她的阴蒂，就越能感受到从她那充满生育能力的部位散发出来的热量，这种热量促使你继续动作，不让动作停下来。在她绝望的挣扎中，那个不合时宜的“玩物”被她紧紧压在身下，而那只海鸟则咬住了她的舌头，试图让她隐藏自己此刻的狼狈处境。就在最后一次冲刺中，三叉戟的尾部触到了她体内某个敏感的部位，就在那一刻，她彻底崩溃了。\n    \n    海洋中的女妖发出尖锐的呻吟，那种极致的快感将她带入无休止的愉悦之中。你舔了舔嘴唇，吮吸着她裸露的乳头，将属于你的印记烙在她的乳头上，从而让这种折磨持续得更久。 \n    \n    当她的高潮逐渐消退，你看着这个女孩渐渐入睡，在你获得了自己想要的奖励之后，她已经完全失去了意识。",
                   ])),
               ),
             ),
@@ -6839,7 +6839,7 @@
               textify(
                 y ||
                   (y = Y([
-                    "\n    [pc.dcb\n        |脱衣服。\n        |你们俩都脱光的话会容易些。\n        |好嘞，该脱光了！\n    ]\n    \n    魅魔的脸因受辱的兴奋而涨红，开始一件件脱下盔甲。青铜甲片接连叮当落地，直到她赤裸地坐在你面前。\n    \n    她的胸部不大，大约是C罩杯，乳头挺拔俏丽。她的阴茎很小，总共或许只有四英寸；相较之下，那对睾丸却是你见过最肥硕的之一。哪怕只是一颗睾丸，周长也超过了她整根阴茎的长度。\n    \n    你打定主意要把她吸得一干二净，让她满脑子只剩下你。\n    \n    你把她往后赶，她一路挪到一个结实的东西旁，双掌撑在身后稳住身体。她的尾巴紧紧缠住大腿上侧，随着她[rand\n        |急不可耐地\n        |紧张地\n        |羞怯地\n    ]扭动，尾巴也收得更紧。\n    \n    你双膝跪地，抓住她的大腿后侧往前一拉，将脸凑到她两腿之间，正对着硬挺的阴茎。一滴预精液从裂口渗出，沿着蘑菇状的龟头滑落，撩得人心痒。\n    \n    她张开双腿，你终于能近距离看清那对睾丸有多饱满。沉甸甸的阴囊衬得她的小阴茎更为醒目。\n    \n    你托起那对大睾丸，看见下面的阴道已泛着湿润的光泽。你将两根手指径直插入漂亮的肉穴；她因突如其来的侵入而惊讶地呻吟，你不由得笑了。\n    \n    “操！下次先提醒一声啊。”嘴上虽然骂得凶，她的髋部却迎着你的手指磨蹭，任你不断抽插。\n    \n    指尖擦过她阴道壁上一处柔软的隆起，她轻声呜咽，你便知道自己找到了敏感点。你立刻弯曲手指，反复揉弄那里；她的髋部疯狂扭动，喉间传出的声音宛如歌声。\n    \n    几乎快得过分，她的睾丸便收紧了，精液从龟头喷出，沿着小小的茎身流下。\n    \n    你伸出舌头，沿着她阴茎的侧面舔去一道精液。你一遍遍舔舐，直到她身上一滴不剩，那些精液全聚在你的舌上。\n    \n    你用一只手托住她的下巴，拉她俯身与你热吻，精液在交缠的唇舌间抹开。你不许她退开，直到她把你嘴里的每一抹白色都舔干净，热热地喘着气贴在你脸上。\n    \n    趁她喘息，你忙着拉扯自己的[pc.gear]，略作调整，好让手碰到[pc.crotch]。[pc.hasRealCock\n        |你紧紧握住[pc.cocks]\n        |你把几根手指滑进自己的阴道\n    ]，喉间不禁逸出一声呻吟。一只手在腹中撩起稳定的热意，你的注意力又回到眼前的魅魔身上。\n    \n    她那根可怜的小阴茎竟还没被吸过——不过很快就不会了。\n    \n    你湿润地舔过她的龟头，惹得她打了个寒战；舌尖探进裂口，她更是<i>尖声呻吟</i>。你握住阴茎根部——虽说它这么小，其实没什么必要——稳住它，一口便将整根含了进去。\n    \n    它躺在你的[pc.tongue]上，咸涩的味道与她穿着重甲奔走后汗湿的体香交融。魅魔仰头呻吟，挺动髋部，想亲自肏弄你的喉咙。\n    \n    “操，对，就是这样！”\n    \n    可她的阴茎其实够不到你的喉咙，只能让裂口擦过湿润的舌面。你忽然<i>吸</i>了一口，便让她的髋部猛地抽搐。\n    \n    你含糊的[pc.dcb\n        |窃笑\n        |笑声\n        |轻哼\n    ]惹恼了她。那张刚才还因情欲扭曲的脸，此刻又因快感与羞窘而泛红，怒视着你。\n    \n    “你竟敢笑我，[pc.title]？你忘了我是恶魔？”她再次挺起髋部，你嘴里那根四英寸的阴茎瞬间长成了<i>十四</i>英寸，龟头已经埋进你的喉咙一半。\n    \n    换成别人，她这荒唐的变形本领或许真能把猎物噎死。可你并非新手，而且这场战斗是你赢了；想反过来占上风，没门。\n    \n    你反而裹着恶魔的肉棒吞咽，用喉咙的每一块肌肉夹紧、按摩，把魅魔脸上的得意一点点磨掉。\n    \n    这招果然奏效。\n    \n    她尖叫着抓住[pc.hasHair\n        |你的[pc.hair]\n        |你的后脑\n    ]，下意识把你往自己身上拉得更紧。\n    \n    “操！操！我要射了——”她嚎叫着，双手攥得更紧。\n    \n    巨大的阴茎不停抽动、搏动，每一下都紧贴着你的喉咙内壁，让你清楚感觉到。[rand\n        |你奋力挣脱她的钳制。第一股精液从龟头喷出的瞬间，阴茎也弹出你的嘴，精液划过弧线，溅上她起伏的乳房。\n        |她把你紧紧拉近，你没有反抗，任她一股股咸涩的白色精液灌进你的喉咙、落入腹中。你每吞下一口，她都轻声呜咽；喉咙紧裹着敏感的阴茎，又榨出更多精液。\n        \n        你从她重新缩小的阴茎上退开，舔舔嘴唇，露出干干净净的[pc.tongue]给她看，惹得她红了脸。\n    ]\n    \n    “所以……现在怎么办？”恶魔突然害羞地问。\n    \n    现在轮到你了。\n    \n    她高潮后浑身无力，你轻易就把她推得仰躺在地，爬上她的身体，让[pc.crotch]与她的嘴齐平。魅魔反应很快，立刻明白你的打算，张嘴[pc.hasRealCock\n        |将你整根含住。她随着你的挺动迅速起落头部，你向前挺进时，她便迎着你吞下。她用你刚才的办法回敬你，嘴唇紧裹茎身，<i>用力吸吮</i>\n        |把舌头伸进你湿润的[pc.pussy]里抽插。她巧妙地弯曲舌头，让舌根抵住你的[pc.clit]，先刺激一番，再用嘴唇裹住，<i>用力吸吮</i>\n    ]。这已足以让你酣畅淋漓地高潮，将体液尽情倾泻[pc.hasRealCock\n        |进她的喉咙\n        |在她的脸上\n    ]。\n    \n    心满意足后，你重新穿上[pc.gear]，瞥了眼仍躺着没动的恶魔。你轻轻推了推她，也没什么反应。\n    \n    “唔……”魅魔只能发出这一声，瘫倒在地[pc.isDK\n        |，样子可怜兮兮\n        |，被榨得精疲力竭\n    ]。\n    \n    即使你收拾东西离开，她依然躺在那里，尽情回味高潮带来的解脱，尽管这场较量是她输得彻彻底底。\n    ",
+                    "    [pc.dcb\n        |脱。\n        |你们俩都光着会省事些。\n        |好嘞，该脱光光啦！\n    ]\n\n    女妖满脸羞红、又羞又兴奋，开始一件件扒下身上的甲。青铜甲片叮叮当当落了一地，最后她赤条条坐在你面前。\n\n    她的胸不大，大约C罩杯，乳头挺翘。肉棒很小——全长也就四英寸——却挂着一对你见过最肥的囊袋；单是一颗蛋的周长，就比整根肉棒还长。\n\n    你打定主意要把她吸干，直到她满脑子只剩你。\n\n    你挥手把她往后赶，她便一路蹭退，直到靠上什么结实东西，双手撑在身后稳住身子。尾巴紧紧盘住大腿，随着她[rand|不耐烦|紧张|羞怯]地扭动一下下勒紧。\n\n    你跪下去，扣住她大腿后侧往前一推，脸正凑进她两腿之间，直对着那根硬起的肉棒。一滴前液在缝口聚起，顺着蘑菇状的龟头下缘滑下，看得人心痒。\n\n    她双腿大敞，你这才看清那对囊袋有多满；沉甸甸的一兜，衬得那根小肉棒尺寸越发悬殊。\n\n    你托起她硕大的睾丸往上抬，终于看清她的小穴，早已泛着渐生的水光。两指直直探进那漂亮的穴里，听她因突如其来的侵入惊叫一声，你笑了。\n\n    “操！下回先打个招呼。”嘴上凶，胯却已经迎着你的手指磨上来，你手指在她体内一进一出，她便跟着节奏动。\n\n    指尖擦过她阴道壁上某处软肉，惹得她一呜咽，你便知道找对了地方。你立刻弯起手指，一遍遍碾那点，她胯疯狂扭动，从喉咙里撕出的声响像支歌。\n\n    几乎快得过分，她的囊袋就提了起来，精液从龟头喷出，顺着细小的棒身淌下。\n\n    你伸出舌头，沿着她肉棒侧面往上舔，把精痕一道道卷起来。你舔了又舔，直到她皮肉上不剩半点，全汇在口中那片湿漉漉的软肉上。\n\n    一只手扣住她的下巴，把她按向前来同你接吻；热吻里满是精液。舌尖相抵，白浆在唇间抹开。你不让她退开，非要她把溅进你口中的每一抹白都舔净，才任她贴着你的脸滚烫地喘。\n\n    她忙着缓气的工夫，你已经动手扯自己的[pc.gear]，挪到刚好能把手探进[pc.crotch]的位置。[pc.hasRealCock|手紧紧攥住自己的[pc.cocks]|两指滑进自己的小穴]逼得你喉咙里漏出一声呻吟。一手在小腹里一点点烧起热来，你的注意又回到眼前的女妖身上。\n\n    一根惨遭冷落、还没被吸过的肉棒——不过也冷落不久了。\n\n    舌尖绕着龟头湿漉漉一舔，她打了个颤；把舌头探进缝口，她<i>叫</i>出了声。你握住根部——她这玩意儿小得其实用不着握——稳住后一口气把整根含进嘴里。\n\n    它搁在你[pc.tongue]上，咸味混着一位披重甲赶路、满身是汗的女人天然的体息，竟格外好闻。女妖仰起头呻吟，想把胯抬起来自己操你的喉咙。\n\n    “操，对，就是这样！”\n\n    可她那根肉棒根本够不着你的喉咙，能做的不过是拿缝口蹭那片湿软；可你轻轻一<i>吸</i>，她的胯便猛地一抽。\n\n    你闷在嘴里的[pc.dcb|窃笑|笑|轻哼]惹恼了她；方才还因欲望扭曲的脸，此刻瞪着你，又羞又恼地泛红。\n\n    “你竟敢笑我，[pc.title]。你忘了我是恶魔吗？”她胯又往上一顶，你嘴里那根四英寸的肉棒瞬间变成十<i>四</i>英寸，龟头一半埋进你喉咙。\n\n    换作旁人，她这手荒唐的变形或许真能把猎物呛死；可你远非新手，又是打赢她的人，若现在叫她占了上风，你才见鬼。\n\n    你反倒裹着恶魔的肉棒吞咽起来，喉咙里每块肌肉都收拢、按摩，把她那点得意劲儿一点点挤干净。\n\n    果然奏效。\n\n    她尖叫出声，攥住[pc.hasHair|你的[pc.hair]|你的后脑]，本能地把你往更深处按。\n\n    “操！操！我要射了——”她哀叫着，把你抓得更紧。\n\n    巨物抽动着、搏动着，每一下脉动都贴着你喉内壁传来。[rand|你挣开她的手，就在第一股精液从顶端喷出的瞬间，肉棒弹了出来，向上划出一道弧线，溅上她起伏的胸口。|她把你拽近时你没反抗，任她射进你喉咙，一股股咸白的精液灌进肚里。每咽一下她都轻轻呜咽，喉咙裹着她敏感的器官，又榨出一点来。\n\n        你把重新缩小的肉棒吐出来，舔舔嘴唇、伸出[pc.tongue]给她看那截干净的软肉，她脸更红了。]\n\n    “那么……现在怎么办？”恶魔忽然羞怯起来。\n\n    现在轮到你了。\n\n    把她高潮后发软的身子推仰过去很容易；爬上去，直到你的[pc.crotch]与她嘴齐平，也不难。女妖反应很快，立刻明白你的打算，张嘴[pc.hasRealCock|把你整根吞下。她飞快上下起伏，脑袋和你的顶弄合着拍子，你一送她便往下吞。她也拿你方才对她的法子回敬，嘴唇紧裹你的棒身，<i>吸</i>|把舌头伸进你湿润的[pc.pussy]里，拿舌头顶你。她把舌头弯得刚好抵住你的[pc.clit]根部，先撩一阵，再用嘴唇包住它，<i>吸</i>]。这就够你狼狼狈狈地泄在她[pc.hasRealCock|喉咙里|脸上]。\n\n    心满意足，你穿回[pc.gear]，瞥了眼还没动弹的恶魔。推她一下似乎也没多大用。\n\n    “嗯嗯……”女妖只挤出这么一声，[pc.isDK|可怜兮兮|彻底脱力]地摊在地上。\n\n    你拾起东西离开时，她还躺在那儿，心满意足地泡在自己的释放里——哪怕输得最惨的明明是她。",
                   ])),
               ),
             ),
@@ -6888,7 +6888,7 @@
               textify(
                 m ||
                   (m = Y([
-                    "\n    [pc.isBimbo\n        |你想到了一个简直<i>棒极了</i>的主意！\n        |这个恶魔需要有人用附魔震动珠，好好纠正一下她的态度。\n    ]\n    \n    你把手伸回背包，摸到那串长长的附魔珠，将它们取出，在掌心滚动。拇指用力按下一颗珠子，它便启动起来，在你的指间疯狂震动。\n    \n    看到这些珠子，她因恐惧与兴奋而睁大双眼，目不转睛地看着你让震颤的珠串从指尖垂下。\n    \n    “哦，操。求你了，别——”\n    \n    你没等她把话说完。\n    \n    你精准地将珠串丢进她胯间，再一脚踩上去，以恰到好处的重量，将玩具碾在她涂满催情剂的阴茎上。她的尺寸正好与珠串吻合；第一颗珠子紧贴尿道口，最后一颗则尽职尽责地在根部嗡嗡震动。\n    \n    魅魔发出<i>凄厉嚎叫</i>，沉重的阴囊向身体紧缩；催情剂强化后的刺激让她仅凭最轻微的震动压力便射了出来。\n    \n    她弓起后背，肌肉随之起伏收缩；汗水早已在肌肤上覆出湿亮光泽，沿着强壮的肱二头肌流下，在轮廓鲜明的腹肌上凝成液珠，与她自己的精液混在一起。胸口伴随每次呼吸剧烈起伏，滚烫的喘息充斥空气。\n    \n    你更加用力地踩下去，一刻也不放松。\n    \n    “操、操，求你了，等一下。”她哭喊道，“让我喘口气！我还能继续，只是一下子全都涌上来，太强烈了——”\n    \n    [pc.dcb\n        |她真以为这里轮得到自己发号施令？\n        \n        “不、不是，我只是——\n        |只要她肯乖乖听话，你看不出为什么你们不能各自得到想要的东西。\n        \n        “我会听话！求你让我——\n        |她能做到！你全心全意相信她有潜力撑过这一切！\n        \n        “看来只有你这么想——\n    ]”她的话被又一声尖叫截断；更多精液喷上腹部，与已经溅满躯干、逐渐冷却的那一滩汇合。\n    \n    她孤注一掷，最后一次试图夺回控制权。裹着粉白液体的肉棒迅速起伏膨胀，拼命想把紧贴肌肤的珠串顶开，却败得彻彻底底。\n    \n    这一番挣扎唯一的成果，就是让你占据最佳观赏席位，亲眼看着她的阴茎再次爆发，将一道道精液射到自己脸上。\n    \n    你移开[pc.foot]，任由珠串从她仍然硬挺、不断抽搐的肉棒上滑落。你可以沿着搏动的血管一路望向夹在她乳房之间的龟头；阴茎正慢慢缩回正常尺寸。\n    \n    她如释重负地瘫软下来，完全没有意识到，这场愉悦的折磨才刚刚开始。\n    \n    你在她面前跪下，捡起珠串，将可怜的魅魔从头到脚仔细打量一遍。她明明已经射了好几次，睾丸看起来却依旧储量充足。\n    \n    你将震动珠拖过她沾满精液的腹部，让多次射出的精液与汗水混合着涂满玩具；空气中只剩浓烈刺鼻的麝香味。珠串拖过时，她的腹肌起伏收缩；虽然早已精疲力竭，身体依旧足够敏感，明确告诉你她还能承受更多。\n    \n    玩具润滑完毕后，你把第一颗珠子抵上她紧缩的肛缘；面对她惊恐的目光，你[pc.dcb\n        |露出冷笑\n        |咧嘴一笑\n        |笑容满面\n    ]。\n    \n    “等等等等，求你再等一下——”她只来得及勉强挤出这句话，你便向前压入；她的尖叫甚至盖过了玩具的嗡鸣。珠子将部分毒液推入她的肛门，涂满内壁，在体内点燃一股全新的欲火。\n    \n    你又推入一颗珠子，她再次尖叫；肌肉不住抽动，试图驱使四肢行动，却彻底失败。这次高潮时，她喷出的精液简直如同一座<i>喷泉</i>，持续不断，让你怀疑她体内怎么可能还有存货。\n    \n    不过，从她双眼翻到脑后、神智终于被你给予的快感彻底<i>击溃</i>的样子来看，你很确定自己找到了她的前列腺。\n    \n    你将两根手指沿珠串两侧插进她的屁股，用最前面的两节指骨夹住一颗珠子，用力<i>按压</i>，让那颗震动圆珠紧紧顶住甜美的凸点。\n    \n    “操、操、操操操——”她哽咽着，拼命想扭动身体逃离刺激，此刻却连一根手指都动不了。唾液、汗水与精液覆盖她精疲力竭的身体每一寸，从头到脚全是体液。\n    \n    [pc.isDK\n        |如今唯一缺少的体液，就是你的。\n        |她大概已经承受不了多少了，正处在自身极限的边缘。\n    ]\n    \n    她已经射空的睾丸最后一次向上收紧，阴茎像是要再次射精般抽动，却什么也没能流出。\n    \n    她已被过度刺激到无法逃离这股融化大脑的狂喜；即使空射，也只能继续承受你决定[pc.isDK\n        |强迫她接受的一切。\n        \n        她失去意识后，你才停止用玩具抽插她；伴随湿漉漉的<i>啪嗒</i>声，你将珠串从她紧缩的肛缘抽出，塞回背包。\n        \n        现在轮到你了。\n        \n        这用不了多久。看着面前那具浑身精液的身体，又想到自己刚刚把她逼到彻底崩溃，你早已欲火焚身。\n        \n        你稍稍挪动装备，露出[pc.crotch]，[pc.hasRealCock\n            |握住自己的[pc.cocks]，抚弄挤压着发烫的肉棒。\n            \n            你仰头呻吟，一道道[pc.cumColor]溅上昏迷圣骑士的身体，将她标记为<i>属于你</i>。\n            |将三根手指滑进自己紧窄湿热的体内，弯曲指节，反复猛顶甜美的敏感点。\n            \n            高潮时，[pc.girlCum]裹满你的手指和手掌，你也发出淫荡呻吟。你俯下身，将自己的体液抹过昏迷圣骑士的脸，把她标记为<i>属于你</i>。\n        ]\n        \n        得到满足后，你收拾好物品，继续踏上旅程。\n        |让她接受的一切。\n        \n        她失去意识后，你便停手，轻轻将珠串从她发红紧缩的肛缘抽出。你小心地用她盔甲上的布料擦净沾满毒液与精液的玩具，将它放回包中，准备离开。\n        \n        [pc.isBimbo\n            |片刻后，你在恶魔可爱的脸上响亮地亲了一口；精液沾到唇上，你只是舔舔嘴唇。你咯咯笑着，开心至极地蹦跳离去。\n        ]\n    ]\n    ",
+                    "\n    [pc.isBimbo\n        |你想到了一个简直<i>棒极了</i>的主意！\n        |这个恶魔需要有人用附魔震动珠，好好纠正一下她的态度。\n    ]\n    \n    你把手伸回背包，摸到那串长长的附魔珠，将它们取出，在掌心滚动。拇指用力按下一颗珠子，它便启动起来，在你的指间疯狂震动。\n    \n    看到这些珠子，她因恐惧与兴奋而睁大双眼，目不转睛地看着你让震颤的珠串从指尖垂下。\n    \n    “哦，操。求你了，别——”\n    \n    你没等她把话说完。\n    \n    你精准地将珠串丢进她胯间，再一脚踩上去，以恰到好处的重量，将玩具碾在她涂满催情剂的阴茎上。她的尺寸正好与珠串吻合；第一颗珠子紧贴尿道口，最后一颗则尽职尽责地在根部嗡嗡震动。\n    \n    魅魔发出<i>凄厉嚎叫</i>，沉重的阴囊向身体紧缩；催情剂强化后的刺激让她仅凭最轻微的震动压力便射了出来。\n    \n    她弓起后背，肌肉随之起伏收缩；汗水早已在肌肤上覆出湿亮光泽，沿着强壮的肱二头肌流下，在轮廓鲜明的腹肌上凝成液珠，与她自己的精液混在一起。胸口伴随每次呼吸剧烈起伏，滚烫的喘息充斥空气。\n    \n    你更加用力地踩下去，一刻也不放松。\n    \n    “操、操，求你了，等一下。”她哭喊道，“让我喘口气！我还能继续，只是一下子全都涌上来，太强烈了——”\n    \n    [pc.dcb\n        |她真以为这里轮得到自己发号施令？\n        \n        “不、不是，我只是——\n        ”|只要她肯乖乖听话，你看不出为什么你们不能各自得到想要的东西。\n        \n        “我会听话！求你让我——\n        ”|她能做到！你全心全意相信她有潜力撑过这一切！\n        \n        “看来只有你这么想——\n    ”]她的话被又一声尖叫截断；更多精液喷上腹部，与已经溅满躯干、逐渐冷却的那一滩汇合。\n    \n    她孤注一掷，最后一次试图夺回控制权。裹着粉白液体的肉棒迅速起伏膨胀，拼命想把紧贴肌肤的珠串顶开，却败得彻彻底底。\n    \n    这一番挣扎唯一的成果，就是让你占据最佳观赏席位，亲眼看着她的阴茎再次爆发，将一道道精液射到自己脸上。\n    \n    你移开[pc.foot]，任由珠串从她仍然硬挺、不断抽搐的肉棒上滑落。你可以沿着搏动的血管一路望向夹在她乳房之间的龟头；阴茎正慢慢缩回正常尺寸。\n    \n    她如释重负地瘫软下来，完全没有意识到，这场愉悦的折磨才刚刚开始。\n    \n    你在她面前跪下，捡起珠串，将可怜的魅魔从头到脚仔细打量一遍。她明明已经射了好几次，睾丸看起来却依旧储量充足。\n    \n    你将震动珠拖过她沾满精液的腹部，让多次射出的精液与汗水混合着涂满玩具；空气中只剩浓烈刺鼻的麝香味。珠串拖过时，她的腹肌起伏收缩；虽然早已精疲力竭，身体依旧足够敏感，明确告诉你她还能承受更多。\n    \n    玩具润滑完毕后，你把第一颗珠子抵上她紧缩的肛缘；面对她惊恐的目光，你[pc.dcb\n        |露出冷笑\n        |咧嘴一笑\n        |笑容满面\n    ]。\n    \n    “等等等等，求你再等一下——”她只来得及勉强挤出这句话，你便向前压入；她的尖叫甚至盖过了玩具的嗡鸣。珠子将部分毒液推入她的肛门，涂满内壁，在体内点燃一股全新的欲火。\n    \n    你又推入一颗珠子，她再次尖叫；肌肉不住抽动，试图驱使四肢行动，却彻底失败。这次高潮时，她喷出的精液简直如同一座<i>喷泉</i>，持续不断，让你怀疑她体内怎么可能还有存货。\n    \n    不过，从她双眼翻到脑后、神智终于被你给予的快感彻底<i>击溃</i>的样子来看，你很确定自己找到了她的前列腺。\n    \n    你将两根手指沿珠串两侧插进她的屁股，用最前面的两节指骨夹住一颗珠子，用力<i>按压</i>，让那颗震动圆珠紧紧顶住甜美的凸点。\n    \n    “操、操、操操操——”她哽咽着，拼命想扭动身体逃离刺激，此刻却连一根手指都动不了。唾液、汗水与精液覆盖她精疲力竭的身体每一寸，从头到脚全是体液。\n    \n    [pc.isDK\n        |如今唯一缺少的体液，就是你的。\n        |她大概已经承受不了多少了，正处在自身极限的边缘。\n    ]\n    \n    她已经射空的睾丸最后一次向上收紧，阴茎像是要再次射精般抽动，却什么也没能流出。\n    \n    她已被过度刺激到无法逃离这股融化大脑的狂喜；即使空射，也只能继续承受你决定[pc.isDK\n        |强迫她接受的一切。\n        \n        她失去意识后，你才停止用玩具抽插她；伴随湿漉漉的<i>啪嗒</i>声，你将珠串从她紧缩的肛缘抽出，塞回背包。\n        \n        现在轮到你了。\n        \n        这用不了多久。看着面前那具浑身精液的身体，又想到自己刚刚把她逼到彻底崩溃，你早已欲火焚身。\n        \n        你稍稍挪动装备，露出[pc.crotch]，[pc.hasRealCock\n            |握住自己的[pc.cocks]，抚弄挤压着发烫的肉棒。\n            \n            你仰头呻吟，一道道[pc.cumColor]溅上昏迷圣骑士的身体，将她标记为<i>属于你</i>。\n            |将三根手指滑进自己紧窄湿热的体内，弯曲指节，反复猛顶甜美的敏感点。\n            \n            高潮时，[pc.girlCum]裹满你的手指和手掌，你也发出淫荡呻吟。你俯下身，将自己的体液抹过昏迷圣骑士的脸，把她标记为<i>属于你</i>。\n        ]\n        \n        得到满足后，你收拾好物品，继续踏上旅程。\n        |让她接受的一切。\n        \n        她失去意识后，你便停手，轻轻将珠串从她发红紧缩的肛缘抽出。你小心地用她盔甲上的布料擦净沾满毒液与精液的玩具，将它放回包中，准备离开。\n        \n        [pc.isBimbo\n            |片刻后，你在恶魔可爱的脸上响亮地亲了一口；精液沾到唇上，你只是舔舔嘴唇。你咯咯笑着，开心至极地蹦跳离去。\n        ]\n    ]\n    ",
                   ])),
               ),
             ),
@@ -7062,7 +7062,7 @@
             ),
             processTime(5));
           var e = 0;
-          addButton(e++, "继续", mainGameMenu, "", "");
+          addButton(e++, "下一步", mainGameMenu, "", "");
         }));
     },
     12017: () => {
@@ -7258,7 +7258,7 @@
                   "",
                   "你知道没有谁比她更适合和你一起做这件事。",
                 ))
-              : addButton(0, "继续", TaintedHarpiesSuckSolo, "", ""));
+              : addButton(0, "下一步", TaintedHarpiesSuckSolo, "", ""));
         }),
         (window.TaintedHarpiesSuckSolo = function () {
           (taintedHarpiesClear(),
@@ -7303,7 +7303,7 @@
             processTime(7, 2),
             pc.corruption(1),
             pc.orgasm(),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckSoloMore1 = function () {
           (taintedHarpiesClear(),
@@ -7311,7 +7311,7 @@
               textify(
                 i ||
                   (i = j([
-                    "\n    [pc.dcb\n        |这个荡妇以为你已经结束了？真可爱。\n\n        你抓住她逐渐软下来的鸡巴，再次揉搓起来。突如其来的触感让塞壬浑身一颤，但你饥渴的瞪视堵住了她可能提出的任何抱怨。不过，你也怀疑这个被腐化的妓女根本不会拒绝第二轮。\n        |谁说你已经玩够了？你现在想再来一份塞壬的精种。\n\n        你朝手上吐了口唾沫，开始揉搓她的鸡巴，直到它再次完全挺立。长着羽毛的姑娘咯咯笑了起来。“哦，你还没结束？是我的错。[pc.hasVag| 不过，我能说服你这次骑上来吗？”\n\n            “不行，”你一边回答，一边调皮地揉弄她的卵蛋。\n\n            “该死。”|”]\n        |你咯咯笑道：“哦，我们还没结束呢，小可爱。你的鸡巴这么美味，只吸一次怎么够。”\n\n        你朝[pc.hands]吐了口唾沫，开始揉搓她的鸡巴；她也跟着笑了起来。“好吧，这我没法反驳，”塞壬说道。你开始亲吻敏感的龟头，诱使肉棒重新完全挺立时，她随即发出呻吟。毕竟，只有恢复到最大尺寸，你才能好好品尝。\n    ]\n\n    不知是她天生精力旺盛、体内流淌着腐化力量，还是两者兼有，你没花多久便让她再次做好准备，在期待中有力搏动。\n\n    你舔了舔嘴唇，再次含住龟头吸吮；舌头在肉冠周围游走，同时一点点深入。\n\n    你再次惊叹于这份感受的强烈程度。肉棒上还残留着一些你先前不知为何漏吞的精液，除此之外，那股逐渐灌满鼻腔的雄性气息也同样令人沉醉。她的性感远不只体现在外表上。\n\n    而且，再次把她化作掌中软泥同样令人满足：看着她呻吟、玩弄自己的乳房，目光却始终牢牢黏在你身上；看见你的双手每次揉弄她的阴囊，或挑逗下方滴水的小穴时，她都会呼吸一滞；知道这头播种者任你取用……\n\n    这是叠加在肉体兴奋之上的额外享受；你的一只手移向胯间，[pc.hasRealCock|照顾自己的性器|玩弄自己滴水的[pc.vagNoun]]。从她的反应来看，你开始发出的呻吟为这场口交增添了绝妙的滋味。\n\n    当你亲手<b>感觉到</b>她的卵蛋在掌中膨胀、变得更加沉重时，动作停顿了一秒。她下一发的量肯定会和上一发一样多。\n\n    而且她似乎也变得更加敏感：呻吟越来越响，呼吸则愈发短促急切。你让她抵达高潮的速度比上次更快。[pc.dcb\n        |要么她比你想象中更加淫荡，要么你比自己以为的更加擅长口交。\n\n        唔，可能两者都是。\n        |也许，你本该让她休息几分钟，再开始下一轮口交。不过，现在停下已经太迟了。\n        |哦，你肯定比自己以为的更擅长这个！嘿嘿。\n    ]\n\n    “你最好做好准备，我快到了，[pc.mf|小子|小可爱]，”塞壬呻吟着，髋部短促地向上挺动。\n\n    原本揉弄她卵蛋的手移到身体侧面，将她向下按住；就算你要被她的肉棒噎住，也必须按照你的节奏来。\n\n    另一只手则在双腿之间加快动作；你也离高潮不远了。\n\n    塞壬向后仰头，跨过极限时放声呻吟；你已经做好迎接她精液的准备，舌头舔舐龟头下侧，提供额外刺激，同时吞咽不断灌进嘴里的精浆。\n\n    第二次并不比第一次轻松，但你还是成功撑到她高潮结束，没有耗尽肺里的空气。\n\n    你放开她的阳具，改为跪姿；[pc.hasRealCock|你的[pc.hands]疯狂套弄[pc.cockNoun]，随即射出精液|你的手指埋进[pc.vagNoun]，随即喷出潮液]，把性液涂满她汗湿的腹部与胸膛。你满足地叹息一声，体内的性欲压力终于得到释放。\n\n    塞壬咯咯笑着，一边揉搓乳房，一边用尾巴轻抚你的后背。“你这张嘴真是不得了，[pc.mf|小子|小可爱]。”\n\n    然而，即使你能感觉到填满腹部的浓重精液随着动作晃荡，仍不禁思考自己是否该就此结束。\n\n    吞下<b>更多</b>被腐化的精液绝不是个好主意……可是[pc.dcb\n        |以卡希拉在霜冻边疆创造的所有腐化之物为证，这份诱惑实在无法否认。事到如今，你已经成了纵欲过度的鲜明例子。既然如此，为什么不继续呢？\n        |那份吸引力，那股<b>诱惑</b>，实在太过强烈。它如同一种会随着每次品尝而不断加深的瘾。\n        |以世上所有美味的鸡巴为证，你还想继续。你想不停吸吮她，把能够得到的一切全都榨出来。\n    ]",
+                    "\n    [pc.dcb\n        |这个荡妇以为你已经结束了？真可爱。\n\n        你抓住她逐渐软下来的鸡巴，再次揉搓起来。突如其来的触感让塞壬浑身一颤，但你饥渴的瞪视堵住了她可能提出的任何抱怨。不过，你也怀疑这个被腐化的妓女根本不会拒绝第二轮。\n        |谁说你已经玩够了？你现在想再来一份塞壬的精种。\n\n        你朝手上吐了口唾沫，开始揉搓她的鸡巴，直到它再次完全挺立。长着羽毛的姑娘咯咯笑了起来。“哦，你还没结束？是我的错。[pc.hasVag| 不过，我能说服你这次骑上来吗？”\n\n            “不行，”你一边回答，一边调皮地揉弄她的卵蛋。\n\n            “该死。”|”]\n        |你咯咯笑道：“哦，我们还没结束呢，小可爱。你的鸡巴这么美味，只吸一次怎么够。”\n\n        你朝[pc.hands]吐了口唾沫，开始揉搓她的鸡巴；她也跟着笑了起来。“好吧，这我没法反驳，”塞壬说道。你开始亲吻敏感的龟头，诱使肉棒重新完全挺立时，她随即发出呻吟。毕竟，只有恢复到最大尺寸，你才能好好品尝。\n    ]\n\n    不知是她天生精力旺盛、体内流淌着腐化力量，还是两者兼有，你没花多久便让她再次做好准备，在期待中有力搏动。\n\n    你舔了舔嘴唇，再次含住龟头吸吮；舌头在肉冠周围游走，同时一点点深入。\n\n    你再次惊叹于这份感受的强烈程度。肉棒上还残留着一些你先前不知为何漏吞的精液，除此之外，那股逐渐灌满鼻腔的雄性气息也同样令人沉醉。她的性感远不只体现在外表上。\n\n    而且，再次把她化作掌中软泥同样令人满足：看着她呻吟、玩弄自己的乳房，目光却始终牢牢黏在你身上；看见你的双手每次揉弄她的阴囊，或挑逗下方滴水的小穴时，她都会呼吸一滞；知道这头播种者任你取用……\n\n    这是叠加在肉体兴奋之上的额外享受；你的一只手移向胯间，[pc.hasRealCock|照顾自己的性器|玩弄自己滴水的[pc.vagNoun]]。从她的反应来看，你开始发出的呻吟为这场口交增添了绝妙的滋味。\n\n    当你亲手<b>感觉到</b>她的卵蛋在掌中膨胀、变得更加沉重时，动作停顿了一秒。她下一发的量肯定会和上一发一样多。\n\n    而且她似乎也变得更加敏感：呻吟越来越响，呼吸则愈发短促急切。你让她抵达高潮的速度比上次更快。[pc.dcb\n        |要么她比你想象中更加淫荡，要么你比自己以为的更加擅长口交。\n\n        唔，可能两者都是。\n        |也许，你本该让她休息几分钟，再开始下一轮口交。不过，现在停下已经太迟了。\n        |哦，你肯定比自己以为的更擅长这个！嘿嘿。\n    ]\n\n    “你最好做好准备，我快到了，[pc.mf|小子|小可爱]，”塞壬呻吟着，髋部短促地向上挺动。\n\n    原本揉弄她卵蛋的手移到身体侧面，将她向下按住；就算你要被她的肉棒噎住，也必须按照你的节奏来。\n\n    另一只手则在双腿之间加快动作；你也离高潮不远了。\n\n    塞壬向后仰头，跨过极限时放声呻吟；你已经做好迎接她精液的准备，舌头舔舐龟头下侧，提供额外刺激，同时吞咽不断灌进嘴里的精浆。\n\n    第二次并不比第一次轻松，但你还是成功撑到她高潮结束，没有耗尽肺里的空气。\n\n    你放开她的阳具，改为跪姿；[pc.hasRealCock|你的[pc.hands]疯狂套弄[pc.cockNoun]，随即射出精液|你的手指埋进[pc.vagNoun]，随即喷出潮液]，把性液涂满她汗湿的腹部与胸膛。你满足地叹息一声，体内的性欲压力终于得到释放。\n\n    塞壬咯咯笑着，一边揉搓乳房，一边用尾巴轻抚你的后背。“你这张嘴真是不得了，[pc.mf|小子|小可爱]。”\n\n    然而，即使你能感觉到填满腹部的浓重精液随着动作晃荡，仍不禁思考自己是否该就此结束。\n\n    吞下<b>更多</b>被腐化的精液绝不是个好主意……可是[pc.dcb\n        |以卡希拉在霜冻边境创造的所有腐化之物为证，这份诱惑实在无法否认。事到如今，你已经成了纵欲过度的鲜明例子。既然如此，为什么不继续呢？\n        |那份吸引力，那股<b>诱惑</b>，实在太过强烈。它如同一种会随着每次品尝而不断加深的瘾。\n        |以世上所有美味的鸡巴为证，你还想继续。你想不停吸吮她，把能够得到的一切全都榨出来。\n    ]",
                   ])),
               ),
             ),
@@ -7348,7 +7348,7 @@
             ),
             processTime(7, 2),
             pc.corruption(2),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckSoloMore2 = function () {
           (taintedHarpiesClear(),
@@ -7363,7 +7363,7 @@
             processTime(17, 2),
             pc.addOralFill(N().cumQ()),
             pc.corruption(3),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckCait = function () {
           (taintedHarpiesClear(),
@@ -7413,7 +7413,7 @@
             ),
             processTime(7, 2),
             pc.corruption(1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckCaitMore1 = function () {
           (taintedHarpiesClear(),
@@ -7458,7 +7458,7 @@
             processTime(12, 2),
             pc.addOralFill(N().cumQ() / 4),
             pc.corruption(2),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesSuckCaitMore2 = function () {
           (taintedHarpiesClear(),
@@ -7473,7 +7473,7 @@
             processTime(12, 2),
             pc.addOralFill(N().cumQ() / 4),
             pc.corruption(3),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesFuckSiren = function () {
           (taintedHarpiesClear(),
@@ -7488,7 +7488,7 @@
             processTime(25, 2),
             pc.orgasm(),
             pc.hasRealCock() && pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesFuckSiren2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesFuckSiren2, "", ""));
         }),
         (window.TaintedHarpiesFuckSiren2 = function () {
           (taintedHarpiesClear(),
@@ -7496,13 +7496,13 @@
               textify(
                 p ||
                   (p = j([
-                    "\n    [party.oneComp cait agni brint arona\n        |当你捡起[pc.gear]时，注意到凯特正从两只仰面躺着的鹰身女妖之间站起身来。你几乎看不清她们沉浸在快感中的表情，却能清楚看见她们双腿之间积聚的大片淫液。\n\n        你的同伴注意到你[pc.isBimbo|赞许|好奇]的神情，对你眨了眨眼。“一名虔诚的玛拉奇信徒有许多小技巧，足以让随意的欢愉也变得令人难忘。”\n\n        她帮你穿好衣服，双手还在你身上某些特定部位来回摩挲——你当然不会抱怨。“也许以后我可以再多展示一些……”她在你耳边柔声说道。\n\n        [pc.dcb\n            |操，她弄得你现在就想把她按倒狠狠干上一顿。真是个聪明的姑娘。\n            |你感谢世间的每一位神祇，让自己遇见了这个美妙的姑娘。\n            |天哪，她弄得你口水都快流出来了。你还想亲她，亲上好多次。\n        ]\n        |当你捡起[pc.gear]时，注意到传说中的不死鸟正从那些被腐化的鹰身女妖身边走开；四个姑娘全都躺在地上，沉浸于高潮后的幸福中低声呻吟。\n\n        面对你[pc.dcb|挑起的眉毛|探询的神情|惊叹的表情]，她骄傲地摆了个姿势。“活得像我这么久，总会学到几手。”\n\n        只是几手？\n\n        阿格尼米特拉笑了起来。“别让我把所有神秘感都毁掉！等以后亲自展示给你看，才会更有意思，”她拍了拍你的肩膀，又眨了下眼。\n\n        [pc.dcb\n            |她最好别许下自己兑现不了的承诺。\n            |又在许诺了。\n            |哦，你可一定要记得让性感的不死鸟展示她那些神秘技巧。从鹰身女妖们满怀爱意地望着她离开的模样来看，那些技巧肯定棒极了。\n        ]\n        |当你捡起[pc.gear]时，注意到你的弥诺陶洛斯同伴正带着满足的笑容重新穿好衣服。\n\n        他身后，一只鹰身女妖仰面躺着，轻抚着自己膨胀的腹部；她的同伴们满怀嫉妒地注视着她，同时摩擦着自己的双腿。\n\n        注意到你的目光，布林特只是轻笑一声，伸出拳头；你[pc.isBimbo|开心地]也伸拳与他碰了一下。\n        |当你捡起[pc.gear]时，注意到你的兽人同伴刚刚射进一只鹰身女妖体内，随后把她放到另一只同样被操得神志不清的羽毛姑娘身旁。\n\n        [pc.isBimbo|哇，阿罗娜居然用性爱把她们全都累趴下了！天哪，好旺盛的精力……|兽人在性爱中以精力旺盛著称。阿罗娜能满足这些姑娘狂野的欲望，你不该感到意外。]\n\n        她一边捡起自己的东西，一边朝你露出得意的笑容。“我一个人就能把她们全部摆平；下次你该让我展示一下，该怎么给鹰身女妖荡妇们播种。”\n\n        [pc.dcb\n            |下次，你会向<b>她</b>展示该怎么给鹰身女妖荡妇们播种。\n            |你朝塞壬比画了一下。“好意心领了，不过我想我应付得来。”\n\n            阿罗娜被逗得哼笑一声。\n            |你不得不集中精神，才没被脑海中的画面馋得流出口水。\n        ]\n        |当你捡起[pc.gear]时，注意到尚未满足的鹰身女妖们正团团围住她们的首领。\n\n        尽管塞壬是她们之中看起来最凶悍的一个，面对群落成员充满捕食欲的表情，她还是尴尬地咯咯笑了起来。\n\n        无论她想说什么，四个姑娘一拥而上后，都立刻被腐化肉体的碰撞声淹没。她或许还有过抗议，但那声音很快便化作了呻吟。\n\n        你本来会替她感到难过，[pc.isDK|要是你更富有同情心的话。不过，如果她没能在同伴对彻底受孕的渴望下撑过去……好吧，这世上还有更糟的死法|要不是她先袭击了你。况且，看起来她们经常这么干]。\n\n        你转过身去；她们已经不再是需要你处理的问题。\n    ]\n\n    一切准备妥当后，[party.som|你继续|你和同伴继续|你们一行继续]踏上穿越海岸地带的旅程。",
+                    "\n    [party.oneComp cait agni brint arona\n        |当你捡起[pc.gear]时，注意到凯特正从两只仰面躺着的鹰身女妖之间站起身来。你几乎看不清她们沉浸在快感中的表情，却能清楚看见她们双腿之间积聚的大片淫液。\n\n        你的同伴注意到你[pc.isBimbo|赞许|好奇]的神情，对你眨了眨眼。“一名虔诚的马拉克信徒有许多小技巧，足以让随意的欢愉也变得令人难忘。”\n\n        她帮你穿好衣服，双手还在你身上某些特定部位来回摩挲——你当然不会抱怨。“也许以后我可以再多展示一些……”她在你耳边柔声说道。\n\n        [pc.dcb\n            |操，她弄得你现在就想把她按倒狠狠干上一顿。真是个聪明的姑娘。\n            |你感谢世间的每一位神祇，让自己遇见了这个美妙的姑娘。\n            |天哪，她弄得你口水都快流出来了。你还想亲她，亲上好多次。\n        ]\n        |当你捡起[pc.gear]时，注意到传说中的不死鸟正从那些被腐化的鹰身女妖身边走开；四个姑娘全都躺在地上，沉浸于高潮后的幸福中低声呻吟。\n\n        面对你[pc.dcb|挑起的眉毛|探询的神情|惊叹的表情]，她骄傲地摆了个姿势。“活得像我这么久，总会学到几手。”\n\n        只是几手？\n\n        阿格尼米特拉笑了起来。“别让我把所有神秘感都毁掉！等以后亲自展示给你看，才会更有意思，”她拍了拍你的肩膀，又眨了下眼。\n\n        [pc.dcb\n            |她最好别许下自己兑现不了的承诺。\n            |又在许诺了。\n            |哦，你可一定要记得让性感的不死鸟展示她那些神秘技巧。从鹰身女妖们满怀爱意地望着她离开的模样来看，那些技巧肯定棒极了。\n        ]\n        |当你捡起[pc.gear]时，注意到你的弥诺陶洛斯同伴正带着满足的笑容重新穿好衣服。\n\n        他身后，一只鹰身女妖仰面躺着，轻抚着自己膨胀的腹部；她的同伴们满怀嫉妒地注视着她，同时摩擦着自己的双腿。\n\n        注意到你的目光，布林特只是轻笑一声，伸出拳头；你[pc.isBimbo|开心地]也伸拳与他碰了一下。\n        |当你捡起[pc.gear]时，注意到你的兽人同伴刚刚射进一只鹰身女妖体内，随后把她放到另一只同样被操得神志不清的羽毛姑娘身旁。\n\n        [pc.isBimbo|哇，阿罗娜居然用性爱把她们全都累趴下了！天哪，好旺盛的精力……|兽人在性爱中以精力旺盛著称。阿罗娜能满足这些姑娘狂野的欲望，你不该感到意外。]\n\n        她一边捡起自己的东西，一边朝你露出得意的笑容。“我一个人就能把她们全部摆平；下次你该让我展示一下，该怎么给鹰身女妖荡妇们播种。”\n\n        [pc.dcb\n            |下次，你会向<b>她</b>展示该怎么给鹰身女妖荡妇们播种。\n            |你朝塞壬比画了一下。“好意心领了，不过我想我应付得来。”\n\n            阿罗娜被逗得哼笑一声。\n            |你不得不集中精神，才没被脑海中的画面馋得流出口水。\n        ]\n        |当你捡起[pc.gear]时，注意到尚未满足的鹰身女妖们正团团围住她们的首领。\n\n        尽管塞壬是她们之中看起来最凶悍的一个，面对群落成员充满捕食欲的表情，她还是尴尬地咯咯笑了起来。\n\n        无论她想说什么，四个姑娘一拥而上后，都立刻被腐化肉体的碰撞声淹没。她或许还有过抗议，但那声音很快便化作了呻吟。\n\n        你本来会替她感到难过，[pc.isDK|要是你更富有同情心的话。不过，如果她没能在同伴对彻底受孕的渴望下撑过去……好吧，这世上还有更糟的死法|要不是她先袭击了你。况且，看起来她们经常这么干]。\n\n        你转过身去；她们已经不再是需要你处理的问题。\n    ]\n\n    一切准备妥当后，[party.som|你继续|你和同伴继续|你们一行继续]踏上穿越海岸地带的旅程。",
                   ])),
               ),
             ),
             processTime(5, 1),
             pc.corruption(1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesRideSiren = function () {
           (taintedHarpiesClear(),
@@ -7515,7 +7515,7 @@
               ),
             ),
             processTime(10, 2),
-            addButton(0, "继续", TaintedHarpiesRideSiren2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesRideSiren2, "", ""));
         }),
         (window.TaintedHarpiesRideSiren2 = function () {
           (taintedHarpiesClear(),
@@ -7534,7 +7534,7 @@
             pc.createStatusEffect(SEFFECTS.Overburdened, 120),
             pc.corruption(2),
             pc.orgasm(),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesHarpies = function () {
           (taintedHarpiesClear(),
@@ -7581,7 +7581,7 @@
               ),
             ),
             processTime(15, 2),
-            addButton(0, "继续", TaintedHarpiesHarpiesCock2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesCock2, "", ""));
         }),
         (window.TaintedHarpiesHarpiesCock2 = function () {
           (taintedHarpiesClear(),
@@ -7596,7 +7596,7 @@
             processTime(20, 2),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesHarpiesCock3, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesCock3, "", ""));
         }),
         (window.TaintedHarpiesHarpiesCock3 = function () {
           (taintedHarpiesClear(),
@@ -7610,7 +7610,7 @@
             ),
             processTime(25, 2),
             pc.orgasm(),
-            addButton(0, "继续", TaintedHarpiesHarpiesCock4, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesCock4, "", ""));
         }),
         (window.TaintedHarpiesHarpiesCock4 = function () {
           (taintedHarpiesClear(),
@@ -7625,7 +7625,7 @@
             processTime(20, 2),
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesHarpiesPussy = function () {
           (taintedHarpiesClear(),
@@ -7639,7 +7639,7 @@
             ),
             processTime(20, 2),
             pc.orgasm(),
-            addButton(0, "继续", TaintedHarpiesHarpiesPussy2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesHarpiesPussy2, "", ""));
         }),
         (window.TaintedHarpiesHarpiesPussy2 = function () {
           (taintedHarpiesClear(),
@@ -7655,7 +7655,7 @@
             pc.orgasm(),
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesBreedThemAll = function () {
           (taintedHarpiesClear(),
@@ -7670,7 +7670,7 @@
             processTime(20, 2),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesBreedThemAll2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesBreedThemAll2, "", ""));
         }),
         (window.TaintedHarpiesBreedThemAll2 = function () {
           (taintedHarpiesClear(),
@@ -7678,13 +7678,13 @@
               textify(
                 A ||
                   (A = j([
-                    "\n    你们简直是天作之合：痴迷繁殖的鹰身女妖——以及部分是鹰身女妖的塞壬——还有一个因发情而疯狂、在她们巢穴被卵彻底塞满前绝不会停下的[pc.race]。\n\n    你把第二个姑娘按在地上，她剩余的两个鹰身女妖同伴——那两名法师——则不断亲吻你，在耳边赞美你的精力与生育能力，又苦苦哀求你快点结束，让她们成为母亲。\n\n    盗贼弓起后背，在高潮到来时因快感放声哭喊，哀求你也一起释放。\n\n    “让我当妈妈让我当妈妈让我当妈妈——！”\n\n    你尽可能深地钻进她淫荡的身体，释放精液，以[pc.cock12b|种子填满她的子宫|精液填满她的内里|精华填满她的内里——还在外面沾上了一些]；她的话语则逐渐变成无法理解的呻吟。\n\n    你拔出肉棒，让那个被欲望灌醉的姑娘靠在岩石上躺着，随后转向那对法师。无需开口，你便让她们倒在地上，彼此叠在一起。\n\n    你开始动作时，她们欣喜地尖叫起来；你[pc.cock12b|让[pc.cockNoun]轮流进入她们的小穴|利用自己的双重性器同时填满两个小穴|证明触手鸡巴的优越之处，同时操弄她们各自的小穴与屁眼]。\n\n    同时占有两个姑娘实在太过刺激，令你的[pc.cock12b|鸡巴|鸡巴们|触手鸡巴们]比先前更加坚硬。她们温暖的血肉、每次撞击时大腿与屁股的摇晃，还有没有相互挤压时不断弹跳的胸脯……\n\n    被发情冲昏的脑袋正忙着[pc.isBimbo|操这些性感可爱的鸟女孩|享受性爱]，根本无暇组织语言；不过，你怀疑她们也没有余力去听。况且，这种时候你的行动已经足以表达一切。\n\n    她们相互热吻时，鹰身女妖的欢愉哭喊有一半都会被堵住；但你没有浪费时间让她们受孕。尽管她们的内里非常美妙，你却不能忽略这群人中最后一个子宫。\n\n    这让你的本能很难权衡：究竟该享受眼前正在播种的姑娘，还是尽快占有下一个。\n\n    你把塞壬的后背压在岩石上，毫不停歇地操弄她；她的阳具被夹在你们的腹部之间，而你则钻进[pc.cock12b\n        |她的阴道，凶猛程度与她的双手及嘴唇不相上下\n        |她的阴道与后庭，她用双腿在你身后交叉，把你牢牢锁住，绝不给你在满足她前逃脱的机会\n        |她的阴道与后庭；不同于手下的鹰身女妖，她可以容纳你所有的触手鸡巴。\n\n        你心中尚未被繁殖狂热淹没的部分觉得，要不是她正忙着被操得失去理智，一定会为此得意不已\n    ]。\n\n    这是迄今最为野蛮的一场交媾；她的身体更加强韧，能够承受——也主动要求——比你给予鹰身女妖们更强烈的刺激。更用力、更深入、更迅速。\n\n    即使旁观者误以为卢米娅与索拉同时赐福于你，让这些[pc.dcb|长着羽毛的荡妇|被腐化、长着羽毛的女人|性感可爱的鸟女孩]成为母亲，也完全情有可原。你如同被附体的[pc.mf|男人|女人]般狠狠干着，整个世界只剩下手中的姑娘：每次挺入时她发出的喘息、双唇相接时她急切的亲吻与舌尖共舞、紧贴在一起的胸膛，还有不停弹跳的乳肉。\n\n    直到跨过极限、在塞壬体内喷发时，你才意识到自己已经如此接近高潮。那股冲击撞上她急切敏感的内里，将她也推入高潮；她的小穴朝你胯间喷出潮液，种子则涂满你们两人的胸膛与腹部。\n\n    可你没有停下。你仍一次又一次狠狠撞进她体内，同时让[pc.cock12b|鸡巴用充满生育力的一发淹没她的子宫|鸡巴们用充满生育力的一发同时填满她的子宫与后庭|触手鸡巴们用充满生育力的一发填满她的两个孔洞]；那个被腐化的混血种每感受到一股精种涌入，便会随之发出呻吟。[pc.cumSNV\n        |就连你平时少得可怜的产量似乎也已进入超负荷状态，射出了远超平常的量。\n        |就连你原本尚可的产量也超越了自身极限，一口又一口地泵进她饥渴的血肉。\n        |虽然你的高潮通常就会喷出大量精液，但不知为何，这一发感觉甚至更加丰沛。\n    ]\n\n    当你终于拔出时，塞壬仍在哀求更多。她的鹰身女妖们也哀求更多。而你会满足她们。\n\n    面对这五个姑娘，你的发情彻底吞没了理智；你不再感知每场交媾之间的片刻。毕竟，那些并不重要。\n\n    重要的只有繁殖。\n\n    一眨眼间，你已经躺在地上，抓住其中一名盗贼，把她狠狠按到[pc.cocks]上。\n\n    “对对对对对对对！”\n\n    结束她以后，你又抓住一名法师，一边把她举在半空，一边毫不停歇地狠狠干她；你令她沉溺于快感，她则胡乱射出一道道奥术火花。\n\n    “操、操！就是那里！再多一点！”\n\n    你刚从她被精液填满的小穴中拔出，便立刻从后面操起塞壬，让她向四方放声唱出喜悦，同时把鸡巴更深地顶进自己的一只鹰身女妖。后者的脸埋在首领胸间，只能发出被堵住的欢愉尖叫。\n\n    “就、就只有这点本事？来啊，第一颗蛋还需要更、更多兄弟姐妹！”\n\n    “嗯唔——！”\n\n    你把她们每个人都占有了两次，随后又是三次。当血肉开始支撑不住时，法师们用魔法做了些什么，让[pc.cocks]继续挺立，也让卵蛋始终保持充盈……而你用给她们每人再来一次中出表达了谢意。\n\n    “史上最棒的法术！”\n\n    然而，即使是一场最为肉欲横流的繁殖群交，放荡到足以令霜冻边疆的每个恶魔与小恶魔都嫉妒得怒火中烧，也终究必须结束。",
+                    "\n    你们简直是天作之合：痴迷繁殖的鹰身女妖——以及部分是鹰身女妖的塞壬——还有一个因发情而疯狂、在她们巢穴被卵彻底塞满前绝不会停下的[pc.race]。\n\n    你把第二个姑娘按在地上，她剩余的两个鹰身女妖同伴——那两名法师——则不断亲吻你，在耳边赞美你的精力与生育能力，又苦苦哀求你快点结束，让她们成为母亲。\n\n    盗贼弓起后背，在高潮到来时因快感放声哭喊，哀求你也一起释放。\n\n    “让我当妈妈让我当妈妈让我当妈妈——！”\n\n    你尽可能深地钻进她淫荡的身体，释放精液，以[pc.cock12b|种子填满她的子宫|精液填满她的内里|精华填满她的内里——还在外面沾上了一些]；她的话语则逐渐变成无法理解的呻吟。\n\n    你拔出肉棒，让那个被欲望灌醉的姑娘靠在岩石上躺着，随后转向那对法师。无需开口，你便让她们倒在地上，彼此叠在一起。\n\n    你开始动作时，她们欣喜地尖叫起来；你[pc.cock12b|让[pc.cockNoun]轮流进入她们的小穴|利用自己的双重性器同时填满两个小穴|证明触手鸡巴的优越之处，同时操弄她们各自的小穴与屁眼]。\n\n    同时占有两个姑娘实在太过刺激，令你的[pc.cock12b|鸡巴|鸡巴们|触手鸡巴们]比先前更加坚硬。她们温暖的血肉、每次撞击时大腿与屁股的摇晃，还有没有相互挤压时不断弹跳的胸脯……\n\n    被发情冲昏的脑袋正忙着[pc.isBimbo|操这些性感可爱的鸟女孩|享受性爱]，根本无暇组织语言；不过，你怀疑她们也没有余力去听。况且，这种时候你的行动已经足以表达一切。\n\n    她们相互热吻时，鹰身女妖的欢愉哭喊有一半都会被堵住；但你没有浪费时间让她们受孕。尽管她们的内里非常美妙，你却不能忽略这群人中最后一个子宫。\n\n    这让你的本能很难权衡：究竟该享受眼前正在播种的姑娘，还是尽快占有下一个。\n\n    你把塞壬的后背压在岩石上，毫不停歇地操弄她；她的阳具被夹在你们的腹部之间，而你则钻进[pc.cock12b\n        |她的阴道，凶猛程度与她的双手及嘴唇不相上下\n        |她的阴道与后庭，她用双腿在你身后交叉，把你牢牢锁住，绝不给你在满足她前逃脱的机会\n        |她的阴道与后庭；不同于手下的鹰身女妖，她可以容纳你所有的触手鸡巴。\n\n        你心中尚未被繁殖狂热淹没的部分觉得，要不是她正忙着被操得失去理智，一定会为此得意不已\n    ]。\n\n    这是迄今最为野蛮的一场交媾；她的身体更加强韧，能够承受——也主动要求——比你给予鹰身女妖们更强烈的刺激。更用力、更深入、更迅速。\n\n    即使旁观者误以为卢米娅与索拉同时赐福于你，让这些[pc.dcb|长着羽毛的荡妇|被腐化、长着羽毛的女人|性感可爱的鸟女孩]成为母亲，也完全情有可原。你如同被附体的[pc.mf|男人|女人]般狠狠干着，整个世界只剩下手中的姑娘：每次挺入时她发出的喘息、双唇相接时她急切的亲吻与舌尖共舞、紧贴在一起的胸膛，还有不停弹跳的乳肉。\n\n    直到跨过极限、在塞壬体内喷发时，你才意识到自己已经如此接近高潮。那股冲击撞上她急切敏感的内里，将她也推入高潮；她的小穴朝你胯间喷出潮液，种子则涂满你们两人的胸膛与腹部。\n\n    可你没有停下。你仍一次又一次狠狠撞进她体内，同时让[pc.cock12b|鸡巴用充满生育力的一发淹没她的子宫|鸡巴们用充满生育力的一发同时填满她的子宫与后庭|触手鸡巴们用充满生育力的一发填满她的两个孔洞]；那个被腐化的混血种每感受到一股精种涌入，便会随之发出呻吟。[pc.cumSNV\n        |就连你平时少得可怜的产量似乎也已进入超负荷状态，射出了远超平常的量。\n        |就连你原本尚可的产量也超越了自身极限，一口又一口地泵进她饥渴的血肉。\n        |虽然你的高潮通常就会喷出大量精液，但不知为何，这一发感觉甚至更加丰沛。\n    ]\n\n    当你终于拔出时，塞壬仍在哀求更多。她的鹰身女妖们也哀求更多。而你会满足她们。\n\n    面对这五个姑娘，你的发情彻底吞没了理智；你不再感知每场交媾之间的片刻。毕竟，那些并不重要。\n\n    重要的只有繁殖。\n\n    一眨眼间，你已经躺在地上，抓住其中一名盗贼，把她狠狠按到[pc.cocks]上。\n\n    “对对对对对对对！”\n\n    结束她以后，你又抓住一名法师，一边把她举在半空，一边毫不停歇地狠狠干她；你令她沉溺于快感，她则胡乱射出一道道奥术火花。\n\n    “操、操！就是那里！再多一点！”\n\n    你刚从她被精液填满的小穴中拔出，便立刻从后面操起塞壬，让她向四方放声唱出喜悦，同时把鸡巴更深地顶进自己的一只鹰身女妖。后者的脸埋在首领胸间，只能发出被堵住的欢愉尖叫。\n\n    “就、就只有这点本事？来啊，第一颗蛋还需要更、更多兄弟姐妹！”\n\n    “嗯唔——！”\n\n    你把她们每个人都占有了两次，随后又是三次。当血肉开始支撑不住时，法师们用魔法做了些什么，让[pc.cocks]继续挺立，也让卵蛋始终保持充盈……而你用给她们每人再来一次中出表达了谢意。\n\n    “史上最棒的法术！”\n\n    然而，即使是一场最为肉欲横流的繁殖群交，放荡到足以令霜冻边境的每个恶魔与小恶魔都嫉妒得怒火中烧，也终究必须结束。",
                   ])),
               ),
             ),
             processTime(50, 2),
             pc.orgasm(),
-            addButton(0, "继续", TaintedHarpiesBreedThemAll3, "", ""));
+            addButton(0, "下一步", TaintedHarpiesBreedThemAll3, "", ""));
         }),
         (window.TaintedHarpiesBreedThemAll3 = function () {
           (taintedHarpiesClear(),
@@ -7700,7 +7700,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(5),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesLeave = function () {
           (taintedHarpiesClear(),
@@ -7713,7 +7713,7 @@
               ),
             ),
             processTime(5, 1),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesDefeat = function () {
           (taintedHarpiesClear(),
@@ -7729,7 +7729,7 @@
             CombatManager.cleanupCombat(),
             addButton(
               0,
-              "继续",
+              "下一步",
               pc.hasRealCock()
                 ? TaintedHarpiesDefeatCock
                 : TaintedHarpiesDefeatPurefem,
@@ -7750,7 +7750,7 @@
             processTime(30, 2),
             pc.orgasm(),
             pc.didDicking(),
-            addButton(0, "继续", TaintedHarpiesDefeatCock2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesDefeatCock2, "", ""));
         }),
         (window.TaintedHarpiesDefeatCock2 = function () {
           (taintedHarpiesClear(),
@@ -7767,7 +7767,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(5),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }),
         (window.TaintedHarpiesDefeatPurefem = function () {
           (taintedHarpiesClear(),
@@ -7782,7 +7782,7 @@
             processTime(30, 2),
             pc.orgasm(),
             pc.getDicked(N()),
-            addButton(0, "继续", TaintedHarpiesDefeatPurefem2, "", ""));
+            addButton(0, "下一步", TaintedHarpiesDefeatPurefem2, "", ""));
         }),
         (window.TaintedHarpiesDefeatPurefem2 = function () {
           (taintedHarpiesClear(),
@@ -7802,7 +7802,7 @@
             pc.createStatusEffect(SEFFECTS.CumCovered),
             pc.corruption(10),
             pc.createStatusEffect(SEFFECTS.BruisedAndBeaten),
-            addButton(0, "继续", mainGameMenu, "", ""));
+            addButton(0, "下一步", mainGameMenu, "", ""));
         }));
     },
     61770: (e, t, o) => {
